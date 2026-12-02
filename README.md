@@ -274,7 +274,7 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 ## Client offers (offer/, since 23 Nov 2026)
 
 - **What:** one page per client offer, `offer/<slug>/index.html` → `https://eqrento.com/offer/<slug>/` (first one:
-  `offer/bilift-7k2m9/`). One HTML file with its own script and the screenshots inside it, **in the site's look**
+  `offer/bilift-7k2m9/`; Toolmex Truck `offer/toolmex-eheq6/` since 2 Dec 2026). One HTML file with its own script and the screenshots inside it, **in the site's look**
   (Łukasz, 23 Nov 2026): it loads the site's `assets/css/style.css` (`../../assets/…`, so an offer must sit exactly two
   folders deep) and uses its classes – `.btn`, `.kicker`, `.section-head`, `.h2`, `.lead`, `.icon-box`, `.billing`,
   `.faq__grid` with `.qa__icon`, `.footer` with `.glow--footer`, `.footer__brand`, `.footer__col`, `.footer__bottom`,
@@ -283,8 +283,9 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   `assets/icons/arrow-btn.svg` and the Sora fonts. Renaming or removing any of these changes the offers too: check them.
   It does not use main.js.
 - **Published offers do not change by themselves:** a new look of an offer that is already on eqrento.com goes live
-  only with Łukasz's OK, like any page (the BiLift offer in the site's look is on main since 23 Nov 2026; the live one
-  keeps the earlier look until he approves).
+  only with Łukasz's OK, like any page (the BiLift offer in the site's look has been live since 23 Nov 2026). A new
+  offer is the same: on main it is only in the github.io preview until he says „publikuj” (Toolmex Truck: preview
+  since 2 Dec 2026).
 - **This repository is public, so an offer goes in encrypted only.** Everything but the password screen is AES-256
   ciphertext; the browser decrypts it with the password the client got by e-mail (PBKDF2-SHA256, 600,000 iterations).
   The plain source and the tool that encrypts it are kept outside the repository (`../oferty/`, with a README).
@@ -294,8 +295,8 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Analytics:** the offer page loads the same Google Tag Manager container as the site (`GTM_ID`, set when the page is
   built), only on eqrento.com and only after consent to Analytics; it shares the `eq-cookie-consent` choice and expects
   the same `VERSION` as main.js (3). Its events (`offer_opened`, `offer_return`, `offer_view_pricing`, …) wait until
-  the container loads and go to `dataLayer` as `{event, offer, offer_detail}`; the container needs a GA4 event tag for
-  them. The offer is readable without consent: the notice appears only after the offer opens, and “Ustawienia cookies”
+  the container loads and go to `dataLayer` as `{event, offer, offer_id, offer_detail}` (`offer_id` = `offer`, added
+  2 Dec 2026; offers built before that send only `offer`); the container needs a GA4 event tag for them. The offer is readable without consent: the notice appears only after the offer opens, and “Ustawienia cookies”
   in its footer reopens it.
 
 ## Things worth knowing
