@@ -285,7 +285,7 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Published offers do not change by themselves:** a new look of an offer that is already on eqrento.com goes live
   only with Łukasz's OK, like any page (the BiLift offer in the site's look has been live since 23 Nov 2026). A new
   offer is the same: on main it is only in the github.io preview until he says „publikuj” (Toolmex Truck: preview
-  since 2 Dec 2026).
+  2 Dec, live since 3 Dec 2026).
 - **This repository is public, so an offer goes in encrypted only.** Everything but the password screen is AES-256
   ciphertext; the browser decrypts it with the password the client got by e-mail (PBKDF2-SHA256, 600,000 iterations).
   The plain source and the tool that encrypts it are kept outside the repository (`../oferty/`, with a README).
