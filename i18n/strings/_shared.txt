@@ -72,9 +72,9 @@ pl: Serwis
 nl: =
 
 # a.nav__sublink · 14 pages
-en: Warehouse (WMS)
-pl: Magazyn (WMS)
-nl: Magazijn (WMS)
+en: Warehouse
+pl: Magazyn
+nl: Magazijn
 
 # a.nav__sublink · 14 pages
 en: Equipment sales
@@ -325,8 +325,9 @@ nl: Waarom EQrento?
 
 # p.footer__tagline · 14 pages
 en: Crafted with grit in <span class="nowrap">{svg1}&nbsp;Poland,</span> <span class="nowrap">delivered with grace to the {svg2}&nbsp;world.</span>
-pl: Tworzone z zacięciem w <span class="nowrap">{svg1}&nbsp;Polsce,</span> <span class="nowrap">dostarczane z klasą na {svg2}&nbsp;cały świat.</span>
-nl: Met passie gemaakt in <span class="nowrap">{svg1}&nbsp;Polen,</span> <span class="nowrap">met zorg geleverd aan de {svg2}&nbsp;wereld.</span>
+note: stays in English in every language (Łukasz, 4 Dec 2026)
+pl: =
+nl: =
 
 # span.nowrap · 14 pages
 en: Copyright © 2026 SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.

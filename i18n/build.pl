@@ -342,7 +342,9 @@ sub fix_url {   # a relative URL in a page one folder down: pages of the site st
 sub fix_srcset { my ($v) = @_; return join ', ', map { my ($u, @r) = split ' ', $_; join ' ', fix_url($u), @r } split /\s*,\s*/, $v }
 
 # ---------------------------------------------------------------- the switcher and the head of a page
-sub switcher_links {   # sets the href/aria-current of the links in <nav class="lang …"> for a page in $lang
+sub switcher_links {   # sets the href/aria-current of the links in <nav class="lang …"> for a page in $lang, and the
+                       # button that opens the list (since 4 Dec 2026 a drop-down): the flag and code of the current
+                       # language in .lang__now, „Language: English” / „Język: Polski” / „Taal: Nederlands” in aria-label
   my ($s, $lang, $path) = @_;
   $s =~ s{(<nav class="lang\b.*?</nav>)}{
     my $nav = $1;
@@ -356,6 +358,14 @@ sub switcher_links {   # sets the href/aria-current of the links in <nav class="
       }
       "<a$a>"
     }ge;
+    if ($nav =~ /<button class="lang__toggle"/) {
+      my ($now, $name);
+      while ($nav =~ m{<a\b([^>]*)>(.*?)</a>}gs) { ($now, $name) = ($2, attr($1, 'aria-label')) if (attr($1, 'hreflang') // '') eq $lang }
+      die "the language list has no link for $lang\n" unless defined $now;
+      my $label = attr(($nav =~ /^<nav\b([^>]*)>/)[0], 'aria-label') // '';
+      $nav =~ s{(<span class="lang__now">).*?(</span>)}{$1$now$2}s;
+      $nav =~ s{(<button class="lang__toggle"[^>]*?\saria-label=")[^"]*"}{$1 . ($label ne '' ? "$label: " : '') . ($name // uc $lang) . '"'}e;
+    }
     $nav
   }gse;
   return $s;
@@ -419,6 +429,9 @@ sub render {
     my ($open, $a, $close) = ($1, $2, $3);
     $a =~ s{(\s(?:href|src|poster|action|data-src)=")([^"]*)"}{$1 . fix_url($2) . '"'}ge;
     $a =~ s{(\s(?:srcset|data-srcset)=")([^"]*)"}{$1 . fix_srcset($2) . '"'}ge;
+    # pictures a script puts in later (data-photo, data-screen of the home page's feature tabs): only values that are
+    # asset paths – other data-* values (data-d, data-yearly …) are not addresses
+    $a =~ s{(\sdata-(?!srcset=)[\w-]+=")(assets/[^"]*)"}{$1 . fix_url($2) . '"'}ge;
     $a =~ s{(\sdata-(?:yearly|monthly)=")€(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{2}))?(?=")}{my ($at, $i, $c) = ($1, $2, $3); $at . money($i, $c, $lang)}ge;   # pricing.js shows these
     "$open$a$close"
   }ge;

@@ -243,24 +243,44 @@ html:not(.js) .nav__item:hover .nav__menu, html:not(.js) .nav__item:focus-within
 .nav__sublink .icon-box img { max-width: 20px; max-height: 20px; }
 .header__cta { justify-self: end; width: 202px; padding-inline: 40px; }
 .header.is-scrolled .header__cta { height: 52px; }
-/* language switcher EN · PL · NL (4 Dec 2026, Łukasz: next to “Book a demo”, like the Podesty Rentals offer's .of-lang),
-   here on the dark header. Links to the same page in each language (i18n/build.pl sets them); the current one is
-   aria-current. The button gives up its fixed width to make room. Phones: in the menu instead (.lang--menu). */
+/* language list EN · PL · NL next to “Book a demo” (4 Dec 2026, Łukasz), here on the dark header. Links to the same
+   page in each language (i18n/build.pl sets them); the current one is aria-current. The button gives up its fixed
+   width to make room. Phones: in the menu instead (.lang--menu). */
 .header__end { justify-self: end; display: flex; align-items: center; gap: 12px; }
 .header__end .header__cta { width: auto; padding-inline: 26px; }
-/* the language switch (EN · PL · NL): as in the Podesty Rentals offer (.of-lang), i.e. the pricing page's billing switch, smaller */
-.lang {
-  display: inline-flex; flex: none; gap: 2px; padding: 3px; border-radius: 999px;
+/* a drop-down since the second round of 4 Dec 2026 (Łukasz: „listę rozwijaną z flagą po lewej stronie i dwuliterowym
+   określeniem obok”): the button shows the flag and code of the current language (i18n/build.pl copies them from its
+   link, with „Language: English” / „Język: Polski” / „Taal: Nederlands” as its name); the list opens under it like
+   “Key features” (main.js – click, Enter or Space; Esc, a click elsewhere or tabbing out close it; without JavaScript:
+   hover or keyboard focus). The pill keeps the look of the earlier switch (the pricing page's billing switch). */
+.lang { position: relative; flex: none; }
+.lang__toggle {
+  display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 0 10px; border-radius: 999px;
   background: var(--white); box-shadow: 0 1px 1px rgba(0, 0, 0, .05), inset 0 0 0 1px rgba(23, 15, 4, .1);
+  font-size: 13px; font-weight: 600; line-height: 1; letter-spacing: .04em; color: var(--ink);
 }
-.lang a {
-  display: grid; place-items: center; min-width: 34px; height: 30px; padding: 0 7px; border-radius: 999px;
+.lang__toggle:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+.lang__now { display: flex; align-items: center; gap: 8px; }
+.lang__flag { flex: none; width: 21px; height: 14px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(23, 15, 4, .14); }
+.lang__chev { flex: none; color: var(--gray-2); transition: transform .3s var(--ease); }
+.lang__toggle[aria-expanded="true"] .lang__chev { transform: rotate(180deg); }
+.lang__list {
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 5; min-width: 100%;
+  display: grid; gap: 2px; padding: 6px; border-radius: 16px;
+  background: var(--white); border: 1px solid rgba(23, 15, 4, .08);
+  box-shadow: 0 1px 2px rgba(7, 10, 27, .06), 0 28px 64px -20px rgba(7, 10, 27, .32);
+  opacity: 0; visibility: hidden; translate: 0 -6px;
+  transition: opacity .25s var(--ease), translate .25s var(--ease), visibility .25s;
+}
+.lang.is-open .lang__list,
+html:not(.js) .lang:hover .lang__list, html:not(.js) .lang:focus-within .lang__list { opacity: 1; visibility: visible; translate: 0 0; }
+.lang__list a {
+  display: flex; align-items: center; gap: 8px; padding: 9px 14px 9px 10px; border-radius: 10px;
   font-size: 13px; font-weight: 600; line-height: 1; letter-spacing: .04em; color: var(--gray-2);
-  transition: color .3s var(--ease);
+  transition: background-color .2s var(--ease), color .2s var(--ease);
 }
-.lang a:hover { color: var(--ink); }
-.lang a[aria-current] { background: var(--gradient); color: #170f04; }
-.lang a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.lang__list a:hover, .lang__list a[aria-current] { background: rgba(23, 15, 4, .05); color: var(--ink); }
+.lang__list a:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .lang--menu { display: none; }
 
 .burger { display: none; }
@@ -1259,6 +1279,11 @@ a.int-tile--more:hover { background: transparent; border-color: #ffa41b; }
   .tiers__ctas .btn--arrow { padding-left: 18px; gap: 6px; font-size: 14px; }
   .tiers__ctas .btn__icon { width: 40px; height: 40px; }
 }
+/* 341–370px (360px phones): the same label in the 320px button pushed the arrow 6px into the right padding – a little
+   less padding on the left and a smaller gap, same type (4 Dec 2026) */
+@media (min-width: 341px) and (max-width: 370px) {
+  .tiers__ctas .btn--arrow { padding-left: 20px; gap: 10px; }
+}
 
 /* =========================================================
    CASE STUDY (case-study.html) – Wojtek's BAC Polska story (9 Nov 2026), rebuilt in the site's own styles: white cards
@@ -1688,7 +1713,7 @@ html[lang="pl"] .case-ui__btn { padding-inline: 10px; }   /* „Dolicz” + „O
 .faq { padding: var(--sec-join) 0 var(--sec-y); background: var(--soft); }
 .faq__grid { display: grid; grid-template-columns: minmax(0, 440fr) minmax(0, 823fr); gap: 97px; align-items: start; }
 .faq__title { color: var(--black); }
-.faq__list { display: flex; flex-direction: column; gap: 0; }
+.faq__list { display: flex; flex-direction: column; gap: 8px; }   /* a little gap between the tiles, as in the offers (Łukasz, 4 Dec 2026) */
 .qa { border-radius: 24px; transition: background-color .4s var(--ease), box-shadow .4s var(--ease); }
 .qa.is-open { background: var(--white); box-shadow: 0 1px 1px rgba(0, 0, 0, .05); }
 .qa:not(.is-open):hover { background: rgba(255, 255, 255, .6); }
@@ -2320,8 +2345,12 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
   /* phones: no room for the language switcher beside the logo and the burger – it moves into the menu, above the button */
   .header__inner { grid-template-columns: 1fr auto; }
   .header__end { display: none; }
-  .lang--menu { display: inline-flex; }
-  .lang--menu a { min-width: 44px; height: 38px; padding: 0 10px; font-size: 15px; }
+  /* in the menu the list sits at the bottom, above the button: it opens upwards, a little bigger for fingers */
+  .lang--menu { display: block; }
+  .lang--menu .lang__toggle { height: 44px; padding: 0 16px 0 14px; gap: 10px; font-size: 15px; }
+  .lang--menu .lang__now, .lang--menu .lang__list a { gap: 10px; }
+  .lang--menu .lang__list { top: auto; bottom: calc(100% + 10px); translate: 0 6px; }
+  .lang--menu .lang__list a { padding: 12px 18px 12px 14px; font-size: 15px; }
   .header.is-scrolled { --header-h: 64px; }
   .header.is-scrolled .header__logo img { width: 185px; }
 

@@ -62,7 +62,7 @@ His answers to the translation questions (4 Dec 2026), in the tables and the glo
 - The driver and mechanic app is **one app** with roles (whoever uses it every day picks theirs): „Aplikacja kierowcy i
   mechanika”, never „aplikacje”. The English says “Driver & mechanic app”, “One app for drivers and mechanics”.
 - The offer: the system only **suggests** machines (English “suggested and priced for you”, Polish „podpowiada”).
-- „Order a pilot” (GPS) = **„Poproś o pilotaż”**.
+- „Order a pilot” (GPS) = **„Poproś o pilotaż”** (the English became “Request a pilot” in the second round).
 - “On site” (where the rented machine works) = **„u klienta”** / „bij de klant”, not „na budowie” (customers are not
   only on building sites).
 - “Idle” (AI Assistant) = days without a contract: „bez wynajmu” / „niet verhuurd”; the example quarter is
@@ -73,6 +73,17 @@ His answers to the translation questions (4 Dec 2026), in the tables and the glo
 - Service status “ready to rent” (was “efficient”) = „sprawna” / „verhuurklaar”.
 - Legal pages: „Regulamin EQrento” and „Polityka prywatności aplikacji” are the official Polish names; “Website” =
   „Serwis”. He reviewed the Polish and Dutch Privacy Policy and Cookie Policy and approved them for publishing.
+
+Second round (4 Dec 2026, after the language versions went live):
+
+- **No „WMS” anywhere** (every page, every language): “Warehouse” = „Magazyn” / „Magazijn”, never „Warehouse (WMS)”,
+  „Magazyn/WMS” and the like.
+- The GPS button is “Request a pilot” in English too (was “Order a pilot”).
+- The footer line “Crafted with grit in Poland, delivered with grace to the world.” stays **in English** in every
+  language (`pl: =`, `nl: =`; `lang="en"` on it, so screen readers read it as English).
+- The language switch is a drop-down list: the button shows the flag and the two-letter code of the current language
+  (EN with the British flag), the list all three with their flags (`assets/icons/flags/`). The build writes the button
+  of every page (see `switcher_links` in `build.pl`).
 
 ## Style
 
@@ -111,7 +122,7 @@ Polish terms follow `../EQrento_moduly_funkcje_dla_strony.md` (Łukasz's Polish 
 | Transport (module) | Transport | Transport |
 | GPS & Telematics (module) | GPS i telematyka | GPS & telematica |
 | Service (module) | Serwis | Service |
-| Warehouse (WMS) | Magazyn (WMS) | Magazijn (WMS) |
+| Warehouse (never with „WMS”) | Magazyn | Magazijn |
 | Equipment sales | Sprzedaż maszyn | Materieelverkoop |
 | Invoicing | Fakturowanie | Facturatie |
 | AI Assistant | Asystent AI | AI-assistent |
@@ -160,7 +171,7 @@ Polish terms follow `../EQrento_moduly_funkcje_dla_strony.md` (Łukasz's Polish 
 | mechanic’s service report | protokół serwisowy | werkbon |
 | ready to rent (service status) | sprawna | verhuurklaar |
 | contractors (privacy policy) | podwykonawcy | onderaannemers |
-| Order a pilot (GPS) | Poproś o pilotaż | Vraag een pilot aan |
+| Request a pilot (GPS) | Poproś o pilotaż | Vraag een pilot aan |
 | accounting & ERP integrations | integracje z systemami księgowymi i ERP | koppelingen met boekhoud- en ERP-systemen |
 | open API | otwarte API | open API |
 | e-signature | podpis elektroniczny | elektronische handtekening |

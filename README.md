@@ -285,9 +285,16 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 
 ## Language versions (pl/, nl/, since 4 Dec 2026)
 
-- **What (Łukasz, 4 Dec 2026):** the whole site in Polish and Dutch too, every page. The language switch (EN · PL · NL)
-  sits next to “Book a demo” in the header (as in the Podesty Rentals offer) and above the button in the phone menu.
-  A browser set to Polish opens the Polish site, Dutch → the Dutch site, any other language → English.
+- **What (Łukasz, 4 Dec 2026):** the whole site in Polish and Dutch too, every page. The language list (EN · PL · NL)
+  sits next to “Book a demo” in the header and above the button in the phone menu: a drop-down whose button shows the
+  flag and two-letter code of the current language (`assets/icons/flags/`; until the second round three buttons side
+  by side, as in the Podesty Rentals offer). A browser set to Polish opens the Polish site, Dutch → the Dutch site, any
+  other language → English.
+- **Second round (4 Dec 2026, preview first, live after his „publikuj”):** no „WMS” on any page in any language
+  (“Warehouse” / „Magazyn” / „Magazijn”), “Request a pilot” (was “Order a pilot”), the footer line “Crafted with grit
+  in Poland …” stays English in every language, the FAQ tiles have an 8px gap as in the offers, the language drop-down,
+  “Compare plans and features” fits 360px phones, and the pictures of the home page's feature tabs show in Polish and
+  Dutch (the build now also points `data-photo` / `data-screen` one folder up).
 - **Live since 4 Dec 2026** (publish 0de5ca1 = the live f061f40 + d62a618 and 0eb98c8 without the case study; main
   merge a37a1bf). Łukasz answered the translation questions first („Po moich odpowiedziach”); his answers are in
   `i18n/README.md`. Checked live: all 39 pages identical to the repo once Cloudflare's e-mail obfuscation is undone,

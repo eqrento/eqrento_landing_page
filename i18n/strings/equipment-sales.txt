@@ -147,7 +147,7 @@ pl: Zlecenia serwisowe i przypomnienia dla sprzedanych maszyn.
 nl: Serviceorders en herinneringen voor je verkochte machines.
 
 # p
-en: Equipment and parts sales come with Enterprise, together with Warehouse (WMS), custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
-pl: Sprzedaż maszyn i części wchodzi w skład planu Enterprise, razem z Magazynem (WMS), integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
-nl: Materieel- en onderdelenverkoop zit in Enterprise, samen met Magazijn (WMS), koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
+en: Equipment and parts sales come with Enterprise, together with Warehouse, custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
+pl: Sprzedaż maszyn i części wchodzi w skład planu Enterprise, razem z Magazynem, integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+nl: Materieel- en onderdelenverkoop zit in Enterprise, samen met Magazijn, koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
 
