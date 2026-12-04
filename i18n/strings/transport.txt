@@ -1,0 +1,188 @@
+# EQrento translations – transport.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Transport – Delivery Planning and a Driver App for Rentals | EQrento
+pl: Transport – planowanie dostaw i aplikacja kierowcy dla wypożyczalni | EQrento
+nl: Transport – leveringsplanning en een chauffeursapp voor verhuurbedrijven | EQrento
+
+# meta[content=description]
+en: Deliveries and pickups created from the contract, planned in a calendar and sent to the driver’s app, with handover protocols signed on site. From the EQrento Complete plan.
+pl: Dostawy i odbiory tworzone z umowy, planowane w kalendarzu i wysyłane do aplikacji kierowcy, z protokołami przekazania podpisywanymi na miejscu. Od planu EQrento Complete.
+nl: Leveringen en ophalingen aangemaakt vanuit het contract, ingepland in een kalender en naar de chauffeursapp gestuurd, met overdrachtsrapporten die ter plekke worden ondertekend. Vanaf het Complete-pakket van EQrento.
+
+# p.kicker
+en: Key features · Transport
+pl: Funkcje · Transport
+nl: Functies · Transport
+
+# h1.h2
+en: Deliveries created from the contract. <br>Handovers signed on&nbsp;site.
+pl: Dostawy prosto z umowy. <br>Protokół podpisany na&nbsp;miejscu.
+nl: Leveringen direct vanuit het contract. <br>Overdracht ter plekke&nbsp;ondertekend.
+
+# p.lead
+en: A signed or paid contract creates its delivery and pickup. You plan them in the transport calendar, and the driver records the handover in the app&nbsp;– photos, fuel level and the customer’s&nbsp;signature.
+pl: Podpisana lub opłacona umowa sama tworzy dostawę i odbiór. Planujesz je w kalendarzu transportów, a kierowca dokumentuje przekazanie w aplikacji – zdjęcia, stan paliwa i podpis&nbsp;klienta.
+nl: Een ondertekend of betaald contract maakt zelf de levering en ophaling aan. Jij plant ze in de transportkalender, en de chauffeur legt de overdracht vast in de app – foto’s, brandstofniveau en de handtekening van de&nbsp;klant.
+
+# img[alt]
+en: The transport calendar in EQrento: one driver’s deliveries and pickups across a week, with the unassigned deliveries and pickups listed below
+pl: Kalendarz transportów w EQrento: dostawy i odbiory jednego kierowcy w ciągu tygodnia, a pod spodem lista nieprzypisanych dostaw i odbiorów
+nl: De transportkalender in EQrento: leveringen en ophalingen van één chauffeur over een week, met daaronder de nog niet toegewezen leveringen en ophalingen
+
+# h3
+en: Nothing to retype
+pl: Nic do przepisywania
+nl: Niets overtypen
+
+# p
+en: Once a contract is signed or paid, its delivery and pickup appear on their own&nbsp;– with the site, the customer and the machine already filled&nbsp;in.
+pl: Gdy umowa zostanie podpisana lub opłacona, dostawa i odbiór pojawiają się same – adres, klient i maszyna są już&nbsp;uzupełnione.
+nl: Zodra een contract is ondertekend of betaald, verschijnen de levering en ophaling vanzelf – met de locatie, de klant en de machine al&nbsp;ingevuld.
+
+# h3
+en: Plan the week by dragging
+pl: Zaplanuj tydzień przeciąganiem
+nl: Plan de week door te slepen
+
+# p
+en: The transport calendar shows every driver’s days. Drag unassigned deliveries and pickups onto a driver, and sort the waiting lists your own&nbsp;way.
+pl: Kalendarz transportów pokazuje dni każdego kierowcy. Przeciągnij nieprzypisane dostawy i odbiory na kierowcę, a listy oczekujących zleceń posortuj po&nbsp;swojemu.
+nl: De transportkalender toont de dagen van elke chauffeur. Sleep niet-toegewezen leveringen en ophalingen naar een chauffeur, en sorteer de wachtlijsten zoals jij het&nbsp;wilt.
+
+# h3
+en: Protocols with photos and a signature
+pl: Protokoły ze zdjęciami i podpisem
+nl: Rapporten met foto’s en een handtekening
+
+# p
+en: In the mobile app (Android and iOS) the driver sees today’s route and each job’s details, then records the handover on site: photos, fuel level, cleaning, remarks and the customer’s&nbsp;signature.
+pl: W aplikacji mobilnej (Android i iOS) kierowca widzi dzisiejszą trasę i szczegóły każdego zlecenia, a na miejscu dokumentuje przekazanie: zdjęcia, stan paliwa, mycie, uwagi i podpis&nbsp;klienta.
+nl: In de mobiele app (Android en iOS) ziet de chauffeur de route van vandaag en de details van elke opdracht, en legt hij ter plekke de overdracht vast: foto’s, brandstofniveau, schoonmaak, opmerkingen en de handtekening van de&nbsp;klant.
+
+# h3
+en: Outside carriers, no login needed
+pl: Przewoźnicy zewnętrzni bez logowania
+nl: Externe vervoerders, zonder inloggen
+
+# p
+en: An external carrier gets a link to the protocol that works on any phone, without logging in. A blank PDF to print covers the days when paper is&nbsp;easier.
+pl: Przewoźnik zewnętrzny dostaje link do protokołu, który działa na każdym telefonie, bez logowania. A gdy papier jest wygodniejszy, wystarczy wydrukować pusty&nbsp;PDF.
+nl: Een externe vervoerder krijgt een link naar het rapport die op elke telefoon werkt, zonder in te loggen. En is papier een keer handiger, dan print je gewoon een lege&nbsp;PDF.
+
+# p.lead
+en: Everything in Transport, from the Complete plan. A tag marks a feature that starts with a higher&nbsp;plan.
+pl: Wszystko w module Transport, od planu Complete. Funkcje z wyższych planów mają etykietę z nazwą&nbsp;planu.
+nl: Alles in de module Transport, vanaf het Complete-pakket. Een label markeert functies die pas in een hoger pakket&nbsp;zitten.
+
+# h3
+en: Planning
+pl: Planowanie
+nl: Planning
+
+# li
+en: Delivery and pickup created automatically once a contract is signed or paid
+pl: Automatyczne utworzenie dostawy i odbioru po podpisaniu lub opłaceniu umowy
+nl: Levering en ophaling automatisch aangemaakt zodra een contract is ondertekend of betaald
+
+# li
+en: Transport calendar split by driver, planned by drag and drop
+pl: Kalendarz transportów z podziałem na kierowców i przeciąganiem zleceń
+nl: Transportkalender per chauffeur, plannen met drag-and-drop
+
+# li
+en: Lists of unassigned deliveries and pickups, sorted your own way
+pl: Listy nieprzypisanych dostaw i odbiorów z własnym sortowaniem
+nl: Lijsten met niet-toegewezen leveringen en ophalingen, gesorteerd zoals jij wilt
+
+# li
+en: Transports found by contract number
+pl: Wyszukiwanie transportów po numerze umowy
+nl: Transporten zoeken op contractnummer
+
+# li
+en: The machine or its category can be changed straight from the transport
+pl: Zmiana maszyny lub jej kategorii prosto z transportu
+nl: Machine of categorie direct vanuit het transport wijzigen
+
+# li
+en: A warning when the machine has an open repair
+pl: Ostrzeżenie, gdy maszyna ma otwartą naprawę
+nl: Waarschuwing als de machine een open reparatie heeft
+
+# h3
+en: Driver app
+pl: Aplikacja kierowcy
+nl: Chauffeursapp
+
+# li
+en: Mobile app for drivers (Android and iOS): today’s route and the details of every job
+pl: Aplikacja mobilna dla kierowców (Android i iOS): trasa na dziś i szczegóły każdego zlecenia
+nl: Mobiele app voor chauffeurs (Android en iOS): de route van vandaag en de details van elke opdracht
+
+# li
+en: Notes for the transport, shown to the driver
+pl: Notatki do transportu widoczne dla kierowcy
+nl: Notities bij het transport, zichtbaar voor de chauffeur
+
+# li
+en: Push notifications about new jobs
+pl: Powiadomienia push o nowych zleceniach
+nl: Pushmeldingen bij nieuwe opdrachten
+
+# li
+en: External carriers: a link to the protocol that works without logging in, on any phone
+pl: Przewoźnicy zewnętrzni: link do protokołu działający bez logowania, na każdym telefonie
+nl: Externe vervoerders: een link naar het rapport die zonder inloggen werkt, op elke telefoon
+
+# li
+en: The salesperson responsible for the contract shown in the job <span class="mod-tag">Connected</span>
+pl: Handlowiec odpowiedzialny za umowę widoczny w zleceniu <span class="mod-tag">Connected</span>
+nl: De verantwoordelijke verkoper van het contract zichtbaar in de opdracht <span class="mod-tag">Connected</span>
+
+# h3
+en: Protocols
+pl: Protokoły
+nl: Rapporten
+
+# li
+en: Handover and return protocols filled in on site: photos, fuel level, cleaning, remarks and the customer’s signature
+pl: Protokoły przekazania i zwrotu wypełniane na miejscu: zdjęcia, stan paliwa, mycie, uwagi i podpis klienta
+nl: Overdrachts- en retourrapporten ter plekke ingevuld: foto’s, brandstofniveau, schoonmaak, opmerkingen en de handtekening van de klant
+
+# li
+en: Paper protocol: a blank PDF to print, with the scan and remarks added afterwards
+pl: Protokół papierowy: pusty PDF do wydruku, a skan i uwagi dodajesz później
+nl: Papieren rapport: een lege PDF om te printen, met de scan en opmerkingen achteraf toegevoegd
+
+# li
+en: The rental is counted from the date the protocol is signed
+pl: Najem liczony od daty podpisania protokołu
+nl: De huur loopt vanaf de datum waarop het rapport is ondertekend
+
+# li
+en: Fuel and cleaning from the protocol added to the invoice automatically <span class="mod-tag">Connected</span>
+pl: Automatyczne doliczanie paliwa i mycia z protokołu do faktury <span class="mod-tag">Connected</span>
+nl: Brandstof en schoonmaak uit het rapport automatisch op de factuur <span class="mod-tag">Connected</span>
+
+# span.mod-link__text
+en: A signed or paid contract creates its delivery and pickup.
+pl: Podpisana lub opłacona umowa sama tworzy dostawę i odbiór.
+nl: Een ondertekend of betaald contract maakt levering en ophaling aan.
+
+# span.mod-link__text
+en: A returned machine gets its checklist; an open repair raises a warning.
+pl: Po zwrocie powstaje checklista, a otwarta naprawa wywołuje ostrzeżenie.
+nl: Na een retour volgt een checklist; een open reparatie geeft een waarschuwing.
+
+# span.mod-link__text
+en: The protocol dates set the rental time on the invoice.
+pl: Daty z protokołów wyznaczają czas najmu na fakturze.
+nl: De datums in de rapporten bepalen de huurperiode op de factuur.
+
+# p
+en: Transport planning, the driver app and handover protocols come with Complete. From Connected, fuel and cleaning charges go from the protocol to the invoice&nbsp;automatically.
+pl: Planowanie transportu, aplikacja kierowcy i protokoły przekazania są w planie Complete. Od planu Connected opłaty za paliwo i mycie trafiają z protokołu na fakturę&nbsp;automatycznie.
+nl: Transportplanning, de chauffeursapp en overdrachtsrapporten zitten in Complete. Vanaf Connected gaan brandstof- en schoonmaakkosten automatisch van het rapport naar de&nbsp;factuur.
+

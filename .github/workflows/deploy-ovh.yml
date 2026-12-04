@@ -2,7 +2,7 @@
 #   GitHub → Actions → "Publish to eqrento.com (OVH)" → Run workflow (untick "Dry run" to really publish),
 #   or by Claude:  gh workflow run deploy-ovh.yml -f dry_run=false
 #
-# It copies this repository to the server with rsync over SSH – without README.md, .github, .gitignore and server/ – and
+# It copies this repository to the server with rsync over SSH – without README.md, .github, .gitignore, server/ and i18n/ – and
 # deletes files that are no longer in the repository, except the server-only files protected below. Only files whose
 # content changed are sent (checksums). Then it clears the Cloudflare cache (if those secrets exist) and checks that
 # eqrento.com serves the new version.
@@ -70,6 +70,11 @@ jobs:
       - name: Check that the prices match on both pages
         run: bash .github/scripts/check-prices.sh
 
+      # pl/ and nl/ must be generated from exactly these English pages and fully translated (i18n/README.md):
+      # nothing is published otherwise. Fix: perl i18n/build.pl, fill the missing translations, commit.
+      - name: Check the language versions
+        run: perl i18n/build.pl check
+
       - name: Set up SSH
         env:
           OVH_SSH_KEY: ${{ secrets.OVH_SSH_KEY }}
@@ -96,7 +101,7 @@ jobs:
           # through the server's umask 0002 – readable by nginx.
           opts=(--recursive --links --checksum --compress
                 --delete --delete-delay --itemize-changes --human-readable --stats
-                --exclude=/.git/ --exclude=/.github/ --exclude=/README.md --exclude=/.gitignore --exclude=/.claude/ --exclude=/server/
+                --exclude=/.git/ --exclude=/.github/ --exclude=/README.md --exclude=/.gitignore --exclude=/.claude/ --exclude=/server/ --exclude=/i18n/
                 --filter='P /.well-known/' --filter='P /google*.html' --filter='P /BingSiteAuth.xml'
                 --filter='P /yandex_*.html')
           if [ "$DRY_RUN" = "true" ]; then

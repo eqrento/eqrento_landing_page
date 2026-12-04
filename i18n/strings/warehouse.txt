@@ -1,0 +1,148 @@
+# EQrento translations – warehouse.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Warehouse (WMS) – Spare Parts and Stock for Rental Companies | EQrento
+pl: Magazyn (WMS) – części zamienne i stany magazynowe dla wypożyczalni | EQrento
+nl: Magazijn (WMS) – onderdelen en voorraad voor verhuurbedrijven | EQrento
+
+# meta[content=description]
+en: Spare parts and products across all your warehouses: stock levels and value, parts booked to service orders and low-stock alerts. Part of the EQrento Enterprise plan.
+pl: Części zamienne i towary we wszystkich Twoich magazynach: stany i ich wartość, części rozchodowane na zlecenia serwisowe i alerty o niskim stanie. Moduł dostępny w planie EQrento Enterprise.
+nl: Onderdelen en producten in al je magazijnen: voorraad en voorraadwaarde, onderdelen geboekt op serviceorders en meldingen bij lage voorraad. Inbegrepen in het Enterprise-pakket van EQrento.
+
+# p.kicker
+en: Key features · Warehouse (WMS)
+pl: Funkcje · Magazyn (WMS)
+nl: Functies · Magazijn (WMS)
+
+# h1.h2
+en: Parts and stock under control. <br>Tied to every service&nbsp;order.
+pl: Części i magazyn pod kontrolą. <br>Powiązane ze zleceniami serwisowymi.
+nl: Onderdelen en voorraad op orde. <br>Gekoppeld aan elke&nbsp;serviceorder.
+
+# p.lead
+en: Stock levels and value across all your warehouses, always up to date. Parts taken for a repair are booked to that service order, and you’re alerted when an item runs&nbsp;low.
+pl: Stany i wartość zapasów we wszystkich Twoich magazynach, zawsze aktualne. Części pobrane do naprawy są rozchodowane na jej zlecenie serwisowe, a gdy jakiejś pozycji zaczyna brakować, system Cię&nbsp;ostrzega.
+nl: Voorraad en voorraadwaarde in al je magazijnen, altijd actueel. Onderdelen die voor een reparatie uit het magazijn gaan, worden op die serviceorder geboekt, en je krijgt een melding zodra een artikel bijna op&nbsp;is.
+
+# img[alt]
+en: The inventory of one warehouse in EQrento: items with their code, category, critical and available quantities and price, with the rows below the critical quantity highlighted
+pl: Zapasy jednego magazynu w EQrento: pozycje z kodem, kategorią, ilością krytyczną i dostępną oraz ceną; wiersze poniżej ilości krytycznej są wyróżnione
+nl: De voorraad van één magazijn in EQrento: artikelen met code, categorie, kritieke en beschikbare hoeveelheid en prijs, met de regels onder de kritieke hoeveelheid gemarkeerd
+
+# h3
+en: Every warehouse in one picture
+pl: Wszystkie magazyny w jednym widoku
+nl: Al je magazijnen in één overzicht
+
+# p
+en: Stock levels and their value for each warehouse, kept in order with inventory categories&nbsp;– and an alert when an item falls below its minimum&nbsp;level.
+pl: Stany i ich wartość w każdym magazynie, uporządkowane według kategorii&nbsp;– i alert, gdy któraś pozycja spadnie poniżej stanu&nbsp;minimalnego.
+nl: Voorraad en voorraadwaarde per magazijn, overzichtelijk ingedeeld in voorraadcategorieën&nbsp;– en een melding zodra een artikel onder de minimumvoorraad&nbsp;zakt.
+
+# h3
+en: Parts follow the repair
+pl: Części przypisane do naprawy
+nl: Onderdelen volgen de reparatie
+
+# p
+en: Parts are reserved for a service order and issued to it, so the repair shows its real cost and the shelf shows the real&nbsp;stock.
+pl: Części są rezerwowane i wydawane na zlecenie serwisowe, więc znasz rzeczywisty koszt naprawy, a stan w systemie zgadza się z tym, co leży na&nbsp;półce.
+nl: Onderdelen worden voor een serviceorder gereserveerd en daarop uitgegeven. Zo zie je wat de reparatie echt kost, en klopt de voorraad in het systeem met wat er op de plank&nbsp;ligt.
+
+# h3
+en: Movements recorded as they happen
+pl: Każdy ruch zapisany na bieżąco
+nl: Elke mutatie direct vastgelegd
+
+# p
+en: Receipts and issues get their documents automatically, and transfers move stock between warehouses without a&nbsp;spreadsheet.
+pl: Dokumenty przyjęć i wydań tworzą się automatycznie, a przesunięcia między magazynami robisz bez&nbsp;Excela.
+nl: Ontvangsten en uitgiftes krijgen automatisch hun documenten, en overboekingen tussen magazijnen regel je zonder&nbsp;Excel.
+
+# h3
+en: Counts and balances for your books
+pl: Inwentaryzacja i bilanse dla księgowości
+nl: Tellingen en saldi voor je boekhouding
+
+# p
+en: Stocktaking comes with a search box and a draft that saves itself, plus opening and closing balances for your&nbsp;books.
+pl: Inwentaryzacja ma wyszukiwarkę i wersję roboczą, która zapisuje się sama, a do tego masz bilans otwarcia i zamknięcia dla&nbsp;księgowości.
+nl: De voorraadtelling heeft een zoekveld en een concept dat zichzelf opslaat, plus begin- en eindvoorraad voor je&nbsp;boekhouding.
+
+# p.lead
+en: Everything in Warehouse (WMS), part of the Enterprise&nbsp;plan.
+pl: Wszystkie funkcje modułu Magazyn (WMS) w planie&nbsp;Enterprise.
+nl: Alle functies van Magazijn (WMS), onderdeel van het Enterprise-pakket.
+
+# h3
+en: Stock
+pl: Stany magazynowe
+nl: Voorraad
+
+# li
+en: Multiple warehouses, with stock levels and their value
+pl: Wiele magazynów ze stanami i ich wartością
+nl: Meerdere magazijnen, met voorraad en voorraadwaarde
+
+# li
+en: Inventory categories for parts and products
+pl: Kategorie magazynowe dla części i towarów
+nl: Voorraadcategorieën voor onderdelen en producten
+
+# li
+en: <span class="nowrap">Low-stock</span> alerts when an item falls below its minimum level
+pl: Alerty, gdy stan pozycji spadnie poniżej minimum
+nl: Meldingen bij lage voorraad, zodra een artikel onder het minimum zakt
+
+# h3
+en: Stock movements
+pl: Ruchy magazynowe
+nl: Voorraadmutaties
+
+# li
+en: Movement documents created automatically for receipts and issues
+pl: Automatyczne dokumenty transportowe przy przyjęciach i wydaniach
+nl: Documenten voor ontvangst en uitgifte automatisch aangemaakt
+
+# li
+en: Transfers between warehouses
+pl: Przesunięcia międzymagazynowe
+nl: Overboekingen tussen magazijnen
+
+# li
+en: Parts reserved for service orders and issued to them
+pl: Części rezerwowane i wydawane na zlecenia serwisowe
+nl: Onderdelen gereserveerd voor serviceorders en daarop uitgegeven
+
+# li
+en: External issues and the sale of products with an invoice (the issue is created automatically)
+pl: Wydania zewnętrzne i sprzedaż towarów z fakturą (wydanie tworzy się automatycznie)
+nl: Externe uitgiftes en verkoop van producten met factuur (de uitgifte wordt automatisch aangemaakt)
+
+# h3
+en: Stocktaking and records
+pl: Inwentaryzacja i ewidencja
+nl: Voorraadtelling en administratie
+
+# li
+en: Stocktaking with a search box and automatic saving of the draft
+pl: Inwentaryzacja z wyszukiwarką i automatycznym zapisem wersji roboczej
+nl: Voorraadtelling met zoekveld en automatisch opgeslagen concept
+
+# li
+en: Opening and closing balances
+pl: Bilans otwarcia i zamknięcia
+nl: Begin- en eindvoorraad
+
+# span.mod-link__text
+en: A sale from stock creates its invoice and its issue.
+pl: Sprzedaż z magazynu sama tworzy fakturę i wydanie.
+nl: Een verkoop uit voorraad maakt zelf factuur en uitgifte aan.
+
+# p
+en: Warehouse (WMS) comes with Enterprise, together with equipment and parts sales, custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
+pl: Magazyn (WMS) wchodzi w skład planu Enterprise, razem ze sprzedażą maszyn i części, integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+nl: Magazijn (WMS) zit in Enterprise, samen met materieel- en onderdelenverkoop, koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
+

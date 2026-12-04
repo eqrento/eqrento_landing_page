@@ -243,6 +243,25 @@ html:not(.js) .nav__item:hover .nav__menu, html:not(.js) .nav__item:focus-within
 .nav__sublink .icon-box img { max-width: 20px; max-height: 20px; }
 .header__cta { justify-self: end; width: 202px; padding-inline: 40px; }
 .header.is-scrolled .header__cta { height: 52px; }
+/* language switcher EN · PL · NL (4 Dec 2026, Łukasz: next to “Book a demo”, like the Podesty Rentals offer's .of-lang),
+   here on the dark header. Links to the same page in each language (i18n/build.pl sets them); the current one is
+   aria-current. The button gives up its fixed width to make room. Phones: in the menu instead (.lang--menu). */
+.header__end { justify-self: end; display: flex; align-items: center; gap: 12px; }
+.header__end .header__cta { width: auto; padding-inline: 26px; }
+/* the language switch (EN · PL · NL): as in the Podesty Rentals offer (.of-lang), i.e. the pricing page's billing switch, smaller */
+.lang {
+  display: inline-flex; flex: none; gap: 2px; padding: 3px; border-radius: 999px;
+  background: var(--white); box-shadow: 0 1px 1px rgba(0, 0, 0, .05), inset 0 0 0 1px rgba(23, 15, 4, .1);
+}
+.lang a {
+  display: grid; place-items: center; min-width: 34px; height: 30px; padding: 0 7px; border-radius: 999px;
+  font-size: 13px; font-weight: 600; line-height: 1; letter-spacing: .04em; color: var(--gray-2);
+  transition: color .3s var(--ease);
+}
+.lang a:hover { color: var(--ink); }
+.lang a[aria-current] { background: var(--gradient); color: #170f04; }
+.lang a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.lang--menu { display: none; }
 
 .burger { display: none; }
 .mobile-menu { display: none; }
@@ -279,6 +298,15 @@ html:not(.js) .nav__item:hover .nav__menu, html:not(.js) .nav__item:focus-within
 .hero__lead { font-size: var(--lead); line-height: 1.5; color: var(--gray); }
 /* headline: two short sentences, each kept on its own line (the <br>) – sized so the longer one fits */
 .hero__title { font-size: clamp(34px, 2.95vw, 56px); max-width: none; white-space: nowrap; }
+/* Polish and Dutch headline (Łukasz, 4 Dec 2026: „Twoja wypożyczalnia w pełni zautomatyzowana”): the longer line is
+   13.2em („w pełni zautomatyzowana.”) and 13.3em (“volledig geautomatiseerd.”) against the English 11.5em, so at most
+   52px on wide screens (at 56px it ran into the screen picture at 1920px) and, on phones, sized to that line like the
+   English one below (11.9 there) */
+html[lang="pl"] .hero__title, html[lang="nl"] .hero__title { font-size: clamp(34px, 2.95vw, 52px); }
+@media (max-width: 640px) {
+  html[lang="pl"] .hero__title { font-size: min(34px, calc((100vw - 2 * var(--gutter)) / 13.7)); }
+  html[lang="nl"] .hero__title { font-size: min(34px, calc((100vw - 2 * var(--gutter)) / 13.8)); }
+}
 /* three short proof points under the lead */
 .hero__chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: -8px; }
 .hero__chips li {
@@ -634,6 +662,12 @@ html:not(.js) .nav__item:hover .nav__menu, html:not(.js) .nav__item:focus-within
 @media (max-width: 1200px) { .why-card.why-card--hero { margin-bottom: 32px; } }   /* stacked cards: room for the half that sticks out */
 @media (max-width: 640px) { .why-card.why-card--hero { --cta-x: 24px; padding-bottom: calc(32px + 28px); margin-bottom: 28px; } }
 @media (max-width: 340px) { .why-card.why-card--hero { --cta-x: 18px; } }
+/* language versions (4 Dec 2026): „Umów 30-minutowe demo” and “Plan een demo van 30 min.” are longer than “Book a
+   30-minute demo” – with the three cards side by side the Polish or Dutch CTA reaches a little further into the card's
+   side padding; where even that is too narrow (1201–1279px) the label wraps to a second line inside the button, in
+   every language (English too: at about 1201–1250px its arrow used to be cut off), instead of pushing the arrow out */
+@media (min-width: 1201px) { html:not([lang="en"]) .why-card.why-card--hero { --cta-x: 24px; } }
+@media (min-width: 1201px) and (max-width: 1279px) { .why-card--hero .why-card__cta > span:first-child { white-space: normal; min-width: 0; } }
 
 /* =========================================================
    PLATFORM
@@ -1370,6 +1404,7 @@ a.int-tile--more:hover { background: transparent; border-color: #ffa41b; }
   font-size: 12px; font-weight: 600; color: var(--ink); box-shadow: inset 0 0 0 1px rgba(23, 15, 4, .14);
 }
 .case-ui__btn--bill { color: #170f04; background: var(--gradient); box-shadow: none; }
+html[lang="pl"] .case-ui__btn { padding-inline: 10px; }   /* „Dolicz” + „Odpuść” are 5px wider than the 136px column */
 .case-ui__note { padding: 10px 20px; font-size: 12px; color: #8a86a3; background: #fafafc; }
 
 .case-figure { margin-top: 6px; }
@@ -2104,6 +2139,9 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
   :root { --gutter: 40px; --section-y: 88px; }
   .nav__list { gap: 21px; }
   @media (max-width: 1320px) { .nav__list { gap: 17px; } }   /* small laptops: the 7 items still leave the logo its full width from ~1300px up */
+  /* with the language switcher beside the button (4 Dec 2026) the 7 items no longer fit below 1281px: there “Home” goes
+     (the logo is the link home) and the gaps shrink, so the logo keeps ~195px */
+  @media (min-width: 1201px) and (max-width: 1280px) { .nav__list { gap: 14px; } .nav__list > li:first-child { display: none; } }
   .hero__stage { --sw: min(64vw, 1315px); }
   .hero__content { width: 520px; }
   .why-card { padding: 40px 36px; }
@@ -2126,7 +2164,7 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
   .header__logo img { width: 190px; }
   .header.is-scrolled .header__logo img { width: 170px; }
   .nav, .header__cta { display: none; }
-  .header__inner { grid-template-columns: 1fr auto; }
+  .header__inner { grid-template-columns: 1fr auto auto; }   /* logo, language switcher, burger */
   .burger {
     display: grid; place-content: center; gap: 6px; justify-self: end;
     width: 48px; height: 48px; border-radius: 50%;
@@ -2176,6 +2214,7 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
   .mobile-menu__sub { padding: 8px 0 10px; border-bottom: 1px solid rgba(255, 255, 255, .08); }
   .mobile-menu__list .mobile-menu__sub a { padding: 9px 0 9px 16px; border-bottom: 0; font-size: 19px; }
   .mobile-menu__cta { width: 100%; flex: none; }   /* flex: none – on short screens the column used to squeeze the button below its 56px */
+  .mobile-menu__end { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; flex: none; }
   .mobile-menu { overflow-y: auto; overscroll-behavior: contain; }   /* if the list still does not fit (very short screens, landscape) the menu scrolls instead of squashing anything */
   body.menu-open { overflow: hidden; }
   /* short phone screens (browser bars shown): tighter list so the button keeps its full size without scrolling */
@@ -2278,6 +2317,11 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
 @media (max-width: 640px) {
   :root { --gutter: 20px; --header-h: 80px; --section-y: 64px; --lead: 16px; }
   .header__logo img { width: 206px; }   /* ~42 px tall: level with the tallest client logos */
+  /* phones: no room for the language switcher beside the logo and the burger – it moves into the menu, above the button */
+  .header__inner { grid-template-columns: 1fr auto; }
+  .header__end { display: none; }
+  .lang--menu { display: inline-flex; }
+  .lang--menu a { min-width: 44px; height: 38px; padding: 0 10px; font-size: 15px; }
   .header.is-scrolled { --header-h: 64px; }
   .header.is-scrolled .header__logo img { width: 185px; }
 
@@ -2579,4 +2623,15 @@ textarea.demo__input { height: auto; min-height: 96px; padding: 13px 16px; line-
   .why-card { padding-inline: 18px; }
   .why-card__cta { font-size: 14px; padding-left: 18px; gap: 6px; }
   .why-card__cta .btn__icon { width: 40px; height: 40px; }
+}
+/* phones, Polish and Dutch pages (language versions, 4 Dec 2026): a button is never wider than its box. A label that
+   does not fit („Umów 30-minutowe demo” in a narrow card) wraps to a second line inside the button instead of pushing
+   the button out of its card or off the screen; a one-line button keeps its 56px (6 + 44px arrow + 6), a two-line one
+   too. Not on the English pages: their buttons were fitted to their labels one by one (rules above), and a label that
+   fits to the pixel there would wrap. */
+@media (max-width: 640px) {
+  html:not([lang="en"]) .btn { max-width: 100%; height: auto; min-height: 56px; }
+  html:not([lang="en"]) .btn--arrow { padding-block: 6px; }
+  html:not([lang="en"]) .btn > span:first-child:not(.btn__icon) { white-space: normal; min-width: 0; }
+  html:not([lang="en"]) .btn:not(.btn--arrow) { padding-inline: 20px; white-space: normal; text-align: center; }   /* text straight in the button */
 }

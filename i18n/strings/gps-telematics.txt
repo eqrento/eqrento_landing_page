@@ -1,0 +1,1038 @@
+# EQrento translations – gps-telematics.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: GPS for Rental Fleets – Every Engine Hour on the Invoice | EQrento
+pl: GPS dla wypożyczalni – każda motogodzina na fakturze | EQrento
+nl: GPS voor verhuurvloten – elk draaiuur op de factuur | EQrento
+
+# meta[content=description]
+en: GPS trackers for rental fleets from €4 per machine per month. Engine hours from the ignition, overuse checked against the contract and added to the invoice after your approval.
+pl: Urządzenia GPS dla wypożyczalni od 4 € za maszynę miesięcznie. Motogodziny z sygnału zapłonu, nadgodziny porównywane z umową i doliczane do faktury po Twojej akceptacji.
+nl: GPS-trackers voor verhuurvloten vanaf €4 per machine per maand. Draaiuren via het contact, overuren getoetst aan het contract en na jouw goedkeuring op de factuur.
+
+# span.gl-pill__lead
+en: GPS for rental fleets
+pl: GPS dla wypożyczalni
+nl: GPS voor verhuurvloten
+
+# span.gl-pill__rest
+en: from <span data-price-quote="gps-month">€4</span> per machine / month
+pl: od <span data-price-quote="gps-month">4 €</span> za maszynę miesięcznie
+nl: vanaf <span data-price-quote="gps-month">€4</span> per machine / maand
+
+# h1.gl-hero__title
+en: Every hour your machines work. <em>On&nbsp;the&nbsp;invoice.</em>
+pl: Każda godzina pracy Twoich maszyn. <em>Na&nbsp;fakturze.</em>
+nl: Elk uur dat je machines werken. <em>Op&nbsp;de&nbsp;factuur.</em>
+
+# p.lead
+en: A Teltonika tracker on every machine. EQrento counts engine hours from the ignition, checks them against the rental contract and flags weekend, holiday and overtime work. You approve, and it goes on the invoice with a PDF report as&nbsp;proof.
+pl: Urządzenie Teltonika na każdej maszynie. EQrento liczy motogodziny z sygnału zapłonu, porównuje je z umową najmu i wychwytuje pracę w weekendy, w święta i w nadgodzinach. Ty zatwierdzasz, a dopłata trafia na fakturę z raportem PDF jako&nbsp;dowodem.
+nl: Een Teltonika-tracker op elke machine. EQrento telt de draaiuren via het contact, toetst ze aan het huurcontract en signaleert weekendwerk, werk op feestdagen en overuren. Jij keurt goed en het gaat op de factuur, met een pdf-rapport als&nbsp;bewijs.
+
+# li
+en: Engine hours from the ignition, not from guesswork
+pl: Motogodziny z sygnału zapłonu, a nie na oko
+nl: Draaiuren via het contact, niet met de natte vinger
+
+# li
+en: Overuse checked against each contract automatically
+pl: Nadgodziny automatycznie porównywane z każdą umową
+nl: Overuren automatisch getoetst aan elk contract
+
+# li
+en: Device <span data-price-quote="gps-device">€69</span>, no <span class="nowrap">multi-year</span> contract to lock you&nbsp;in
+pl: Urządzenie za <span data-price-quote="gps-device">69 €</span>, bez wiązania się umową na&nbsp;lata
+nl: Tracker <span data-price-quote="gps-device">€69</span>, geen meerjarig contract waar je aan&nbsp;vastzit
+
+# span
+en: Calculate your savings
+pl: Oblicz oszczędności
+nl: Bereken je besparing
+
+# a.btn
+en: Order a pilot
+pl: Poproś o pilotaż
+nl: Vraag een pilot aan
+
+# p.sr-only
+en: Example of an overuse report (demo data)
+pl: Przykładowy raport nadgodzin (dane demonstracyjne)
+nl: Voorbeeld van een overurenrapport (demogegevens)
+
+# span.gl-tag
+en: Overuse
+pl: Nadgodziny
+nl: Overuren
+
+# b
+en: SL-104 · Scissor lift 10&nbsp;m
+pl: SL-104 · Podnośnik nożycowy 10&nbsp;m
+nl: SL-104 · Schaarlift 10&nbsp;m
+
+# small
+en: Contract <span class="nowrap">DEMO-2027-0412</span> · <span class="nowrap">Mon–Fri, 8&nbsp;h/day</span>
+pl: Umowa <span class="nowrap">DEMO-2027-0412</span> · <span class="nowrap">pn.–pt., 8&nbsp;h/dzień</span>
+nl: Contract <span class="nowrap">DEMO-2027-0412</span> · <span class="nowrap">ma–vr, 8&nbsp;uur/dag</span>
+
+# li
+en: Mon
+pl: Pn
+nl: Ma
+
+# li
+en: Tue
+pl: Wt
+nl: Di
+
+# li
+en: Wed
+pl: Śr
+nl: Wo
+
+# li
+en: Thu
+pl: Cz
+nl: Do
+
+# li
+en: Fri
+pl: Pt
+nl: Vr
+
+# li
+en: Sat
+pl: So
+nl: Za
+
+# li
+en: Sun
+pl: Nd
+nl: Zo
+
+# span
+en: Within contract
+pl: W ramach umowy
+nl: Binnen contract
+
+# span.is-over
+en: Outside contract
+pl: Poza umową
+nl: Buiten contract
+
+# span
+en: Saturday 13&nbsp;March&nbsp;2027 · <span class="nowrap">07:12–13:40</span>
+pl: Sobota 13&nbsp;marca&nbsp;2027 · <span class="nowrap">07:12–13:40</span>
+nl: Zaterdag 13&nbsp;maart&nbsp;2027 · <span class="nowrap">07:12–13:40</span>
+
+# b
+en: 6.5&nbsp;h
+pl: 6,5&nbsp;h
+nl: 6,5&nbsp;uur
+
+# span
+en: Extra day at contract&nbsp;rate
+pl: Dodatkowy dzień po stawce z umowy
+nl: Extra dag tegen&nbsp;contracttarief
+
+# span.gl-mini
+en: Add to invoice
+pl: Do faktury
+nl: Factureren
+
+# span.gl-mini
+en: Dismiss
+pl: Odrzuć
+nl: Afwijzen
+
+# p.kicker
+en: The problem
+pl: Problem
+nl: Het probleem
+
+# h2.h2
+en: Your machines work more than you invoice
+pl: Twoje maszyny pracują więcej, niż fakturujesz
+nl: Je machines werken meer dan je factureert
+
+# p.lead
+en: Nobody is cheating. The customer has a deadline, the machine is on site, and nobody compares the hour meter with the&nbsp;contract.
+pl: Nikt nie oszukuje. Klient goni termin, maszyna jest u klienta, a licznika motogodzin nikt nie porównuje z umową.
+nl: Niemand speelt vals. De klant heeft een deadline, de machine staat bij de klant en niemand vergelijkt de urenteller met het&nbsp;contract.
+
+# h3
+en: Weekends and holidays
+pl: Weekendy i święta
+nl: Weekenden en feestdagen
+
+# p
+en: Rented Monday to Friday, working on Saturday. The invoice still says five&nbsp;days.
+pl: Wynajęta od poniedziałku do piątku, pracuje w sobotę. A na fakturze wciąż pięć&nbsp;dni.
+nl: Gehuurd van maandag tot en met vrijdag, aan het werk op zaterdag. Op de factuur staan nog steeds vijf&nbsp;dagen.
+
+# h3
+en: Double shifts
+pl: Praca na dwie zmiany
+nl: Dubbele diensten
+
+# p
+en: The contract says 8 hours a day. The machine runs 14. The hour meter knows, the invoice does&nbsp;not.
+pl: W umowie jest 8 godzin dziennie. Maszyna pracuje 14. Licznik o tym wie, faktura już&nbsp;nie.
+nl: In het contract staat 8 uur per dag. De machine draait er 14. De urenteller weet het, de factuur&nbsp;niet.
+
+# h3
+en: Night work
+pl: Praca w nocy
+nl: Nachtwerk
+
+# p
+en: The contract covers daytime work. The machine also runs at night, and nobody adds it to the&nbsp;invoice.
+pl: Umowa obejmuje pracę w dzień. Maszyna pracuje też nocą, a nikt nie dolicza tego do&nbsp;faktury.
+nl: Het contract gaat uit van werk overdag. De machine draait ook ’s nachts, en niemand zet dat op de&nbsp;factuur.
+
+# h2.h2
+en: From GPS to invoice in six steps
+pl: Od GPS do faktury w sześciu krokach
+nl: Van GPS tot factuur in zes stappen
+
+# p.lead
+en: The same flow that runs in the full EQrento platform, available as a standalone GPS&nbsp;module.
+pl: Ten sam proces co w pełnej platformie EQrento – dostępny jako osobny moduł&nbsp;GPS.
+nl: Hetzelfde proces als in het volledige EQrento-platform, beschikbaar als losse&nbsp;GPS-module.
+
+# b
+en: Tracker
+pl: Urządzenie GPS
+nl: Tracker
+
+# span.gl-step__text
+en: Teltonika device on the machine: position, ignition and battery&nbsp;voltage.
+pl: Urządzenie Teltonika na maszynie: pozycja, zapłon i napięcie akumulatora.
+nl: Teltonika-apparaat op de machine: positie, contact en&nbsp;accuspanning.
+
+# b
+en: Engine hours
+pl: Motogodziny
+nl: Draaiuren
+
+# span.gl-step__text
+en: Every <span class="nowrap">ignition-on</span> period is logged with start, end and&nbsp;location.
+pl: Każdy okres z włączonym zapłonem jest zapisywany: start, koniec i&nbsp;lokalizacja.
+nl: Elke periode met het contact aan wordt vastgelegd met start, einde en&nbsp;locatie.
+
+# b
+en: Contract check
+pl: Porównanie z umową
+nl: Contracttoets
+
+# span.gl-step__text
+en: Hours are compared with the rental period, working days and daily&nbsp;limit.
+pl: Godziny są porównywane z okresem najmu, dniami pracy i dziennym limitem.
+nl: De uren worden vergeleken met de huurperiode, de werkdagen en de&nbsp;daglimiet.
+
+# b
+en: Overuse flagged
+pl: Wykryte przekroczenia
+nl: Afwijkingen gesignaleerd
+
+# span.gl-step__text
+en: Weekends, holidays, night work and overtime land in one&nbsp;report.
+pl: Weekendy, święta, praca w nocy i nadgodziny trafiają do jednego&nbsp;raportu.
+nl: Weekenden, feestdagen, nachtwerk en overuren komen in één&nbsp;rapport.
+
+# b
+en: Your approval
+pl: Twoja akceptacja
+nl: Jouw akkoord
+
+# span.gl-step__text
+en: You decide what to charge. Nothing goes to the customer without&nbsp;you.
+pl: Ty decydujesz, co doliczyć. Bez Twojej zgody nic nie trafia do&nbsp;klienta.
+nl: Jij bepaalt wat je doorbelast. Zonder jou gaat er niets naar de&nbsp;klant.
+
+# span.gl-step__text
+en: The extra line goes on the invoice with a PDF report as&nbsp;proof.
+pl: Dodatkowa pozycja trafia na fakturę z raportem PDF jako&nbsp;dowodem.
+nl: De extra regel komt op de factuur, met een pdf-rapport als&nbsp;bewijs.
+
+# p.kicker
+en: Report
+pl: Raport
+nl: Rapport
+
+# h3
+en: Telematics and contract, side by side
+pl: Telematyka i umowa obok siebie
+nl: Telematica en contract naast elkaar
+
+# p
+en: One list of every machine that worked outside its contract this&nbsp;month.
+pl: Jedna lista wszystkich maszyn, które w tym miesiącu pracowały poza&nbsp;umową.
+nl: Eén lijst met alle machines die deze maand buiten hun contract hebben&nbsp;gewerkt.
+
+# th
+en: Machine
+pl: Maszyna
+nl: Machine
+
+# th
+en: Customer
+pl: Klient
+nl: Klant
+
+# th
+en: Event
+pl: Zdarzenie
+nl: Gebeurtenis
+
+# th.is-num
+en: Hours
+pl: Godziny
+nl: Uren
+
+# td
+en: SL-104
+pl: =
+nl: =
+
+# td
+en: DEMO BUILD Ltd.
+pl: =
+nl: =
+
+# span.gl-tag
+en: Saturday
+pl: Sobota
+nl: Zaterdag
+
+# td
+en: BL-218
+pl: =
+nl: =
+
+# td
+en: DEMO LOGISTICS BV
+pl: =
+nl: =
+
+# span.gl-tag
+en: Overtime
+pl: Nadgodziny
+nl: Overuren
+
+# td
+en: TH-031
+pl: =
+nl: =
+
+# td
+en: DEMO CIVIL Ltd.
+pl: =
+nl: =
+
+# td
+en: SL-087
+pl: =
+nl: =
+
+# td
+en: DEMO EVENTS BV
+pl: =
+nl: =
+
+# p
+en: After approval the extra line is added automatically, with the report&nbsp;attached.
+pl: Po akceptacji dodatkowa pozycja trafia na fakturę automatycznie, z raportem w&nbsp;załączniku.
+nl: Na goedkeuring wordt de extra regel automatisch toegevoegd, met het rapport als&nbsp;bijlage.
+
+# th
+en: Item
+pl: Pozycja
+nl: Omschrijving
+
+# th.is-num
+en: Qty
+pl: Ilość
+nl: Aantal
+
+# th.is-num
+en: Amount
+pl: Kwota
+nl: Bedrag
+
+# td
+en: Rental SL-104, <span class="nowrap">1–19 March 2027</span>
+pl: Wynajem SL-104, <span class="nowrap">1–19 marca 2027</span>
+nl: Huur SL-104, <span class="nowrap">1–19 maart 2027</span>
+
+# td.is-num
+en: 15 days
+pl: 15 dni
+nl: 15 dagen
+
+# td
+en: Transport delivery and collection
+pl: Transport: dostawa i odbiór
+nl: Transport: levering en ophaling
+
+# td
+en: Extra day: Saturday 13&nbsp;March&nbsp;2027 (GPS&nbsp;report)
+pl: Dodatkowy dzień: sobota 13&nbsp;marca&nbsp;2027 (raport&nbsp;GPS)
+nl: Extra dag: zaterdag 13&nbsp;maart&nbsp;2027 (GPS-rapport)
+
+# td.is-num
+en: 1 day
+pl: 1 dzień
+nl: 1 dag
+
+# td
+en: Total net
+pl: Razem netto
+nl: Totaal excl. btw
+
+# p.kicker
+en: Live map
+pl: Mapa na żywo
+nl: Live kaart
+
+# h2.h2
+en: Every machine on one map
+pl: Wszystkie maszyny na jednej mapie
+nl: Al je machines op één kaart
+
+# p.lead
+en: See where each machine is right now, across Europe. Click a pin for the machine’s address, signal and&nbsp;battery.
+pl: Zobacz, gdzie jest teraz każda maszyna – w całej Europie. Kliknij znacznik, by sprawdzić jej adres, sygnał i stan&nbsp;akumulatora.
+nl: Bekijk waar elke machine nu staat, in heel Europa. Klik op een pin voor het adres, het signaal en de&nbsp;accu.
+
+# img[alt]
+en: The live map in EQrento: machines marked across Europe, and a pop-up with one machine’s address, signal, inspection date and maintenance due date
+pl: Mapa na żywo w EQrento: maszyny w całej Europie i okienko z adresem, sygnałem, datą przeglądu i terminem konserwacji jednej z nich
+nl: De live kaart in EQrento: machines verspreid over Europa, en een pop-up met het adres, het signaal, de keuringsdatum en de onderhoudsdatum van één machine
+
+# text
+en: GPS + mobile data
+pl: GPS + GSM
+nl: GPS + mobiel net
+
+# text
+en: Ignition
+pl: Zapłon
+nl: Contact
+
+# text
+en: Power
+pl: Zasilanie
+nl: Voeding
+
+# text
+en: Ground
+pl: Masa
+nl: Massa
+
+# text
+en: GPS tracker
+pl: Urządzenie GPS
+nl: GPS-tracker
+
+# p.kicker
+en: The device
+pl: Urządzenie
+nl: De tracker
+
+# h2.h2
+en: Three inputs.<br>All you need for&nbsp;billing.
+pl: Trzy wejścia.<br>Wszystko, czego potrzebujesz do&nbsp;fakturowania.
+nl: Drie ingangen.<br>Alles wat je nodig hebt om te&nbsp;factureren.
+
+# p.lead
+en: A proven Teltonika tracker, connected to the machine’s ignition and battery. Your mechanic can install it with our <span class="nowrap">step-by-step</span>&nbsp;guide.
+pl: Sprawdzone urządzenie Teltonika, podłączone do zapłonu i akumulatora maszyny. Twój mechanik zamontuje je sam według naszej instrukcji krok po&nbsp;kroku.
+nl: Een beproefde Teltonika-tracker, aangesloten op het contact en de accu van de machine. Je monteur installeert hem zelf met onze stapsgewijze&nbsp;handleiding.
+
+# h3
+en: Ignition: engine hours
+pl: Zapłon: motogodziny
+nl: Contact: draaiuren
+
+# p
+en: The yellow wire goes to the ignition. Every minute the machine is switched on counts towards its engine&nbsp;hours.
+pl: Żółty przewód podłącza się do zapłonu. Każda minuta, w której maszyna jest włączona, wlicza się do jej&nbsp;motogodzin.
+nl: De gele draad gaat naar het contact. Elke minuut dat de machine aanstaat, telt mee voor de&nbsp;draaiuren.
+
+# h3
+en: Battery voltage
+pl: Napięcie akumulatora
+nl: Accuspanning
+
+# p
+en: See the battery condition of every machine in the report, useful for electric scissor lifts and machines standing idle on&nbsp;site.
+pl: W raporcie widzisz stan akumulatora każdej maszyny. Przydaje się to przy elektrycznych podnośnikach nożycowych i maszynach, które stoją bezczynnie u&nbsp;klienta.
+nl: Je ziet in het rapport de accuconditie van elke machine: handig bij elektrische schaarhoogwerkers en machines die bij de klant&nbsp;stilstaan.
+
+# h3
+en: GPS position
+pl: Pozycja GPS
+nl: GPS-positie
+
+# p
+en: Where every machine is right now and where it worked. Find machines faster at&nbsp;collection.
+pl: Gdzie jest teraz każda maszyna i gdzie pracowała. Przy odbiorze szybciej ją&nbsp;znajdziesz.
+nl: Waar elke machine nu staat en waar hij heeft gewerkt. Zo vind je machines sneller bij het&nbsp;ophalen.
+
+# p.kicker
+en: Calculator
+pl: Kalkulator
+nl: Rekentool
+
+# h2.h2
+en: What would you save?
+pl: Ile możesz zaoszczędzić?
+nl: Hoeveel bespaar je?
+
+# p.lead
+en: Enter what you pay today and how often machines work beyond the contract. Default values are cautious examples, not a&nbsp;promise.
+pl: Podaj, ile płacisz dziś i jak często maszyny pracują ponad umowę. Wartości domyślne to ostrożne przykłady, a nie&nbsp;obietnica.
+nl: Geef aan wat je nu betaalt en hoe vaak machines buiten het contract werken. De standaardwaarden zijn voorzichtige voorbeelden, geen&nbsp;belofte.
+
+# h3.gl-calc__group
+en: Your fleet today
+pl: Twoja flota dziś
+nl: Je vloot nu
+
+# label
+en: Machines in your fleet
+pl: Maszyny w Twojej flocie
+nl: Machines in je vloot
+
+# output
+en: 80 units
+pl: 80 maszyn
+nl: 80 machines
+
+# label
+en: Machines with telematics today
+pl: Maszyny, które już mają telematykę
+nl: Machines die al telematica hebben
+
+# output
+en: 40 units
+pl: 40 maszyn
+nl: 40 machines
+
+# p.gl-field__hint
+en: Set to 0 if you have no GPS yet
+pl: Ustaw 0, jeśli nie masz jeszcze GPS
+nl: Zet op 0 als je nog geen GPS hebt
+
+# label
+en: What you pay per machine per month
+pl: Ile płacisz za maszynę miesięcznie
+nl: Wat je per machine per maand betaalt
+
+# p.gl-field__hint
+en: Take the amount from your current telematics invoice
+pl: Kwotę znajdziesz na obecnej fakturze za telematykę
+nl: Neem het bedrag over van je huidige telematicafactuur
+
+# h3.gl-calc__group
+en: Work beyond the contract
+pl: Praca ponad umowę
+nl: Werk buiten het contract
+
+# label
+en: Average daily rental rate
+pl: Średnia dzienna stawka najmu
+nl: Gemiddeld huurtarief per dag
+
+# label
+en: Unbilled extra days per 10 machines per month
+pl: Niezafakturowane dodatkowe dni na 10 maszyn w miesiącu
+nl: Niet-gefactureerde extra dagen per 10 machines per maand
+
+# output
+en: 2 days
+pl: 2 dni
+nl: 2 dagen
+
+# p.gl-field__hint
+en: Saturdays, holidays, night work, double shifts
+pl: Soboty, święta, praca w nocy, dwie zmiany
+nl: Zaterdagen, feestdagen, nachtwerk, dubbele diensten
+
+# p.kicker
+en: Your monthly result
+pl: Twój wynik miesięczny
+nl: Je resultaat per maand
+
+# p.gl-calc__big
+en: €1,920 <small>more per month</small>
+pl: 1920 € <small>więcej miesięcznie</small>
+nl: €1.920 <small>meer per maand</small>
+
+# p.gl-calc__sub
+en: Lower telematics cost and extra days on the invoice, for the whole fleet.
+pl: Niższy koszt telematyki i dodatkowe dni na fakturze – dla całej floty.
+nl: Lagere telematicakosten en extra dagen op de factuur, voor de hele vloot.
+
+# h3.gl-calc__head
+en: Telematics cost
+pl: Koszt telematyki
+nl: Telematicakosten
+
+# dt
+en: Today
+pl: Dziś
+nl: Nu
+
+# dd
+en: €480 / month
+pl: 480 € / mies.
+nl: €480 / maand
+
+# dt
+en: EQrento GPS on the whole fleet
+pl: EQrento GPS na całej flocie
+nl: EQrento GPS op de hele vloot
+
+# dd
+en: €320 / month
+pl: 320 € / mies.
+nl: €320 / maand
+
+# dt
+en: <span class="nowrap">One-time</span> devices (<span data-price-quote="gps-device">€69</span> each)
+pl: Urządzenia, jednorazowo (<span data-price-quote="gps-device">69 €</span> za sztukę)
+nl: Trackers, eenmalig (<span data-price-quote="gps-device">€69</span> per stuk)
+
+# h3.gl-calc__head
+en: Revenue you can invoice
+pl: Przychód do zafakturowania
+nl: Omzet die je kunt factureren
+
+# dt
+en: Extra days found
+pl: Wykryte dodatkowe dni
+nl: Gevonden extra dagen
+
+# dd
+en: €1,760 / month
+pl: 1760 € / mies.
+nl: €1.760 / maand
+
+# dt
+en: Devices paid back in
+pl: Zwrot kosztu urządzeń
+nl: Terugverdientijd trackers
+
+# dd
+en: 3 months
+pl: 3 miesiące
+nl: 3 maanden
+
+# p.gl-calc__note
+en: Estimate based on your inputs. EQrento GPS: <span data-price-quote="gps-month">€4</span> per machine per month, minimum <span data-price-quote="gps-minimum">€100</span> per month. Device cost is shown separately and not included in the monthly result. Whether you invoice extra days depends on your contract&nbsp;terms.
+pl: Szacunek na podstawie Twoich danych. EQrento GPS: <span data-price-quote="gps-month">4 €</span> za maszynę miesięcznie, minimum <span data-price-quote="gps-minimum">100 €</span> miesięcznie. Koszt urządzeń pokazujemy osobno i nie wliczamy go do wyniku miesięcznego. To, czy zafakturujesz dodatkowe dni, zależy od warunków Twoich&nbsp;umów.
+nl: Schatting op basis van jouw invoer. EQrento GPS: <span data-price-quote="gps-month">€4</span> per machine per maand, minimaal <span data-price-quote="gps-minimum">€100</span> per maand. De kosten van de trackers staan apart en tellen niet mee in het maandresultaat. Of je extra dagen kunt factureren, hangt af van je&nbsp;contractvoorwaarden.
+
+# p.kicker
+en: Compare
+pl: Porównanie
+nl: Vergelijking
+
+# h2.h2
+en: Built for rental billing, priced for rental fleets
+pl: Stworzony do rozliczania najmu, wyceniony dla wypożyczalni
+nl: Gebouwd voor verhuurfacturatie, geprijsd voor verhuurvloten
+
+# span.gl-cmp__name
+en: EQrento GPS
+pl: =
+nl: =
+
+# span.gl-cmp__sub
+en: standalone module
+pl: osobny moduł
+nl: losse module
+
+# span.gl-cmp__name
+en: Typical telematics
+pl: Typowa telematyka
+nl: Gangbare telematica
+
+# span.gl-cmp__sub
+en: subscription
+pl: abonament
+nl: abonnement
+
+# th
+en: Device
+pl: Urządzenie
+nl: Tracker
+
+# span.nowrap
+en: one-time
+pl: jednorazowo
+nl: eenmalig
+
+# td
+en: often €120–150
+pl: często 120–150 €
+nl: vaak €120–150
+
+# th
+en: Monthly per machine
+pl: Miesięcznie za maszynę
+nl: Per machine per maand
+
+# td.is-us
+en: <span data-price-quote="gps-month">€4</span>, minimum <span data-price-quote="gps-minimum">€100</span> per&nbsp;fleet
+pl: <span data-price-quote="gps-month">4 €</span>, minimum <span data-price-quote="gps-minimum">100 €</span> za&nbsp;flotę
+nl: <span data-price-quote="gps-month">€4</span>, minimaal <span data-price-quote="gps-minimum">€100</span> per&nbsp;vloot
+
+# td
+en: often €8–15
+pl: często 8–15 €
+nl: vaak €8–15
+
+# th
+en: Contract length
+pl: Okres umowy
+nl: Contractduur
+
+# td.is-us
+en: No <span class="nowrap">multi-year</span> <span class="nowrap">lock-in</span>
+pl: Bez wieloletniego zobowiązania
+nl: Geen meerjarige verplichting
+
+# td
+en: often 36 months or&nbsp;longer
+pl: często 36 miesięcy lub&nbsp;dłużej
+nl: vaak 36 maanden of&nbsp;langer
+
+# th
+en: Overuse checked against rental contracts
+pl: Nadgodziny porównywane z umowami najmu
+nl: Overuren getoetst aan huurcontracten
+
+# td.is-us
+en: Yes, automatically
+pl: Tak, automatycznie
+nl: Ja, automatisch
+
+# td
+en: Usually a separate export
+pl: Zwykle osobny eksport
+nl: Meestal een losse export
+
+# th
+en: Extra line on the invoice after&nbsp;approval
+pl: Dodatkowa pozycja na fakturze po&nbsp;akceptacji
+nl: Extra factuurregel na&nbsp;goedkeuring
+
+# td.is-us
+en: Yes, with PDF proof
+pl: Tak, z dowodem w PDF
+nl: Ja, met pdf als bewijs
+
+# td
+en: Manual
+pl: Ręcznie
+nl: Handmatig
+
+# th
+en: Full rental software when you need&nbsp;it
+pl: Pełny system dla wypożyczalni, kiedy go&nbsp;potrzebujesz
+nl: Volledige verhuursoftware wanneer je die nodig&nbsp;hebt
+
+# td.is-us
+en: Offers, contracts, transport, service, invoicing
+pl: Oferty, umowy, transport, serwis, fakturowanie
+nl: Offertes, contracten, transport, service, facturatie
+
+# p.gl-note
+en: Market prices are indicative and vary by supplier, fleet size and contract. Check your own invoice in the calculator&nbsp;above.
+pl: Ceny rynkowe są orientacyjne i zależą od dostawcy, wielkości floty i umowy. Sprawdź kwotę z własnej faktury w kalkulatorze&nbsp;powyżej.
+nl: Marktprijzen zijn indicatief en verschillen per leverancier, vlootgrootte en contract. Reken met je eigen factuur in de rekentool&nbsp;hierboven.
+
+# p.kicker
+en: Already have telematics?
+pl: Masz już telematykę?
+nl: Heb je al telematica?
+
+# h2.gl-box__title
+en: Keep it. Connect&nbsp;it.
+pl: Zostaw ją. Połącz z EQrento.
+nl: Houd wat je hebt. Koppel&nbsp;het.
+
+# p
+en: Locked into a telematics contract or running OEM telematics on new machines? EQrento connects to it, so overuse still goes on the invoice. Use our tracker only on machines that have&nbsp;nothing.
+pl: Wiąże Cię umowa z dostawcą telematyki albo nowe maszyny mają fabryczną telematykę? EQrento połączy się z nią, więc nadgodziny i tak trafią na fakturę. Nasze urządzenie montujesz tylko w maszynach bez żadnej&nbsp;telematyki.
+nl: Zit je vast aan een telematicacontract of gebruik je OEM-telematica op nieuwe machines? EQrento koppelt ermee, zodat overuren toch op de factuur komen. Gebruik onze tracker alleen op machines die nog niets&nbsp;hebben.
+
+# p.kicker
+en: Accounting
+pl: Księgowość
+nl: Boekhouding
+
+# h2.gl-box__title
+en: Invoices where your accountant expects them
+pl: Faktury tam, gdzie czeka na nie księgowość
+nl: Facturen waar je boekhouder ze verwacht
+
+# p
+en: Invoices with overuse lines can be sent on to your accounting&nbsp;system.
+pl: Faktury z pozycjami za nadgodziny prześlesz dalej do swojego systemu&nbsp;księgowego.
+nl: Facturen met regels voor overuren kun je doorsturen naar je&nbsp;boekhoudsysteem.
+
+# h2.h2
+en: Simple pricing per machine
+pl: Prosta cena za maszynę
+nl: Eenvoudige prijs per machine
+
+# p.lead
+en: Start with GPS. Use the rest of EQrento whenever you are&nbsp;ready.
+pl: Zacznij od GPS. Resztę EQrento włączysz, kiedy&nbsp;zechcesz.
+nl: Begin met GPS. Gebruik de rest van EQrento zodra je er klaar voor&nbsp;bent.
+
+# p.gl-price__per
+en: per machine
+pl: za maszynę
+nl: per machine
+
+# li
+en: Teltonika GPS tracker
+pl: Urządzenie GPS Teltonika
+nl: GPS-tracker van Teltonika
+
+# li
+en: Ignition, power and GPS inputs
+pl: Wejścia: zapłon, zasilanie i GPS
+nl: Ingangen voor contact, voeding en GPS
+
+# li
+en: <span class="nowrap">Step-by-step</span> installation guide
+pl: Instrukcja montażu krok po kroku
+nl: Stapsgewijze installatiehandleiding
+
+# h3.gl-price__name
+en: GPS subscription
+pl: Abonament GPS
+nl: GPS-abonnement
+
+# small
+en: / month
+pl: / mies.
+nl: / maand
+
+# p.gl-price__per
+en: per machine, minimum <span data-price-quote="gps-minimum">€100</span> per&nbsp;month
+pl: za maszynę, minimum <span data-price-quote="gps-minimum">100 €</span> miesięcznie
+nl: per machine, minimaal <span data-price-quote="gps-minimum">€100</span> per&nbsp;maand
+
+# li
+en: Live position and engine hours
+pl: Pozycja na żywo i motogodziny
+nl: Live positie en draaiuren
+
+# li
+en: Overuse report against contracts
+pl: Raport nadgodzin względem umów
+nl: Overurenrapport per contract
+
+# li
+en: Approval and invoice line with PDF proof
+pl: Akceptacja i pozycja na fakturze z dowodem w PDF
+nl: Goedkeuring en factuurregel met pdf-bewijs
+
+# li
+en: Battery voltage in the report
+pl: Napięcie akumulatora w raporcie
+nl: Accuspanning in het rapport
+
+# li
+en: Unlimited users
+pl: Bez limitu użytkowników
+nl: Onbeperkt gebruikers
+
+# h3.gl-price__name
+en: Full platform
+pl: Pełna platforma
+nl: Volledig platform
+
+# span.gl-price__from
+en: from
+pl: od
+nl: vanaf
+
+# p.gl-price__per
+en: billed yearly&nbsp;– <a href="pricing">see all plans</a>
+pl: przy płatności rocznej – <a href="pricing">zobacz wszystkie plany</a>
+nl: bij jaarlijkse betaling – <a href="pricing">bekijk alle pakketten</a>
+
+# li
+en: Transport with driver app
+pl: Transport z aplikacją kierowcy
+nl: Transport met chauffeursapp
+
+# li
+en: Service and invoicing
+pl: Serwis i fakturowanie
+nl: Service en facturatie
+
+# li
+en: AI Assistant as an <span class="nowrap">add-on</span>
+pl: Asystent AI jako dodatek
+nl: AI-assistent als <span class="nowrap">add-on</span>
+
+# li
+en: 10 machines <b>€100 / month</b>
+pl: 10 maszyn <b>100 € / mies.</b>
+nl: 10 machines <b>€100 / mnd</b>
+
+# li
+en: 25 machines <b>€100 / month</b>
+pl: 25 maszyn <b>100 € / mies.</b>
+nl: 25 machines <b>€100 / mnd</b>
+
+# li
+en: 50 machines <b>€200 / month</b>
+pl: 50 maszyn <b>200 € / mies.</b>
+nl: 50 machines <b>€200 / mnd</b>
+
+# li
+en: 150 machines <b>€600 / month</b>
+pl: 150 maszyn <b>600 € / mies.</b>
+nl: 150 machines <b>€600 / mnd</b>
+
+# h2.h2
+en: Questions rental companies ask
+pl: Pytania, które zadają wypożyczalnie
+nl: Vragen die verhuurbedrijven stellen
+
+# span
+en: Do I need the full EQrento system to use GPS?
+pl: Czy do korzystania z GPS potrzebuję pełnego systemu EQrento?
+nl: Heb ik het volledige EQrento-systeem nodig om GPS te gebruiken?
+
+# p
+en: No. The GPS module works on its own, with reports and overuse detection. To check overuse, EQrento needs the rental period of each machine: enter it in EQrento or import it from Excel. The rest of the platform is there when you want&nbsp;it.
+pl: Nie. Moduł GPS działa samodzielnie – z raportami i wykrywaniem nadgodzin. Żeby je sprawdzać, EQrento potrzebuje okresu najmu każdej maszyny: wpisz go w EQrento albo zaimportuj z Excela. Resztę platformy włączysz, kiedy&nbsp;zechcesz.
+nl: Nee. De GPS-module werkt zelfstandig, met rapporten en detectie van overuren. Om overuren te controleren, heeft EQrento de huurperiode van elke machine nodig: vul die in EQrento in of importeer ze uit Excel. De rest van het platform staat klaar wanneer je het&nbsp;wilt.
+
+# span
+en: How are engine hours counted?
+pl: Jak liczone są motogodziny?
+nl: Hoe worden draaiuren geteld?
+
+# p
+en: The tracker is connected to the ignition. Every period when the machine is switched on is logged with start time, end time and location, and added up as engine&nbsp;hours.
+pl: Urządzenie jest podłączone do zapłonu. Każdy okres, w którym maszyna jest włączona, jest zapisywany z godziną rozpoczęcia, zakończenia i lokalizacją, a następnie doliczany do&nbsp;motogodzin.
+nl: De tracker is aangesloten op het contact. Elke periode waarin de machine aanstaat, wordt vastgelegd met begintijd, eindtijd en locatie, en opgeteld tot&nbsp;draaiuren.
+
+# span
+en: Who installs the device?
+pl: Kto montuje urządzenie?
+nl: Wie installeert de tracker?
+
+# p
+en: Usually your own mechanic, with our <span class="nowrap">step-by-step</span> guide. The tracker needs power, ground and the ignition&nbsp;signal.
+pl: Zwykle Twój mechanik, według naszej instrukcji krok po kroku. Urządzenie potrzebuje zasilania, masy i sygnału&nbsp;zapłonu.
+nl: Meestal je eigen monteur, met onze stapsgewijze handleiding. De tracker heeft voeding, massa en het contactsignaal&nbsp;nodig.
+
+# span
+en: Will overuse be charged automatically?
+pl: Czy nadgodziny będą doliczane automatycznie?
+nl: Worden overuren automatisch gefactureerd?
+
+# p
+en: No. EQrento flags it and you decide. Only approved items go on the invoice, together with a PDF report your customer can&nbsp;check.
+pl: Nie. EQrento je oznacza, a decyzja należy do Ciebie. Na fakturę trafiają tylko zatwierdzone pozycje, razem z raportem PDF, który klient może&nbsp;sprawdzić.
+nl: Nee. EQrento signaleert ze en jij beslist. Alleen goedgekeurde posten komen op de factuur, samen met een pdf-rapport dat je klant kan&nbsp;controleren.
+
+# span
+en: We already pay for telematics. Do we have to switch?
+pl: Płacimy już za telematykę. Czy musimy zmienić dostawcę?
+nl: We betalen al voor telematica. Moeten we overstappen?
+
+# p
+en: No. If you use Trackunit or Zoomlion telematics, EQrento can read that data. Many companies combine both: existing telematics on new machines, our tracker on the&nbsp;rest.
+pl: Nie. Jeśli korzystasz z telematyki Trackunit lub Zoomlion, EQrento może odczytywać te dane. Wiele firm łączy oba rozwiązania: dotychczasową telematykę w nowych maszynach i nasze urządzenia w&nbsp;pozostałych.
+nl: Nee. Gebruik je telematica van Trackunit of Zoomlion, dan kan EQrento die gegevens uitlezen. Veel bedrijven combineren beide: bestaande telematica op nieuwe machines, onze tracker op de&nbsp;rest.
+
+# span
+en: What happens to our data if we stop?
+pl: Co się stanie z naszymi danymi, jeśli zrezygnujemy?
+nl: Wat gebeurt er met onze gegevens als we stoppen?
+
+# p
+en: The data is yours. You can export it at any&nbsp;time.
+pl: Dane należą do Ciebie. Możesz je wyeksportować w każdej&nbsp;chwili.
+nl: De gegevens zijn van jou. Je kunt ze op elk moment&nbsp;exporteren.
+
+# p.kicker
+en: Pilot
+pl: Pilotaż
+nl: Pilot
+
+# h2.h2
+en: Try it on 10 machines for 30&nbsp;days
+pl: Przetestuj na 10 maszynach przez 30&nbsp;dni
+nl: Probeer het 30 dagen op 10&nbsp;machines
+
+# p.lead
+en: Pick the machines that go out most often. After 30 days you get an overuse report and see what you would have&nbsp;invoiced.
+pl: Wybierz maszyny, które najczęściej wyjeżdżają do klientów. Po 30 dniach dostaniesz raport nadgodzin i zobaczysz, co można było dodatkowo&nbsp;zafakturować.
+nl: Kies de machines die het vaakst verhuurd worden. Na 30 dagen krijg je een overurenrapport en zie je wat je had kunnen&nbsp;factureren.
+
+# li
+en: 10 trackers and setup support
+pl: 10 urządzeń i pomoc przy montażu
+nl: 10 trackers en hulp bij de installatie
+
+# li
+en: Overuse report after 30 days
+pl: Raport nadgodzin po 30 dniach
+nl: Overurenrapport na 30 dagen
+
+# li
+en: You decide afterwards, no long contract
+pl: Potem Ty decydujesz, bez długiej umowy
+nl: Daarna beslis jij, zonder lang contract
+
+# label.demo__label
+en: Phone (optional)
+pl: Telefon (opcjonalnie)
+nl: Telefoon (optioneel)
+
+# option
+en: up to 50
+pl: do 50
+nl: tot 50
+
+# option
+en: over 500
+pl: ponad 500
+nl: meer dan 500
+
+# label.demo__label
+en: Telematics today
+pl: Obecna telematyka
+nl: Huidige telematica
+
+# option
+en: None
+pl: Brak
+nl: Geen
+
+# option
+en: OEM telematics
+pl: Fabryczna (OEM)
+nl: OEM-telematica
+
+# p.gl-form__note
+en: Opens an email to the EQrento team with your details. We reply within one working&nbsp;day.
+pl: Otworzy się wiadomość e-mail do zespołu EQrento z Twoimi danymi. Odpowiadamy w ciągu jednego dnia&nbsp;roboczego.
+nl: Opent een e-mail aan het EQrento-team met je gegevens. We reageren binnen één&nbsp;werkdag.
+

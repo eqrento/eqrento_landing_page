@@ -1,0 +1,623 @@
+# EQrento translations – index.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: EQrento – rental management software for equipment rental companies
+pl: EQrento – oprogramowanie do zarządzania wypożyczalnią sprzętu
+nl: EQrento – verhuursoftware voor materieelverhuurders
+
+# meta[content=description]
+en: Equipment rental software that automatically connects offers, contracts, transport, service, telematics, GPS and invoicing. Built for machinery rental.
+pl: Oprogramowanie dla wypożyczalni sprzętu, które automatycznie łączy oferty, umowy, transport, serwis, telematykę, GPS i fakturowanie. Stworzone z myślą o wynajmie maszyn.
+nl: Software voor materieelverhuur die offertes, contracten, transport, service, telematica, GPS en facturatie automatisch koppelt. Gemaakt voor machineverhuur.
+
+# p.pill
+en: <span>Equipment rental</span>&nbsp;software
+pl: System dla&nbsp;<span>wypożyczalni</span>
+nl: <span>Materieelverhuur</span>software
+
+# h1.hero__title
+en: Your rental business,<br>automated end to end.
+pl: Twoja wypożyczalnia<br>w pełni zautomatyzowana.
+nl: Jouw verhuurbedrijf<br>volledig geautomatiseerd.
+
+# p.hero__lead
+en: Offers, contracts, transport, service and invoicing in one connected system&nbsp;– plus telematics that bills every extra hour and an AI Assistant for your&nbsp;data.
+pl: Oferty, umowy, transport, serwis i fakturowanie w jednym spójnym systemie – a do tego telematyka, która nalicza każdą nadgodzinę, i Asystent AI do Twoich&nbsp;danych.
+nl: Offertes, contracten, transport, service en facturatie in één geïntegreerd systeem – plus telematica die elk extra uur factureert en een AI-assistent voor jouw&nbsp;data.
+
+# li
+en: Offer to invoice, zero re-typing
+pl: Od oferty po fakturę bez przepisywania
+nl: Van offerte tot factuur zonder overtypen
+
+# li
+en: Telematics that bills overuse
+pl: Telematyka nalicza nadgodziny
+nl: Telematica factureert overuren
+
+# li
+en: Driver &amp; mechanic app
+pl: Aplikacja kierowcy i mechanika
+nl: App voor chauffeurs en monteurs
+
+# li
+en: Live in weeks, not&nbsp;months
+pl: Start w kilka tygodni
+nl: Binnen weken live
+
+# h2.logos__title
+en: Trusted by equipment rental companies all&nbsp;around&nbsp;the&nbsp;world
+pl: Zaufały nam wypożyczalnie sprzętu z całego&nbsp;świata
+nl: Wereldwijd vertrouwd door materieelverhuurders
+
+# img[alt]
+en: BAC Polska
+pl: =
+nl: =
+
+# img[alt]
+en: EM Rent
+pl: =
+nl: =
+
+# img[alt]
+en: ROPS Verhuur
+pl: =
+nl: =
+
+# img[alt]
+en: Eurorent
+pl: =
+nl: =
+
+# img[alt]
+en: Podnosniki.pl
+pl: =
+nl: =
+
+# img[alt]
+en: Tenge Rent
+pl: =
+nl: =
+
+# img[alt]
+en: PCaban
+pl: =
+nl: =
+
+# img[alt]
+en: Hardy Carts &amp; Equipment
+pl: =
+nl: =
+
+# img[alt]
+en: eWheelz Golf Carts
+pl: =
+nl: =
+
+# img[alt]
+en: Kanwod
+pl: =
+nl: =
+
+# img[alt]
+en: Gutlift
+pl: =
+nl: =
+
+# img[alt]
+en: Movincar Polska
+pl: =
+nl: =
+
+# h2.h2
+en: Between a basic spreadsheet <br>and a complex ERP&nbsp;system
+pl: Między Excelem <br>a skomplikowanym systemem&nbsp;ERP
+nl: Tussen een simpele spreadsheet <br>en een complex <span class="nowrap">ERP-systeem</span>
+
+# p.lead
+en: Most rental companies get pushed toward one of two bad options: a light booking tool that ignores transport and service, or a corporate ERP that costs a fortune and takes a year to implement.<br>EQrento is smarter than a spreadsheet and simpler than an&nbsp;ERP.
+pl: Większość wypożyczalni ma do wyboru dwie złe opcje: proste narzędzie do rezerwacji, które pomija transport i serwis, albo korporacyjny system ERP, który kosztuje fortunę, a jego wdrożenie trwa rok.<br>EQrento robi więcej niż Excel, a jest prostsze niż&nbsp;ERP.
+nl: De meeste verhuurbedrijven krijgen twee slechte opties voorgeschoteld: een eenvoudige reserveringstool die transport en service links laat liggen, of een groot ERP-pakket dat een fortuin kost en een jaar implementatie vraagt.<br>EQrento is slimmer dan een spreadsheet en eenvoudiger dan een&nbsp;ERP.
+
+# h3.why-card__title
+en: Spreadsheets <br>&amp; light tools
+pl: Excel <br>i proste narzędzia
+nl: Spreadsheets <br>&amp; simpele tools
+
+# p.why-card__quote
+en: “Fine at ten units. Painful at a hundred.”
+pl: „Przy dziesięciu maszynach wystarcza. Przy stu to męka.”
+nl: “Prima bij tien machines. Een drama bij honderd.”
+
+# li
+en: Cheap and quick to start
+pl: Tanio i szybko na start
+nl: Goedkoop en snel opgezet
+
+# li
+en: No transport planning or protocols
+pl: Brak planowania transportu i protokołów
+nl: Geen transportplanning of overdrachtsrapporten
+
+# li
+en: No service or maintenance module
+pl: Brak modułu serwisu i konserwacji
+nl: Geen module voor service of onderhoud
+
+# li
+en: No GPS or usage-based billing
+pl: Brak GPS i rozliczeń za faktyczne użycie
+nl: Geen GPS of facturatie op basis van gebruik
+
+# li
+en: No automated invoicing
+pl: Brak automatycznego fakturowania
+nl: Geen automatische facturatie
+
+# li
+en: Breaks down across branches
+pl: Nie sprawdza się przy wielu oddziałach
+nl: Loopt vast bij meerdere vestigingen
+
+# p.plan__badge
+en: Built for rental companies like yours
+pl: Dla wypożyczalni takich jak Twoja
+nl: Voor verhuurbedrijven als het jouwe
+
+# p.why-card__quote
+en: “For fleets of roughly 30–1,000 units, single or multi-branch.”
+pl: „Dla flot liczących ok. 30–1000 maszyn, z jednym lub wieloma oddziałami.”
+nl: “Voor vloten van zo’n 30–1.000 machines, met één of meerdere vestigingen.”
+
+# li
+en: Full cycle: offer&nbsp;→ contract&nbsp;→ transport&nbsp;→ service&nbsp;→ report&nbsp;→&nbsp;invoice
+pl: Pełny cykl: oferta&nbsp;→ umowa&nbsp;→ transport&nbsp;→ serwis&nbsp;→ raport&nbsp;→&nbsp;faktura
+nl: Volledige cyclus: offerte&nbsp;→ contract&nbsp;→ transport&nbsp;→ service&nbsp;→ rapport&nbsp;→&nbsp;factuur
+
+# li
+en: Telematics that bills every extra hour&nbsp;– use your own devices or&nbsp;ours
+pl: Telematyka, która nalicza każdą nadgodzinę – na Twoich urządzeniach lub&nbsp;naszych
+nl: Telematica die elk extra uur factureert – met je eigen GPS-trackers of de&nbsp;onze
+
+# li
+en: One app for drivers and mechanics&nbsp;– photos and signatures captured in the&nbsp;field
+pl: Jedna aplikacja dla kierowców i mechaników – zdjęcia i podpisy zbierane w terenie
+nl: Eén app voor chauffeurs en monteurs – foto’s en handtekeningen vastgelegd op&nbsp;locatie
+
+# li
+en: AI Assistant&nbsp;– ask about your data, get a clear answer in&nbsp;seconds
+pl: Asystent AI – zapytaj o swoje dane, a jasną odpowiedź dostaniesz w kilka&nbsp;sekund
+nl: AI-assistent – stel een vraag over je data en krijg binnen seconden een helder&nbsp;antwoord
+
+# li
+en: Unlimited users and branches in every&nbsp;plan
+pl: Bez limitu użytkowników i oddziałów w każdym&nbsp;planie
+nl: Onbeperkt gebruikers en vestigingen in elk&nbsp;pakket
+
+# h3.why-card__title
+en: Enterprise ERPs
+pl: Duże systemy ERP
+nl: Grote ERP-pakketten
+
+# p.why-card__quote
+en: “Powerful, if you have the budget and the year.”
+pl: „Potężne, jeśli masz budżet i rok na wdrożenie.”
+nl: “Krachtig, als je het budget en een jaar de tijd hebt.”
+
+# li.is-strong
+en: Deep finance and corporate reporting
+pl: Rozbudowane finanse i raportowanie korporacyjne
+nl: Sterk in financiën en concernrapportage
+
+# li
+en: Rental features feel bolted on
+pl: Funkcje wynajmu dodane na doczepkę
+nl: Verhuurfuncties zijn een bijzaak
+
+# li
+en: Six-figure projects, months of consultants
+pl: Projekty za setki tysięcy, miesiące pracy konsultantów
+nl: Projecten van tonnen, maandenlang consultants
+
+# li
+en: Every change is a paid change request
+pl: Każda zmiana to osobne, płatne zlecenie
+nl: Elke wijziging is betaald meerwerk
+
+# li
+en: Too heavy for a 50-person operation
+pl: Za ciężkie dla firmy z 50 pracownikami
+nl: Te zwaar voor een bedrijf met 50 medewerkers
+
+# li
+en: Too complicated for everyday&nbsp;users
+pl: Zbyt skomplikowane w codziennej&nbsp;pracy
+nl: Te ingewikkeld voor dagelijks&nbsp;gebruik
+
+# h2.h2
+en: One platform. <br>Every rental management workflow.
+pl: Jedna platforma. <br>Wszystkie procesy wypożyczalni.
+nl: Eén platform. <br>Het hele verhuurproces.
+
+# li.node
+en: Reports
+pl: Raporty
+nl: Rapporten
+
+# li.node
+en: Telematics
+pl: Telematyka
+nl: Telematica
+
+# li.node
+en: Invoices
+pl: Faktury
+nl: Facturen
+
+# li.node
+en: Business partners
+pl: Kontrahenci
+nl: Relaties
+
+# h2.h2
+en: Six interconnected stages, <br>zero re-typing
+pl: Sześć połączonych etapów, <br>zero przepisywania
+nl: Zes gekoppelde stappen, <br>nooit meer dubbel invoeren
+
+# p.lead
+en: Every phase feeds the next directly. From the initial customer phone call to the final ERP accounting ledger.
+pl: Każdy etap od razu zasila kolejny. Od pierwszego telefonu klienta aż po księgowanie w ERP.
+nl: Elke stap stroomt direct door naar de volgende. Van het eerste telefoontje van de klant tot de boeking in het grootboek van je ERP.
+
+# h3.step__title
+en: Offer
+pl: Oferta
+nl: Offerte
+
+# span
+en: Built in under a minute directly from live fleet availability.
+pl: Gotowa w niecałą minutę, prosto z aktualnej dostępności floty.
+nl: In minder dan een minuut klaar, op basis van de actuele beschikbaarheid van je vloot.
+
+# h3.step__title
+en: Contract
+pl: Umowa
+nl: Contract
+
+# span
+en: One click from approved offer, signed electronically on mobile.
+pl: Jednym kliknięciem z przyjętej oferty, podpisywana elektronicznie na telefonie.
+nl: Met één klik uit de goedgekeurde offerte, digitaal ondertekend op mobiel.
+
+# span
+en: Tickets planned automatically, dispatched straight to drivers via a dedicated app.
+pl: Zlecenia planowane automatycznie i wysyłane prosto do aplikacji kierowcy.
+nl: Ritten worden automatisch ingepland en direct naar de chauffeursapp gestuurd.
+
+# h3.step__title
+en: Handover
+pl: Przekazanie
+nl: Overdracht
+
+# span
+en: Digital condition protocol, with a signature provided <span class="nowrap">on-site</span> during the handover.
+pl: Cyfrowy protokół stanu maszyny, podpisywany <span class="nowrap">na miejscu</span> przy przekazaniu.
+nl: Digitaal conditierapport, <span class="nowrap">ter plekke</span> ondertekend bij de overdracht.
+
+# h3.step__title
+en: Telematics &amp; GPS
+pl: Telematyka i GPS
+nl: Telematica &amp; GPS
+
+# span
+en: Live tracking of GPS position and telemetry data, checked against contract limits.
+pl: Pozycja GPS i telemetria na żywo, porównywane z limitami z umowy.
+nl: Live GPS-positie en telemetriegegevens, getoetst aan de limieten in het contract.
+
+# span
+en: Automatically calculated based on contractual terms and overtime, then transmitted to your accounting system.
+pl: Wyliczana automatycznie z umowy i nadgodzin, a potem przesyłana do Twojego systemu księgowego.
+nl: Automatisch berekend op basis van contractvoorwaarden en overuren, daarna doorgestuurd naar je boekhoudpakket.
+
+# h2.h2
+en: Key features <br>and competitive differentiators
+pl: Kluczowe funkcje <br>i to, co nas wyróżnia
+nl: Belangrijkste functies <br>en wat ons onderscheidt
+
+# p
+en: Build an offer in under a minute from live fleet availability&nbsp;– machines are suggested and priced for you from day-range and monthly price lists, with discounts and any additional costs you need. One click turns it into a contract, signed electronically on&nbsp;mobile. <a class="feat__more" href="offers-contracts">More about offers and contracts</a>
+pl: Ofertę przygotujesz w niecałą minutę na podstawie aktualnej dostępności floty – system podpowiada maszyny i wylicza ceny z cennika z przedziałami albo z cennika miesięcznego, z rabatami i wszystkimi potrzebnymi kosztami dodatkowymi. Jednym kliknięciem zamienisz ją w umowę, którą klient podpisze elektronicznie na&nbsp;telefonie. <a class="feat__more" href="offers-contracts">Więcej o ofertach i umowach</a>
+nl: Maak in minder dan een minuut een offerte op basis van de actuele beschikbaarheid van je vloot – het systeem stelt machines voor en berekent de prijs volgens dagprijslijsten met staffels of maandprijslijsten, inclusief kortingen en alle extra kosten die je nodig hebt. Met één klik maak je er een contract van, dat de klant elektronisch ondertekent op de&nbsp;smartphone. <a class="feat__more" href="offers-contracts">Meer over offertes en contracten</a>
+
+# p
+en: Your whole fleet at a glance: what’s out, what’s back and what’s ready for the next job. Every unit has a <span class="nowrap">drag-and-drop</span> calendar, its documents and full history&nbsp;– plus a QR code that opens its file on&nbsp;site. You get automatic reminders when an inspection is due or a document needs&nbsp;updating. <a class="feat__more" href="equipment">More about equipment</a>
+pl: Cała flota w jednym widoku: co jest u klientów, co wróciło, a co jest gotowe do kolejnego wynajmu. Każda maszyna ma kalendarz z przeciąganiem rezerwacji, swoje dokumenty i pełną historię – a do tego kod QR, który na miejscu otwiera jej kartę. Automatyczne przypomnienia dadzą Ci znać, gdy zbliża się przegląd albo dokument wymaga&nbsp;aktualizacji. <a class="feat__more" href="equipment">Więcej o sprzęcie</a>
+nl: Je hele vloot in één oogopslag: wat er verhuurd is, wat terug is en wat klaarstaat voor de volgende klus. Elke machine heeft een kalender met <span class="nowrap">drag-and-drop</span>, eigen documenten en de volledige historie – plus een QR-code die ter plekke het dossier van de machine opent. Je krijgt automatisch een herinnering als een keuring nadert of een document moet worden&nbsp;bijgewerkt. <a class="feat__more" href="equipment">Meer over materieel</a>
+
+# p
+en: Deliveries and pickups are created automatically once a contract is signed or paid, planned in the transport calendar and sent to the driver’s app. Handovers are recorded on site with photos and a signature&nbsp;– nothing gets lost between the office and the&nbsp;yard. <a class="feat__more" href="transport">More about transport</a>
+pl: Dostawy i odbiory tworzą się automatycznie po podpisaniu lub opłaceniu umowy, trafiają do kalendarza transportów, a stamtąd do aplikacji kierowcy. Każde przekazanie jest dokumentowane na miejscu zdjęciami i podpisem – nic nie ginie między biurem a&nbsp;placem. <a class="feat__more" href="transport">Więcej o transporcie</a>
+nl: Leveringen en ophalingen worden automatisch aangemaakt zodra een contract is ondertekend of betaald, ingepland in de transportkalender en naar de chauffeursapp gestuurd. Elke overdracht wordt ter plekke vastgelegd met foto’s en een handtekening – niets raakt zoek tussen kantoor en&nbsp;werkvloer. <a class="feat__more" href="transport">Meer over transport</a>
+
+# p
+en: Every machine on a live map, with engine hours checked against the contract. Work outside agreed hours, on weekends or on holidays is detected and flagged for your approval, then added to the invoice with a PDF report as proof. Works with your telematics or our telemetry device with&nbsp;GPS. <a class="feat__more" href="gps-telematics">More about GPS and telematics</a>
+pl: Każda maszyna na mapie w czasie rzeczywistym, z motogodzinami sprawdzanymi względem umowy. Praca poza uzgodnionymi godzinami, w weekendy i święta jest wykrywana i czeka na Twoją akceptację, a potem trafia na fakturę razem z raportem PDF jako dowodem. Działa z Twoją telematyką albo z naszym urządzeniem telemetrycznym z GPS. <a class="feat__more" href="gps-telematics">Więcej o GPS i telematyce</a>
+nl: Elke machine live op de kaart, met draaiuren die worden getoetst aan het contract. Werk buiten de afgesproken uren, in het weekend of op feestdagen wordt gedetecteerd en ter goedkeuring aan je voorgelegd, en daarna met een pdf-rapport als bewijs aan de factuur toegevoegd. Werkt met je eigen telematica of met ons telemetrieapparaat met&nbsp;GPS. <a class="feat__more" href="gps-telematics">Meer over GPS en telematica</a>
+
+# p
+en: Every return creates a checklist, so no machine goes out unchecked. Maintenance is scheduled with reminders, repairs are assigned to technicians and logged in the mechanic app with photos and signatures&nbsp;– and downtime shows before it blocks a&nbsp;booking. <a class="feat__more" href="service">More about service</a>
+pl: Każdy zwrot tworzy checklistę, więc żadna maszyna nie wyjedzie niesprawdzona. Serwisy okresowe planujesz z przypomnieniami, a naprawy przydzielasz mechanikom, którzy dokumentują je w aplikacji mechanika zdjęciami i podpisami. Przestój widać, zanim zablokuje&nbsp;rezerwację. <a class="feat__more" href="service">Więcej o serwisie</a>
+nl: Elke retour maakt een checklist aan, zodat geen machine ongecontroleerd de deur uitgaat. Onderhoud plan je met herinneringen, reparaties wijs je toe aan monteurs, die ze met foto’s en handtekeningen vastleggen in de monteursapp – en stilstand zie je al voordat die een reservering&nbsp;blokkeert. <a class="feat__more" href="service">Meer over service</a>
+
+# p
+en: Spare parts and products in every warehouse, with stock levels and value always up to date. Stock coming in, going out and moving between warehouses is recorded as it happens, parts taken for a service order are booked to that repair, and you’re alerted when an item falls below its minimum level. Stocktaking keeps the numbers right, with opening and closing balances for your&nbsp;books. <a class="feat__more" href="warehouse">More about the warehouse</a>
+pl: Części zamienne i asortyment w każdym magazynie, z zawsze aktualnymi stanami i wartością. Przyjęcia, wydania i przesunięcia między magazynami są rejestrowane na bieżąco, części pobrane na zlecenie serwisowe są rozchodowane na tę naprawę, a gdy stan spadnie poniżej minimum, dostajesz powiadomienie. Inwentaryzacja pilnuje, żeby stany się zgadzały, a bilans otwarcia i zamknięcia masz gotowy dla&nbsp;księgowości. <a class="feat__more" href="warehouse">Więcej o magazynie</a>
+nl: Onderdelen en producten in elk magazijn, met voorraad en voorraadwaarde altijd actueel. Inkomende, uitgaande en verplaatste voorraad tussen magazijnen wordt direct geregistreerd, onderdelen voor een serviceorder worden op die reparatie geboekt en je krijgt een melding als een artikel onder het minimum zakt. Voorraadtellingen houden de cijfers kloppend, met begin- en eindbalans voor je&nbsp;boekhouding. <a class="feat__more" href="warehouse">Meer over het magazijn</a>
+
+# p
+en: Sell machines from your fleet and spare parts in the same system you rent with. Sales offers, contracts and invoices are handled there too, and a machine out on rent can be sold straight to its renter. Every sold machine keeps its buyer, serial number, documents and warranty, and <span class="nowrap">after-sales</span> service carries on&nbsp;– service orders and inspection reminders, just like for your own&nbsp;fleet. <a class="feat__more" href="equipment-sales">More about equipment sales</a>
+pl: Sprzedawaj maszyny z floty i części zamienne w tym samym systemie, w którym prowadzisz wynajem. Oferty, umowy i faktury sprzedaży też obsłużysz tutaj, a wynajętą maszynę możesz sprzedać od razu klientowi, który ją wynajmuje. Każda sprzedana maszyna ma zapisanego nabywcę, numer seryjny, dokumenty i gwarancję, a serwis posprzedażowy działa dalej – zlecenia serwisowe i przypomnienia o przeglądach, tak jak dla Twojej własnej&nbsp;floty. <a class="feat__more" href="equipment-sales">Więcej o sprzedaży maszyn</a>
+nl: Verkoop machines uit je vloot en onderdelen in hetzelfde systeem waarmee je verhuurt. Ook verkoopoffertes, -contracten en -facturen regel je daar, en een machine die in de verhuur staat, verkoop je direct aan de huurder. Bij elke verkochte machine blijven koper, serienummer, documenten en garantie bewaard, en de service na verkoop loopt gewoon door – serviceorders en keuringsherinneringen, net als voor je eigen&nbsp;vloot. <a class="feat__more" href="equipment-sales">Meer over materieelverkoop</a>
+
+# p
+en: When a rental ends, the invoice is ready&nbsp;– calculated automatically from the contract and the data collected on the way (rental time, delivery, fuel, cleaning and overtime from telematics), and still yours to adjust. It goes to the customer and to your accounting or ERP system, and unpaid invoices are chased automatically with reminder emails and&nbsp;PDFs. <a class="feat__more" href="invoicing">More about invoicing</a>
+pl: Gdy wynajem się kończy, faktura jest gotowa – wyliczona automatycznie z umowy i danych zebranych po drodze (czas najmu, dostawa, paliwo, mycie i nadgodziny z telematyki), a Ty wciąż możesz ją poprawić. Trafia do klienta i do Twojego systemu księgowego lub ERP, a o niezapłacone faktury system upomina się sam, wysyłając przypomnienia mailowe z plikiem&nbsp;PDF. <a class="feat__more" href="invoicing">Więcej o fakturowaniu</a>
+nl: Als een verhuur afloopt, staat de factuur klaar – automatisch berekend uit het contract en de gegevens die onderweg zijn verzameld (huurduur, levering, brandstof, reiniging en overuren uit de telematica), en nog altijd door jou aan te passen. De factuur gaat naar de klant en naar je boekhoud- of ERP-systeem, en openstaande facturen worden automatisch opgevolgd met herinneringsmails en&nbsp;pdf’s. <a class="feat__more" href="invoicing">Meer over facturatie</a>
+
+# p
+en: Ask about your business in plain language: which machines sat idle, who owes you money, how much each branch earned. The AI Assistant reads all your EQrento data&nbsp;– equipment, orders, transport, service, telematics and invoices&nbsp;– and answers in seconds with a table or a chart, showing where the numbers came from. No reports to build or&nbsp;browse. <a class="feat__more" href="ai-assistant">More about the AI Assistant</a>
+pl: Pytaj o swoją firmę zwykłym językiem: które maszyny stały bez wynajmu, kto zalega z płatnościami, ile zarobił każdy oddział. Asystent AI sięga do wszystkich Twoich danych w EQrento – o sprzęcie, zamówieniach, transporcie, serwisie, telematyce i fakturach – i w kilka sekund odpowiada tabelą lub wykresem, pokazując, skąd pochodzą liczby. Bez budowania i przeglądania&nbsp;raportów. <a class="feat__more" href="ai-assistant">Więcej o Asystencie AI</a>
+nl: Stel vragen over je bedrijf in gewone taal: welke machines niet verhuurd waren, wie je nog geld schuldig is, hoeveel elke vestiging verdiende. De AI-assistent leest al je EQrento-data – materieel, orders, transport, service, telematica en facturen – en antwoordt binnen seconden met een tabel of grafiek, en laat zien waar de cijfers vandaan komen. Geen rapporten bouwen of&nbsp;doorzoeken. <a class="feat__more" href="ai-assistant">Meer over de AI-assistent</a>
+
+# img[alt]
+en: EQrento app – Offers &amp; contracts
+pl: Aplikacja EQrento – Oferty i umowy
+nl: EQrento-app – Offertes &amp; contracten
+
+# span.nowrap
+en: Every machine tracked.
+pl: Każda maszyna pod kontrolą.
+nl: Elke machine in beeld.
+
+# span.nowrap
+en: Every hour billed.
+pl: Każda godzina rozliczona.
+nl: Elk uur gefactureerd.
+
+# h2.h2
+en: Telematics that safeguards your billing
+pl: Telematyka, która pilnuje Twoich rozliczeń
+nl: Telematica die je facturatie bewaakt
+
+# p.lead
+en: <span class="gps__lead-long">By integrating telemetry with a GPS system, our telematics solution automatically detects any activity occurring outside of designated hours (e.g., on weekends or public holidays). If these parameters are exceeded&nbsp;– as per the terms of your agreement&nbsp;– the system calculates the relevant charges or penalties and adds them to the invoice once you approve&nbsp;them.</span><span class="gps__lead-mid">By integrating telemetry with GPS, our telematics solution detects activity outside designated hours (e.g., weekends or public holidays). Charges or penalties under your agreement go to the invoice once you approve&nbsp;them.</span><span class="gps__lead-short">Our telematics uses telemetry and GPS to detect work outside agreed hours, on weekends and on holidays. Contractual charges go to the invoice once you approve&nbsp;them.</span><br>No more manual calculations or disputes&nbsp;with&nbsp;clients!
+pl: <span class="gps__lead-long">Łącząc telemetrię z GPS, nasza telematyka automatycznie wykrywa każdą pracę maszyny poza ustalonymi godzinami (np. w weekendy lub święta). Gdy limity zostaną przekroczone, system wylicza dopłaty lub kary przewidziane w umowie z klientem i po Twojej akceptacji dodaje je do&nbsp;faktury.</span><span class="gps__lead-mid">Łącząc telemetrię z GPS, nasza telematyka wykrywa pracę poza ustalonymi godzinami (np. w weekendy lub święta). Dopłaty lub kary z umowy trafiają na fakturę po Twojej&nbsp;akceptacji.</span><span class="gps__lead-short">Nasza telematyka łączy telemetrię z GPS i wykrywa pracę poza uzgodnionymi godzinami, w weekendy i święta. Dopłaty z umowy trafiają na fakturę po Twojej&nbsp;akceptacji.</span><br>Koniec z ręcznym liczeniem i sporami&nbsp;z klientami!
+nl: <span class="gps__lead-long">Door telemetrie te combineren met GPS detecteert onze telematica automatisch elke activiteit buiten de afgesproken uren (bijv. in het weekend of op feestdagen). Worden die grenzen overschreden, dan berekent het systeem de toeslagen of boetes uit het contract met je klant en zet ze op de factuur zodra jij ze&nbsp;goedkeurt.</span><span class="gps__lead-mid">Door telemetrie te combineren met GPS detecteert onze telematica activiteit buiten de afgesproken uren (bijv. in het weekend of op feestdagen). Toeslagen of boetes uit het contract komen op de factuur zodra jij ze&nbsp;goedkeurt.</span><span class="gps__lead-short">Met telemetrie en GPS detecteert onze telematica werk buiten de afgesproken uren, in het weekend en op feestdagen. Contractuele toeslagen komen op de factuur zodra jij ze&nbsp;goedkeurt.</span><br>Nooit meer handmatig rekenen of discussies met&nbsp;klanten!
+
+# text
+en: REPORT
+pl: RAPORT
+nl: RAPPORT
+
+# h3
+en: Telemetry and GPS report
+pl: Raport z telemetrii i GPS
+nl: Telemetrie- en GPS-rapport
+
+# p
+en: Clear report regarding overtime and unusual equipment usage.
+pl: Przejrzysty raport nadgodzin i nietypowego użycia maszyn.
+nl: Helder rapport over overuren en afwijkend machinegebruik.
+
+# text
+en: INVOICE
+pl: FAKTURA
+nl: FACTUUR
+
+# p
+en: The system detects work beyond the limit and adds it to the invoice once you&nbsp;approve.
+pl: System wykrywa pracę ponad limit i po Twojej akceptacji dodaje ją do&nbsp;faktury.
+nl: Het systeem ziet werk boven de limiet en zet het na jouw akkoord op de&nbsp;factuur.
+
+# p.kicker
+en: Integrations
+pl: Integracje
+nl: Koppelingen
+
+# h2.h2
+en: Connectors included. <br>Open API when you need&nbsp;more.
+pl: Gotowe integracje w standardzie. <br>Otwarte API, gdy potrzebujesz&nbsp;więcej.
+nl: Koppelingen inbegrepen. <br>Open API als je meer nodig&nbsp;hebt.
+
+# p.lead
+en: EQrento plugs into the accounting, ERP and telematics systems you already&nbsp;run. <br>No developers needed&nbsp;– our team sets up the connections during&nbsp;onboarding.
+pl: EQrento łączy się z systemami księgowymi, ERP i telematycznymi, których już&nbsp;używasz. <br>Bez programistów – nasz zespół konfiguruje połączenia podczas&nbsp;wdrożenia.
+nl: EQrento sluit aan op de boekhoud-, ERP- en telematicasystemen die je al&nbsp;gebruikt. <br>Geen programmeurs nodig – ons team richt de koppelingen in tijdens de&nbsp;implementatie.
+
+# span
+en: GPS &amp; telematics
+pl: GPS i telematyka
+nl: GPS &amp; telematica
+
+# span
+en: Accounting, ERP &amp; <span class="nowrap">e-invoicing</span>
+pl: Księgowość, ERP i <span class="nowrap">e-faktury</span>
+nl: Boekhouding, ERP &amp; <span class="nowrap">e-facturatie</span>
+
+# span
+en: Cloud &amp; platforms
+pl: Chmura i platformy
+nl: Cloud &amp; platforms
+
+# img[alt]
+en: Google APIs
+pl: =
+nl: =
+
+# img[alt]
+en: Microsoft Azure
+pl: =
+nl: =
+
+# span.int-tile__name
+en: +&nbsp;Your system
+pl: +&nbsp;Twój system
+nl: +&nbsp;Jouw systeem
+
+# small
+en: via open API
+pl: przez otwarte API
+nl: via open API
+
+# p.int-it__badge
+en: Open API
+pl: Otwarte API
+nl: Open API
+
+# span
+en: For your IT team
+pl: Dla Twojego działu IT
+nl: Voor je IT-team
+
+# p
+en: Need something custom? Your IT team or integration partner can build it on our open&nbsp;API.
+pl: Potrzebujesz czegoś szytego na miarę? Twój dział IT lub integrator zbuduje to na naszym otwartym&nbsp;API.
+nl: Iets op maat nodig? Je IT-team of integratiepartner bouwt het op onze open&nbsp;API.
+
+# span
+en: Ask for API documentation
+pl: Poproś o dokumentację API
+nl: Vraag API-documentatie aan
+
+# pre[aria-label]
+en: Example API response
+pl: Przykładowa odpowiedź API
+nl: Voorbeeld van een API-antwoord
+
+# code
+en: <span class="c">// example response</span> { <span class="k">"unit"</span>: <span class="s">"Telehandler 4017"</span>, <span class="k">"status"</span>: <span class="s">"on_rent"</span>, <span class="k">"engine_hours"</span>: 1243, <span class="k">"gps"</span>: <span class="s">"Teltonika"</span> }
+pl: <span class="c">// przykładowa odpowiedź</span><br>{<br>  <span class="k">"unit"</span>: <span class="s">"Telehandler 4017"</span>,<br>  <span class="k">"status"</span>: <span class="s">"on_rent"</span>,<br>  <span class="k">"engine_hours"</span>: 1243,<br>  <span class="k">"gps"</span>: <span class="s">"Teltonika"</span><br>}
+nl: <span class="c">// voorbeeldantwoord</span><br>{<br>  <span class="k">"unit"</span>: <span class="s">"Telehandler 4017"</span>,<br>  <span class="k">"status"</span>: <span class="s">"on_rent"</span>,<br>  <span class="k">"engine_hours"</span>: 1243,<br>  <span class="k">"gps"</span>: <span class="s">"Teltonika"</span><br>}
+
+# h2.h2
+en: What our customers are saying
+pl: Co mówią nasi klienci
+nl: Wat onze klanten zeggen
+
+# video[aria-label]
+en: Video testimonial: Andrea Hardy, owner of Hardy Carts &amp; Equipment
+pl: Opinia na wideo: Andrea Hardy, właścicielka Hardy Carts &amp; Equipment
+nl: Klantervaring op video: Andrea Hardy, eigenaar van Hardy Carts &amp; Equipment
+
+# span
+en: Watch the video <small>1:20</small>
+pl: Obejrzyj wideo <small>1:20</small>
+nl: Bekijk de video <small>1:20</small>
+
+# blockquote.testimonial__quote
+en: “They’ve been extremely supportive and creative and coming up with solutions. That is something I’ve never experienced with other rental softwares we’ve used or other rental softwares we overlooked in favor of choosing <b>EQrento</b>.”
+pl: „Bardzo nas wspierają i kreatywnie szukają rozwiązań. Nie spotkałam się z tym w żadnym innym programie do wypożyczalni – ani w tych, których używaliśmy, ani w tych, które odrzuciliśmy na rzecz <b>EQrento</b>.”
+nl: “Ze denken enorm mee en komen creatief met oplossingen. Dat heb ik nog nooit meegemaakt bij andere verhuursoftware die we gebruikten, of bij de pakketten die we lieten liggen toen we voor <b>EQrento</b> kozen.”
+
+# b
+en: Andrea Hardy
+pl: =
+nl: =
+
+# span
+en: Owner of Hardy Carts &amp; Equipment
+pl: Właścicielka Hardy Carts &amp; Equipment
+nl: Eigenaar van Hardy Carts &amp; Equipment
+
+# p.lead
+en: Every plan includes unlimited users and branches.
+pl: W każdym planie bez limitu użytkowników i oddziałów.
+nl: Elk pakket omvat onbeperkt gebruikers en vestigingen.
+
+# span
+en: Compare plans and features
+pl: Porównaj plany i funkcje
+nl: Vergelijk pakketten
+
+# h2.h2
+en: The questions rental companies actually ask
+pl: O co naprawdę pytają wypożyczalnie
+nl: Wat verhuurbedrijven écht vragen
+
+# span
+en: We already have software. Why would we change?
+pl: Mamy już system. Po co mielibyśmy go zmieniać?
+nl: We hebben al software. Waarom zouden we overstappen?
+
+# p
+en: Usually you wouldn’t&nbsp;– unless the system stops at the reservation and your team fills the gaps with spreadsheets, WhatsApp and manual invoicing. The question worth asking is what happens after the booking: does transport get planned in it? Are handover photos on the contract? Do engine hours reach the invoice? That’s the part we cover.
+pl: Zwykle nie ma takiej potrzeby – chyba że Twój system kończy się na rezerwacji, a zespół łata dziury Excelem, WhatsAppem i ręcznym fakturowaniem. Warto zapytać, co dzieje się potem: czy planujesz w nim transport? Czy zdjęcia z przekazania są przy umowie? Czy motogodziny trafiają na fakturę? Właśnie tę część bierzemy na siebie.
+nl: Meestal hoeft dat niet – tenzij je systeem ophoudt bij de reservering en je team de gaten vult met spreadsheets, WhatsApp en handmatige facturatie. De echte vraag is wat er na de boeking gebeurt: plan je er het transport in? Staan de foto’s van de overdracht bij het contract? Komen de draaiuren op de factuur? Precies dat deel regelen wij.
+
+# span
+en: Our Excel works fine. Honestly.
+pl: Nasz Excel działa bez zarzutu. Naprawdę.
+nl: Onze Excel-sheet werkt prima. Echt.
+
+# p
+en: Excel is great until two people edit the same booking, a machine is double-rented or overtime never makes it to the invoice. EQrento keeps the flexibility you like and adds availability, transport and billing that update themselves.
+pl: Excel sprawdza się świetnie – do czasu, gdy dwie osoby edytują tę samą rezerwację, maszyna zostaje wynajęta podwójnie albo nadgodziny w ogóle nie trafiają na fakturę. EQrento zachowuje elastyczność, którą lubisz, i dodaje dostępność, transport i rozliczenia, które aktualizują się same.
+nl: Excel is prima, totdat twee mensen dezelfde reservering bewerken, een machine dubbel wordt verhuurd of overuren nooit op de factuur belanden. EQrento behoudt de flexibiliteit die je fijn vindt en voegt beschikbaarheid, transport en facturatie toe die zichzelf bijwerken.
+
+# span
+en: How long does implementation take, and what does it need from us?
+pl: Ile trwa wdrożenie i czego wymaga od nas?
+nl: Hoe lang duurt de implementatie en wat vraagt die van ons?
+
+# p
+en: Most companies are live within a few weeks. From your side we need one person who knows the process and a couple of short workshops with the team. With the Enterprise plan, we also migrate your fleet, history and open contracts from your current&nbsp;system.
+pl: Większość firm pracuje w EQrento już po kilku tygodniach. Z Twojej strony potrzebujemy jednej osoby, która zna procesy, i kilku krótkich warsztatów z zespołem. W planie Enterprise przenosimy też Twoją flotę, historię i aktywne umowy z obecnego&nbsp;systemu.
+nl: De meeste bedrijven zijn binnen een paar weken live. Van jouw kant hebben we één persoon nodig die het proces kent, en een paar korte workshops met het team. Met het Enterprise-pakket migreren we ook je vloot, historie en lopende contracten uit je huidige&nbsp;systeem.
+
+# span
+en: Can it connect to our ERP or accounting system?
+pl: Czy EQrento połączy się z naszym systemem ERP lub księgowym?
+nl: Kan het koppelen met ons ERP- of boekhoudsysteem?
+
+# p
+en: Yes. We can integrate with any external software that exposes an API&nbsp;– accounting, ERP, telematics or other tools you already use. Invoices and customer data are pushed to your accounting or ERP system automatically, and we help you set up the&nbsp;connection.
+pl: Tak. Możemy zintegrować EQrento z każdym zewnętrznym oprogramowaniem, które udostępnia API – z systemem księgowym, ERP, telematyką czy innymi narzędziami, których już używasz. Faktury i dane klientów trafiają automatycznie do Twojego systemu księgowego lub ERP, a my pomagamy skonfigurować&nbsp;połączenie.
+nl: Ja. We kunnen koppelen met alle externe software die een API heeft – boekhouding, ERP, telematica of andere tools die je al gebruikt. Facturen en klantgegevens gaan automatisch naar je boekhoud- of ERP-systeem, en we helpen je de koppeling in te&nbsp;richten.
+
+# span
+en: What does the AI Assistant do?
+pl: Co robi Asystent AI?
+nl: Wat doet de AI-assistent?
+
+# p
+en: It answers questions about everything in EQrento, in plain language. Ask “Which machines earned the most last month?”, “Which customers have overdue invoices?”, “Which machines are idle this week?” or “How many hours did the JLG 600AJ work outside the contract?”&nbsp;– it looks across equipment, orders, transport, service, telematics and invoices and replies in seconds with a clear answer, a table or a chart, showing where the data came from. No reports to build or browse. The AI Assistant is a paid add-on, available in every&nbsp;plan.
+pl: Odpowiada zwykłym językiem na pytania o wszystko, co masz w EQrento. Zapytaj: „Które maszyny zarobiły najwięcej w zeszłym miesiącu?”, „Którzy klienci mają zaległe faktury?”, „Które maszyny stoją w tym tygodniu bez wynajmu?” albo „Ile godzin JLG 600AJ przepracował ponad umowę?” – Asystent przejrzy sprzęt, zamówienia, transport, serwis, telematykę i faktury, a w kilka sekund poda jasną odpowiedź, tabelę lub wykres i pokaże, skąd pochodzą dane. Bez budowania i przeglądania raportów. Asystent AI to płatny dodatek, dostępny w każdym&nbsp;planie.
+nl: Hij beantwoordt vragen over alles in EQrento, in gewone taal. Vraag “Welke machines brachten vorige maand het meest op?”, “Welke klanten hebben achterstallige facturen?”, “Welke machines zijn deze week niet verhuurd?” of “Hoeveel uur draaide de JLG 600AJ buiten het contract?” – hij zoekt in materieel, orders, transport, service, telematica en facturen en geeft binnen seconden een helder antwoord, een tabel of een grafiek, inclusief waar de gegevens vandaan komen. Geen rapporten bouwen of doorzoeken. De AI-assistent is een betaalde add-on, beschikbaar in elk&nbsp;pakket.
+
+# span
+en: What does it cost?
+pl: Ile to kosztuje?
+nl: Wat kost het?
+
+# p
+en: Plans start at €199 a month, billed yearly, and every plan includes unlimited users and branches. The price depends on your fleet size and the modules you need&nbsp;– compare the <a href="pricing">plans and prices</a>.
+pl: Plany zaczynają się od 199 € miesięcznie przy płatności rocznej, a w każdym masz dowolną liczbę użytkowników i oddziałów. Cena zależy od wielkości floty i potrzebnych modułów – porównaj <a href="pricing">plany i ceny</a>.
+nl: Pakketten beginnen bij €199 per maand, bij jaarlijkse betaling, en elk pakket omvat onbeperkt gebruikers en vestigingen. De prijs hangt af van de grootte van je vloot en de modules die je nodig hebt – vergelijk de <a href="pricing">pakketten en prijzen</a>.
+
+# span
+en: Our machines are in the field, and our mechanics aren’t at desks.
+pl: Nasze maszyny pracują w terenie, a mechanicy nie siedzą przy biurkach.
+nl: Onze machines staan op locatie en onze monteurs zitten niet achter een bureau.
+
+# p
+en: That’s exactly who the mobile app is for. Drivers and mechanics record handovers, photos, signatures and service work on their phones, right next to the machine.
+pl: Właśnie dla nich jest aplikacja mobilna. Kierowcy i mechanicy rejestrują przekazania, zdjęcia, podpisy i prace serwisowe w swoich telefonach, tuż przy maszynie.
+nl: Precies daarvoor is de mobiele app. Chauffeurs en monteurs leggen overdrachten, foto’s, handtekeningen en servicewerk vast op hun telefoon, direct naast de machine.
+
+# a[aria-label]
+en: EQrento – back to top
+pl: EQrento – powrót na górę
+nl: EQrento – terug naar boven
+

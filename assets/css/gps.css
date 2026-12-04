@@ -296,6 +296,11 @@
 @media (max-width: 900px) {
   .gl-docs, .gl-calc, .gl-integ, .gl-prices { grid-template-columns: minmax(0, 1fr); }
 }
+/* 768–849px: the three cards are at their narrowest – a little less padding and gap, so the longest word of a title
+   (“Weekends”, Dutch “feestdagen”) still fits beside its icon (language versions, 4 Dec 2026) */
+@media (min-width: 768px) and (max-width: 849px) {
+  .gl-card { padding: 24px 20px; column-gap: 12px; }
+}
 @media (max-width: 767px) {
   .gl-cards { grid-template-columns: minmax(0, 1fr); }
   .gl-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); }

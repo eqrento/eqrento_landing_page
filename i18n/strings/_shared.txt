@@ -1,0 +1,670 @@
+# EQrento translations – texts used on two or more pages (header, menu, footer, cookie banner, demo form…). Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# meta[content=og:image:alt] · 13 pages
+en: EQrento – your rental business, automated end to end
+pl: EQrento – Twoja wypożyczalnia w pełni zautomatyzowana
+nl: EQrento – jouw verhuurbedrijf, volledig geautomatiseerd
+
+# a.skip-link · 13 pages
+en: Skip to content
+pl: Przejdź do treści
+nl: Naar de inhoud
+
+# a[aria-label] · 13 pages
+en: EQrento – home
+pl: EQrento – strona główna
+nl: EQrento – home
+
+# img[alt] · 13 pages
+en: EQrento
+pl: =
+nl: =
+
+# nav[aria-label] · 13 pages
+en: Main
+pl: Menu główne
+nl: Hoofdmenu
+
+# a.nav__link · 13 pages
+en: Home
+pl: Start
+nl: Home
+
+# a.nav__link · 13 pages
+en: Why EQrento
+pl: Dlaczego EQrento
+nl: Waarom EQrento
+
+# a.nav__link · 13 pages
+en: How it works
+pl: Jak to działa
+nl: Zo werkt het
+
+# button.nav__link · 13 pages
+en: Key features
+pl: Funkcje
+nl: Functies
+
+# a.nav__sublink · 13 pages
+en: Offers &amp; contracts
+pl: Oferty i umowy
+nl: Offertes &amp; contracten
+
+# a.nav__sublink · 13 pages
+en: Equipment
+pl: Sprzęt
+nl: Materieel
+
+# a.nav__sublink · 13 pages
+en: Transport
+pl: =
+nl: =
+
+# a.nav__sublink · 13 pages
+en: GPS &amp; Telematics
+pl: GPS i telematyka
+nl: GPS &amp; telematica
+
+# a.nav__sublink · 13 pages
+en: Service
+pl: Serwis
+nl: =
+
+# a.nav__sublink · 13 pages
+en: Warehouse (WMS)
+pl: Magazyn (WMS)
+nl: Magazijn (WMS)
+
+# a.nav__sublink · 13 pages
+en: Equipment sales
+pl: Sprzedaż maszyn
+nl: Materieel&shy;verkoop
+
+# a.nav__sublink · 13 pages
+en: Invoicing
+pl: Fakturowanie
+nl: Facturatie
+
+# a.nav__sublink · 13 pages
+en: AI Assistant
+pl: Asystent AI
+nl: AI-assistent
+
+# a.nav__link · 13 pages
+en: Pricing
+pl: Cennik
+nl: Prijzen
+
+# a.nav__link · 13 pages
+en: FAQ
+pl: =
+nl: =
+
+# nav[aria-label] · 13 pages
+en: Language
+pl: Język
+nl: Taal
+
+# a.btn · 13 pages
+en: Book a demo
+pl: Umów demo
+nl: Plan een demo
+
+# button[aria-label] · 13 pages
+en: Open menu
+pl: Otwórz menu
+nl: Menu openen
+
+# span · 13 pages
+en: Book a 30-minute demo
+note: button label on phones: at most about as wide as the Polish one (360px: 226px of 16px Sora)
+pl: Umów 30-minutowe demo
+nl: Plan een demo van 30 min.
+
+# li.node · 2 pages
+en: Mailbox
+pl: Skrzynka pocztowa
+nl: Mailbox
+
+# li.node · 2 pages
+en: Offers and contracts
+pl: Oferty i umowy
+nl: Offertes en contracten
+
+# h3.step__title · 2 pages
+en: Invoice
+pl: Faktura
+nl: Factuur
+
+# h3 · 2 pages
+en: Overuse right on the invoice
+pl: Nadgodziny od razu na fakturze
+nl: Overuren direct op de factuur
+
+# img[alt] · 2 pages
+en: Teltonika
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: Trackunit
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: Zoomlion
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: Exact
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: SnelStart
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: Comarch
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: Asseco Wapro
+pl: =
+nl: =
+
+# img[alt] · 2 pages
+en: KSeF
+pl: =
+nl: =
+
+# h2.h2 · 2 pages
+en: Pricing that grows <br>with your fleet
+pl: Cennik, który rośnie <br>razem z Twoją flotą
+nl: Prijzen die meegroeien <br>met je vloot
+
+# h3.tier__name · 2 pages
+en: Essential
+pl: =
+nl: =
+
+# span · 2 pages
+en: /month
+pl: /mies.
+nl: /maand
+
+# span · 2 pages
+en: billed yearly
+pl: przy płatności rocznej
+nl: bij jaarlijkse betaling
+
+# li · 2 pages
+en: <b>Up to 50</b> units
+pl: <b>Do 50</b> maszyn
+nl: <b>Tot 50</b> machines
+
+# li · 2 pages
+en: <b>Unlimited</b> users and&nbsp;branches
+pl: <b>Bez limitu</b> użytkowników i&nbsp;oddziałów
+nl: <b>Onbeperkt</b> gebruikers en&nbsp;vestigingen
+
+# span.plan__badge · 2 pages
+en: Recommended
+pl: Polecany
+nl: Aanbevolen
+
+# h3.tier__name · 2 pages
+en: Complete
+pl: =
+nl: =
+
+# li · 2 pages
+en: <b>Up to 200</b> units
+pl: <b>Do 200</b> maszyn
+nl: <b>Tot 200</b> machines
+
+# h3.tier__name · 2 pages
+en: Connected
+pl: =
+nl: =
+
+# li · 2 pages
+en: <b>Up to 500</b> units
+pl: <b>Do 500</b> maszyn
+nl: <b>Tot 500</b> machines
+
+# h3.tier__name · 2 pages
+en: Enterprise
+pl: =
+nl: =
+
+# b · 2 pages
+en: Ask for a quote
+note: Enterprise price in the plan card (40px, one line, no wider than “Ask for a quote”), the comparison table and the home page
+pl: Zapytaj o cenę
+nl: Op aanvraag
+
+# li · 2 pages
+en: <b>Unlimited</b> units
+pl: <b>Bez limitu</b> maszyn
+nl: <b>Onbeperkt</b> machines
+
+# p · 13 pages
+en: The EQrento service and brand are owned by SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.
+pl: Właścicielem usługi i marki EQrento jest SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.
+nl: De dienst en het merk EQrento zijn eigendom van SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.
+
+# p · 13 pages
+en: Get in touch with us for details on implementation and to learn how EQrento can help your rental business grow.
+pl: Skontaktuj się z nami, aby poznać szczegóły wdrożenia i dowiedzieć się, jak EQrento pomoże rozwijać Twoją wypożyczalnię.
+nl: Neem contact met ons op voor details over de implementatie en ontdek hoe EQrento je verhuurbedrijf helpt groeien.
+
+# h3 · 13 pages
+en: Company
+pl: Firma
+nl: Bedrijf
+
+# address · 13 pages
+en: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.<br>ul. Gen. Władysława Sikorskiego 19<br>65-454 Zielona Góra, Poland<br>NIP / VAT ID: PL9292077160<br>KRS / National Court Register: 0001036416
+pl: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.<br>ul. Gen. Władysława Sikorskiego 19<br>65-454 Zielona Góra, Polska<br>NIP / VAT UE: PL9292077160<br>KRS: 0001036416
+nl: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.<br>ul. Gen. Władysława Sikorskiego 19<br>65-454 Zielona Góra, Polen<br>Btw-nummer: PL9292077160<br>KRS (Pools handelsregister): 0001036416
+
+# h3 · 13 pages
+en: Contact
+pl: Kontakt
+nl: Contact
+
+# a · 13 pages
+en: contact@eqrento.com
+pl: =
+nl: =
+
+# h3 · 13 pages
+en: System
+pl: =
+nl: Systeem
+
+# a · 13 pages
+en: Why EQrento?
+pl: Dlaczego EQrento?
+nl: Waarom EQrento?
+
+# p.footer__tagline · 13 pages
+en: Crafted with grit in <span class="nowrap">{svg1}&nbsp;Poland,</span> <span class="nowrap">delivered with grace to the {svg2}&nbsp;world.</span>
+pl: Tworzone z zacięciem w <span class="nowrap">{svg1}&nbsp;Polsce,</span> <span class="nowrap">dostarczane z klasą na {svg2}&nbsp;cały świat.</span>
+nl: Met passie gemaakt in <span class="nowrap">{svg1}&nbsp;Polen,</span> <span class="nowrap">met zorg geleverd aan de {svg2}&nbsp;wereld.</span>
+
+# span.nowrap · 13 pages
+en: Copyright © 2026 SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.
+pl: =
+nl: =
+
+# span.nowrap · 13 pages
+en: All Rights Reserved
+pl: Wszelkie prawa zastrzeżone
+nl: Alle rechten voorbehouden
+
+# a · 13 pages
+en: Privacy Policy
+pl: Polityka prywatności
+nl: Privacybeleid
+
+# a · 13 pages
+en: Cookie Policy
+pl: Polityka cookies
+nl: Cookiebeleid
+
+# button.footer__cookie-btn · 13 pages
+en: Cookie settings
+pl: Ustawienia cookies
+nl: Cookie-instellingen
+
+# li · 13 pages
+en: Uicons by <a href="https://www.flaticon.com/uicons">Flaticon</a>
+pl: Ikony Uicons od <a href="https://www.flaticon.com/uicons">Flaticon</a>
+nl: Uicons door <a href="https://www.flaticon.com/uicons">Flaticon</a>
+
+# button[aria-label] · 11 pages
+en: Close
+pl: Zamknij
+nl: Sluiten
+
+# p.demo__lead · 11 pages
+en: Tell us a little about your fleet and we’ll tailor the demo to it. It takes about a minute.
+pl: Opowiedz nam krótko o swojej flocie, a dopasujemy do niej demo. Zajmie to około minuty.
+nl: Vertel ons kort over je vloot, dan stemmen we de demo daarop af. Het duurt ongeveer een minuut.
+
+# legend.demo__label · 11 pages
+en: What do you rent? <span class="demo__hint">Select all that apply</span>
+pl: Co wynajmujesz? <span class="demo__hint">Zaznacz wszystko, co pasuje</span>
+nl: Wat verhuur je? <span class="demo__hint">Kies alles wat van toepassing is</span>
+
+# span · 11 pages
+en: Construction machinery
+pl: Maszyny budowlane
+nl: Bouwmachines
+
+# span · 11 pages
+en: Access platforms &amp; lifts
+pl: Podesty i podnośniki
+nl: Hoogwerkers &amp; liften
+
+# span · 11 pages
+en: Forklifts &amp; telehandlers
+pl: Wózki widłowe i ładowarki teleskopowe
+nl: Heftrucks &amp; verreikers
+
+# span · 11 pages
+en: Tools &amp; small equipment
+pl: Narzędzia i drobny sprzęt
+nl: Gereedschap &amp; klein materieel
+
+# span · 11 pages
+en: Power &amp; climate
+pl: Energia i klimat
+nl: Energie &amp; klimaat
+
+# span · 11 pages
+en: Vehicles &amp; carts
+pl: Pojazdy i meleksy
+nl: Voertuigen &amp; golfkarren
+
+# span · 11 pages
+en: Event equipment
+pl: Sprzęt eventowy
+nl: Evenementenmaterieel
+
+# span · 11 pages
+en: Other
+pl: Inne
+nl: Anders
+
+# input[placeholder] · 11 pages
+en: What else do you rent?
+pl: Co jeszcze wynajmujesz?
+nl: Wat verhuur je nog meer?
+
+# p.demo__error · 11 pages
+en: Choose at least one.
+pl: Wybierz co najmniej jedną opcję.
+nl: Kies er minstens één.
+
+# legend.demo__label · 11 pages
+en: Fleet size <span class="demo__hint">Units = machines or devices you track individually</span>
+pl: Wielkość floty <span class="demo__hint">Maszyny i urządzenia ewidencjonowane pojedynczo</span>
+nl: Vlootgrootte <span class="demo__hint">Machines of apparaten die je afzonderlijk registreert</span>
+
+# span · 11 pages
+en: Up to 50
+pl: Do 50
+nl: Tot 50
+
+# span · 11 pages
+en: Over 1,000
+pl: Ponad 1000
+nl: Meer dan 1.000
+
+# p.demo__error · 11 pages
+en: Choose your fleet size.
+pl: Wybierz wielkość floty.
+nl: Kies je vlootgrootte.
+
+# label.demo__label · 11 pages
+en: Company name
+pl: Nazwa firmy
+nl: Bedrijfsnaam
+
+# p.demo__error · 11 pages
+en: Enter your company name.
+pl: Wpisz nazwę firmy.
+nl: Vul je bedrijfsnaam in.
+
+# label.demo__label · 11 pages
+en: Your name
+pl: Imię i nazwisko
+nl: Je naam
+
+# p.demo__error · 11 pages
+en: Enter your name.
+pl: Wpisz imię i nazwisko.
+nl: Vul je naam in.
+
+# label.demo__label · 11 pages
+en: Email
+pl: E-mail
+nl: E-mail
+
+# p.demo__error · 11 pages
+en: Enter a valid email address.
+pl: Wpisz poprawny adres e-mail.
+nl: Vul een geldig e-mailadres in.
+
+# label.demo__label · 11 pages
+en: Phone <span class="demo__optional">(optional)</span>
+pl: Telefon <span class="demo__optional">(opcjonalnie)</span>
+nl: Telefoon <span class="demo__optional">(optioneel)</span>
+
+# summary · 11 pages
+en: Add a note for our team <span class="demo__optional">(optional)</span>
+pl: Dodaj wiadomość dla naszego zespołu <span class="demo__optional">(opcjonalnie)</span>
+nl: Voeg een bericht toe voor ons team <span class="demo__optional">(optioneel)</span>
+
+# label.sr-only · 11 pages
+en: Anything you’d like us to cover?
+pl: Co chcesz z nami omówić?
+nl: Wat wil je met ons bespreken?
+
+# textarea[placeholder] · 11 pages
+en: Anything you’d like us to cover? E.g. we work in spreadsheets today and want GPS-based billing for our lifts
+pl: Co chcesz z nami omówić? Np. dziś pracujemy w arkuszach kalkulacyjnych, a chcemy rozliczać podnośniki na podstawie GPS
+nl: Wat wil je met ons bespreken? Bijv. we werken nu met spreadsheets en willen onze hoogwerkers factureren op basis van GPS
+
+# label · 11 pages
+en: Website
+pl: Strona internetowa
+nl: Website
+
+# span · 11 pages
+en: Request my demo
+pl: Poproś o demo
+nl: Vraag mijn demo aan
+
+# p.demo__privacy · 11 pages
+en: We’ll use your details to arrange your demo and follow up on&nbsp;it. More in our <a href="privacy-policy.html" target="_blank">Privacy Policy</a>.
+pl: Użyjemy Twoich danych, aby umówić demo i&nbsp;skontaktować się z Tobą po nim. Więcej w naszej <a href="privacy-policy.html" target="_blank">Polityce prywatności</a>.
+nl: We gebruiken je gegevens om je demo in te plannen en daarna contact met je op te nemen. Meer in ons <a href="privacy-policy.html" target="_blank">privacybeleid</a>.
+
+# h2.demo__title · 11 pages
+en: Thank you – request received!
+pl: Dziękujemy – zgłoszenie przyjęte!
+nl: Bedankt – aanvraag ontvangen!
+
+# p.demo__lead · 11 pages
+en: We’ll get back to you<span data-demo-done-email></span> within one business day to pick a time for your 30-minute demo.
+pl: Napiszemy do Ciebie<span data-demo-done-email></span> w ciągu jednego dnia roboczego, aby ustalić termin 30-minutowego demo.
+nl: We mailen je<span data-demo-done-email></span> binnen één werkdag om een moment te kiezen voor je demo van 30 minuten.
+
+# p.cookie__title · 13 pages
+en: Help us improve EQrento
+pl: Pomóż nam ulepszać EQrento
+nl: Help ons EQrento te verbeteren
+
+# p.cookie__text · 13 pages
+en: We use cookies that are necessary for this site to work. With your consent, we also use analytics cookies and marketing cookies. They show us what rental companies look for here, so we can improve the site and our offers. You can change your choice at any time via “Cookie settings” in the footer. <a href="cookie-policy.html">Cookie Policy</a>
+pl: Używamy plików cookies niezbędnych do działania strony. Za Twoją zgodą używamy też cookies analitycznych i marketingowych. Pokazują nam, czego szukają tu wypożyczalnie, dzięki czemu możemy ulepszać stronę i nasze oferty. Swój wybór możesz w każdej chwili zmienić w „Ustawieniach cookies” w stopce strony. <a href="cookie-policy.html">Polityka cookies</a>
+nl: We gebruiken cookies die nodig zijn om deze site te laten werken. Met je toestemming gebruiken we ook analytische cookies en marketingcookies. Daarmee zien we waar verhuurbedrijven hier naar zoeken, zodat we de site en ons aanbod kunnen verbeteren. Je kunt je keuze altijd wijzigen via “Cookie-instellingen” onderaan de pagina. <a href="cookie-policy.html">Cookiebeleid</a>
+
+# b · 13 pages
+en: Necessary
+pl: Niezbędne
+nl: Noodzakelijk
+
+# small · 13 pages
+en: Required for the site to work. Always on.
+pl: Potrzebne do działania strony. Zawsze włączone.
+nl: Nodig om de site te laten werken. Altijd aan.
+
+# b · 13 pages
+en: Analytics
+pl: Analityczne
+nl: Analytisch
+
+# small · 13 pages
+en: Google Analytics, Hotjar and Microsoft Clarity: statistics and recordings of how visitors use the site.
+pl: Google Analytics, Hotjar i Microsoft Clarity: statystyki i nagrania tego, jak odwiedzający korzystają ze strony.
+nl: Google Analytics, Hotjar en Microsoft Clarity: statistieken en opnames van hoe bezoekers de site gebruiken.
+
+# b · 13 pages
+en: Marketing
+pl: Marketingowe
+nl: =
+
+# small · 13 pages
+en: Google Ads: measuring whether our ads lead to visits and demo requests.
+pl: Google Ads: sprawdzanie, czy nasze reklamy prowadzą do wizyt i zgłoszeń na demo.
+nl: Google Ads: meten of onze advertenties leiden tot bezoeken en demo-aanvragen.
+
+# button.cookie__btn · 13 pages
+en: Save my choices
+pl: Zapisz mój wybór
+nl: Mijn keuze opslaan
+
+# button.cookie__btn · 13 pages
+en: Accept all
+pl: Akceptuj wszystkie
+nl: Alles accepteren
+
+# button.cookie__btn · 13 pages
+en: Reject all
+pl: Odrzuć wszystkie
+nl: Alles weigeren
+
+# button.cookie__btn · 13 pages
+en: Customize
+pl: Dostosuj
+nl: Aanpassen
+
+# span.sr-only · 2 pages
+en: Feature
+pl: Funkcja
+nl: Functie
+
+# th · 2 pages
+en: Fleet size
+pl: Wielkość floty
+nl: Vlootgrootte
+
+# span.sr-only · 2 pages
+en: Not included
+pl: Niedostępne
+nl: Niet inbegrepen
+
+# th · 2 pages
+en: Multiple VAT rates
+pl: Wiele stawek VAT
+nl: Meerdere btw-tarieven
+
+# th · 2 pages
+en: Purchase history and purchase values of parts and products
+pl: Historia i wartość zakupów części oraz towarów
+nl: Inkoopgeschiedenis en inkoopwaarden van onderdelen en producten
+
+# th · 2 pages
+en: Service orders and inspection reminders for sold machines
+pl: Zlecenia serwisowe i przypomnienia o przeglądach sprzedanych maszyn
+nl: Serviceorders en keuringsherinneringen voor verkochte machines
+
+# th · 2 pages
+en: Bank transfer batches ready to upload to your bank
+pl: Paczki przelewów gotowe do wgrania do banku
+nl: Betaalbatches, klaar om bij je bank te uploaden
+
+# a.btn · 8 pages
+en: See all features
+pl: Zobacz wszystkie funkcje
+nl: Bekijk alle functies
+
+# p.mod-hero__plan · 3 pages
+en: Included in every plan
+pl: W każdym planie
+nl: In elk pakket
+
+# h2.h2 · 8 pages
+en: What it does for you
+pl: Co zyskujesz
+nl: Wat het voor je doet
+
+# h2.h2 · 8 pages
+en: All features
+pl: Wszystkie funkcje
+nl: Alle functies
+
+# h2.h2 · 8 pages
+en: Works with the rest of EQrento
+pl: Współpracuje z resztą EQrento
+nl: Werkt samen met de rest van EQrento
+
+# p.kicker · 8 pages
+en: Plans
+pl: Plany
+nl: Pakketten
+
+# a.btn · 8 pages
+en: Compare plans
+pl: Porównaj plany
+nl: Vergelijk pakketten
+
+# p.mod-hero__plan · 2 pages
+en: From the Complete plan
+pl: Od planu Complete
+nl: Vanaf het Complete-pakket
+
+# h2.h2 · 2 pages
+en: Part of the Complete plan
+pl: W ramach planu Complete
+nl: Onderdeel van het Complete-pakket
+
+# span.mod-link__text · 2 pages
+en: Parts are reserved for service orders and issued to them.
+pl: Części są rezerwowane i wydawane na zlecenia serwisowe.
+nl: Onderdelen worden gereserveerd voor serviceorders en daarop uitgegeven.
+
+# p.mod-hero__plan · 2 pages
+en: In the Enterprise plan
+pl: W planie Enterprise
+nl: In het Enterprise-pakket
+
+# span.mod-link__text · 2 pages
+en: Spare parts and products are sold straight from stock.
+pl: Części zamienne i towary sprzedajesz prosto z magazynu.
+nl: Onderdelen en producten verkoop je direct uit voorraad.
+
+# h2.h2 · 2 pages
+en: Part of the Enterprise plan
+pl: W ramach planu Enterprise
+nl: Onderdeel van het Enterprise-pakket
+
+# p.kicker · 2 pages
+en: EQrento Website
+pl: Serwis EQrento
+nl: EQrento-website
+
+# p.legal__date · 2 pages
+en: Last updated: <time datetime="2026-11-23">23&nbsp;November 2026</time>
+pl: Ostatnia aktualizacja: <time datetime="2026-11-23">23&nbsp;listopada 2026</time>
+nl: Laatst bijgewerkt: <time datetime="2026-11-23">23&nbsp;november 2026</time>
+
+# nav[aria-label] · 2 pages
+en: On this page
+pl: Na tej stronie
+nl: Op deze pagina
+
+# th · 2 pages
+en: Purpose
+pl: Cel
+nl: Doel
+

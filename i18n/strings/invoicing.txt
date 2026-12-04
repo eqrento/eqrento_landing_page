@@ -1,0 +1,218 @@
+# EQrento translations – invoicing.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Invoicing – Rental Invoices Calculated from the Contract | EQrento
+pl: Fakturowanie – faktury za wynajem wyliczane z umowy | EQrento
+nl: Facturatie – huurfacturen berekend op basis van het contract | EQrento
+
+# meta[content=description]
+en: Rental invoices calculated from the contract, the handover protocols and telematics. You check and send; payments and reminders are handled. In every EQrento plan.
+pl: Faktury za wynajem wyliczane z umowy, protokołów przekazania i telematyki. Ty sprawdzasz i wysyłasz, a płatnościami i przypomnieniami zajmuje się system. W każdym planie EQrento.
+nl: Huurfacturen berekend op basis van het contract, de overdrachtsrapporten en telematica. Jij controleert en verstuurt; betalingen en herinneringen worden voor je geregeld. In elk EQrento-pakket.
+
+# p.kicker
+en: Key features · Invoicing
+pl: Funkcje · Fakturowanie
+nl: Functies · Facturatie
+
+# h1.h2
+en: The invoice calculates itself. <br>You check it and send&nbsp;it.
+pl: Faktura liczy się sama. <br>Ty tylko ją sprawdzasz i wysyłasz.
+nl: De factuur berekent zichzelf. <br>Jij controleert en&nbsp;verstuurt.
+
+# p.lead
+en: When a rental ends, the invoice is ready&nbsp;– calculated from the contract and the data collected on the way, and still yours to adjust. Payments are matched, and unpaid invoices are chased for&nbsp;you.
+pl: Gdy wynajem się kończy, faktura jest gotowa&nbsp;– wyliczona z umowy i danych zebranych po drodze, a Ty wciąż możesz ją poprawić. Płatności są dopasowywane do faktur, a o zaległości system upomina się za&nbsp;Ciebie.
+nl: Als een verhuur afloopt, staat de factuur klaar&nbsp;– berekend op basis van het contract en de gegevens die onderweg zijn verzameld, en je kunt hem nog altijd aanpassen. Betalingen worden aan facturen gekoppeld, en klanten die niet op tijd betalen, krijgen vanzelf een&nbsp;herinnering.
+
+# img[alt]
+en: The list of income invoices in EQrento: each with its number, customer, net total, payment method and term, its rental and insurance lines, and a Send to KSeF button
+pl: Lista faktur sprzedaży w EQrento: każda z numerem, klientem, kwotą netto, formą i terminem płatności, pozycjami za wynajem i ubezpieczenie oraz przyciskiem wysyłki do KSeF
+nl: De lijst met verkoopfacturen in EQrento: elk met nummer, klant, nettobedrag, betaalwijze en betalingstermijn, de regels voor huur en verzekering, en een knop om naar KSeF te versturen
+
+# h3
+en: Calculated from what really happened
+pl: Liczona z tego, co naprawdę się wydarzyło
+nl: Gebaseerd op wat er echt gebeurde
+
+# p
+en: Rental time, the price list, downtime, transport and additional costs come from the contract. You can change anything before the invoice goes&nbsp;out.
+pl: Czas najmu, cennik, przestoje, transport i koszty dodatkowe pochodzą z umowy. Przed wysłaniem faktury możesz w niej zmienić&nbsp;wszystko.
+nl: Huurperiode, prijslijst, stilstand, transport en bijkomende kosten komen uit het contract. Voordat de factuur wordt verstuurd, kun je nog alles&nbsp;aanpassen.
+
+# h3
+en: Every document, numbered your way
+pl: Każdy dokument z Twoją numeracją
+nl: Elk document, met jouw nummering
+
+# p
+en: Invoices, pro&nbsp;forma and advance invoices, corrections and notes&nbsp;– with your own prefixes and numbering for rental, sales and&nbsp;service.
+pl: Faktury, proformy, faktury zaliczkowe, korekty i noty obciążeniowe&nbsp;– z własnymi prefiksami i numeracją dla wynajmu, sprzedaży i&nbsp;serwisu.
+nl: Facturen, proforma- en voorschotfacturen, creditnota’s en debetnota’s&nbsp;– met je eigen prefixen en nummering voor verhuur, verkoop en&nbsp;service.
+
+# h3
+en: Unpaid invoices chased for you
+pl: O zaległości upomina się system
+nl: Herinneringen gaan vanzelf de deur uit
+
+# p
+en: Payments are matched from imported bank statements, partial payments included. Unpaid invoices get automatic reminder emails with the&nbsp;PDF.
+pl: Wpłaty, także częściowe, są dopasowywane do faktur na podstawie zaimportowanych wyciągów bankowych. Gdy faktura nie jest opłacona, klient automatycznie dostaje przypomnienie mailem z fakturą w PDF.
+nl: Betalingen, ook deelbetalingen, worden afgeletterd op basis van geïmporteerde bankafschriften. Voor onbetaalde facturen worden automatisch herinneringsmails met de PDF&nbsp;verstuurd.
+
+# h3
+en: Straight to your accounting system
+pl: Prosto do Twojego systemu księgowego
+nl: Rechtstreeks naar je boekhoudpakket
+
+# p
+en: Invoices and customer data go to Exact, SnelStart, Comarch or Asseco Wapro, and to other systems through the open&nbsp;API.
+pl: Faktury i dane klientów trafiają do Exact, SnelStart, Comarch lub Asseco Wapro, a do innych systemów – przez otwarte&nbsp;API.
+nl: Facturen en klantgegevens gaan naar Exact, SnelStart, Comarch of Asseco Wapro, en via de open API naar andere&nbsp;systemen.
+
+# p.lead
+en: Everything in Invoicing. A tag marks the plan where a feature starts above&nbsp;Essential.
+pl: Wszystkie funkcje modułu Fakturowanie. Funkcje spoza planu Essential mają etykietę planu, od którego są&nbsp;dostępne.
+nl: Alle functies van Facturatie. Zit een functie pas in een hoger pakket dan Essential, dan staat dat pakket erbij als&nbsp;label.
+
+# h3
+en: From contract to invoice
+pl: Od umowy do faktury
+nl: Van contract tot factuur
+
+# li
+en: Invoice calculated automatically from the contract: rental time, price list, downtime, transport and additional costs
+pl: Faktura wyliczana automatycznie z umowy: czas najmu, cennik, przestoje, transport i koszty dodatkowe
+nl: Factuur automatisch berekend op basis van het contract: huurperiode, prijslijst, stilstand, transport en bijkomende kosten
+
+# li
+en: Every invoice can be edited before it is sent
+pl: Każdą fakturę możesz edytować przed wysłaniem
+nl: Elke factuur kun je vóór verzending aanpassen
+
+# li
+en: Rental time taken from the dates of the handover protocols <span class="mod-tag">Complete</span>
+pl: Czas najmu liczony z dat protokołów przekazania <span class="mod-tag">Complete</span>
+nl: Huurperiode op basis van de datums van de overdrachtsrapporten <span class="mod-tag">Complete</span>
+
+# li
+en: Fuel and cleaning from the protocols added automatically <span class="mod-tag">Connected</span>
+pl: Paliwo i mycie z protokołów doliczane automatycznie <span class="mod-tag">Connected</span>
+nl: Brandstof en schoonmaak uit de rapporten automatisch toegevoegd <span class="mod-tag">Connected</span>
+
+# li
+en: Overtime from telematics added after your approval <span class="mod-tag">Connected</span>
+pl: Nadgodziny z telematyki doliczane po Twojej akceptacji <span class="mod-tag">Connected</span>
+nl: Overuren uit telematica toegevoegd na jouw goedkeuring <span class="mod-tag">Connected</span>
+
+# li
+en: Recurring invoicing, and invoicing on any day you choose
+pl: Fakturowanie cykliczne i w dowolnie wybranym dniu
+nl: Periodieke facturatie en facturatie op een dag naar keuze
+
+# li
+en: Report of signed contracts that have no invoice yet
+pl: Raport podpisanych umów, które nie mają jeszcze faktury
+nl: Rapport van getekende contracten die nog niet gefactureerd zijn
+
+# h3
+en: Documents and payments
+pl: Dokumenty i płatności
+nl: Documenten en betalingen
+
+# li
+en: Document types: invoices, pro&nbsp;forma invoices, advance invoices, corrections and notes
+pl: Rodzaje dokumentów: faktury, proformy, faktury zaliczkowe, korekty i noty obciążeniowe
+nl: Documentsoorten: facturen, proformafacturen, voorschotfacturen, creditnota’s en debetnota’s
+
+# li
+en: Your own prefixes and numbering (rental, sales, service, corrections, pro&nbsp;forma), with a bank account assigned to a prefix and a company
+pl: Własne prefiksy i numeracja (wynajem, sprzedaż, serwis, korekty, proformy), z kontem bankowym przypisanym do prefiksu i firmy
+nl: Eigen prefixen en nummering (verhuur, verkoop, service, creditnota’s, proforma), met een bankrekening gekoppeld aan een prefix en een bedrijf
+
+# li
+en: Multiple currencies <span class="mod-tag">Complete</span>
+pl: Wiele walut <span class="mod-tag">Complete</span>
+nl: Meerdere valuta <span class="mod-tag">Complete</span>
+
+# li
+en: Invoices sent to the customer by email with the PDF
+pl: Faktury wysyłane do klienta mailem z PDF
+nl: Facturen per e-mail naar de klant, met de PDF erbij
+
+# li
+en: Invoice list with filters, a counter, the net total of the filtered invoices by currency and CSV export
+pl: Lista faktur z filtrami, licznikiem, sumą netto przefiltrowanych faktur w podziale na waluty i eksportem CSV
+nl: Factuuroverzicht met filters, een teller, het nettototaal van de gefilterde facturen per valuta en CSV-export
+
+# li
+en: Payment settlements, partial payments included
+pl: Rozliczanie płatności, także częściowych
+nl: Afletteren van betalingen, ook deelbetalingen
+
+# li
+en: Bank statements imported (MT940) to match payments
+pl: Import wyciągów bankowych (MT940) do rozliczania płatności
+nl: Bankafschriften importeren (MT940) om betalingen af te letteren
+
+# li
+en: Debt collection: automatic reminder emails with the PDF for unpaid invoices
+pl: Windykacja: automatyczne przypomnienia mailowe z PDF dla nieopłaconych faktur
+nl: Debiteurenbeheer: automatische herinneringsmails met de PDF voor onbetaalde facturen
+
+# h3
+en: Costs, accounting and <span class="nowrap">e-invoicing</span>
+pl: Koszty, księgowość i <span class="nowrap">e-faktury</span>
+nl: Kosten, boekhouding en <span class="nowrap">e-facturatie</span>
+
+# li
+en: Purchase invoices with statuses, cost types in a tree and a cost assigned to a machine
+pl: Faktury kosztowe ze statusami, drzewo rodzajów kosztów i przypisanie kosztu do maszyny
+nl: Inkoopfacturen met statussen, kostensoorten in een boomstructuur en toewijzing van kosten aan een machine
+
+# li
+en: Accounting and ERP integrations: Exact, SnelStart, Comarch and Asseco Wapro
+pl: Integracje z systemami księgowymi i ERP: Exact, SnelStart, Comarch i Asseco Wapro
+nl: Koppelingen met boekhoud- en ERP-systemen: Exact, SnelStart, Comarch en Asseco Wapro
+
+# li
+en: Other systems connected through the open API
+pl: Połączenie z innymi systemami przez otwarte API
+nl: Andere systemen gekoppeld via de open API
+
+# li
+en: KSeF: invoices sent by hand after a check or in batches, and an invoice can be rejected before sending <span class="mod-tag mod-tag--plain">Poland</span>
+pl: KSeF: wysyłka faktur ręcznie po sprawdzeniu lub w paczkach oraz możliwość odrzucenia faktury przed wysyłką <span class="mod-tag mod-tag--plain">Polska</span>
+nl: KSeF: facturen handmatig na controle of in batches versturen, en een factuur vóór verzending afwijzen <span class="mod-tag mod-tag--plain">Polen</span>
+
+# li
+en: KSeF PDF preview and print <span class="mod-tag mod-tag--plain">Poland</span>
+pl: Podgląd i wydruk PDF z KSeF <span class="mod-tag mod-tag--plain">Polska</span>
+nl: KSeF-PDF bekijken en afdrukken <span class="mod-tag mod-tag--plain">Polen</span>
+
+# li
+en: Purchase invoices fetched from KSeF <span class="mod-tag mod-tag--plain">Poland</span>
+pl: Pobieranie faktur kosztowych z KSeF <span class="mod-tag mod-tag--plain">Polska</span>
+nl: Inkoopfacturen ophalen uit KSeF <span class="mod-tag mod-tag--plain">Polen</span>
+
+# span.mod-link__text
+en: The contract’s prices, discounts and additional costs set the invoice.
+pl: Ceny, rabaty i koszty dodatkowe z umowy trafiają na fakturę.
+nl: Prijzen, kortingen en bijkomende kosten uit het contract bepalen de factuur.
+
+# span.mod-link__text
+en: Protocol dates set the rental time; fuel and cleaning follow.
+pl: Daty protokołów wyznaczają czas najmu; paliwo i mycie dochodzą same.
+nl: Rapportdatums bepalen de huurperiode; brandstof en schoonmaak volgen.
+
+# span.mod-link__text
+en: Approved overuse is added together with its PDF report.
+pl: Zaakceptowane nadgodziny trafiają na fakturę z raportem PDF.
+nl: Goedgekeurde overuren komen op de factuur, met het PDF-rapport.
+
+# p
+en: Invoicing, payments, reminders and the accounting integrations are part of Essential. Multiple currencies start with Complete; fuel, cleaning and approved overtime from telematics are added from&nbsp;Connected.
+pl: Fakturowanie, płatności, przypomnienia i integracje księgowe wchodzą w skład planu Essential. Obsługa wielu walut zaczyna się od planu Complete, a paliwo, mycie i zaakceptowane nadgodziny z telematyki dochodzą od planu&nbsp;Connected.
+nl: Facturatie, betalingen, herinneringen en de boekhoudkoppelingen zitten in Essential. Meerdere valuta zijn er vanaf Complete; brandstof, schoonmaak en goedgekeurde overuren uit telematica komen erbij vanaf&nbsp;Connected.
+

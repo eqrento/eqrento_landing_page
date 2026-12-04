@@ -1,0 +1,233 @@
+# EQrento translations – offers-contracts.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Offers &amp; Contracts – Rental Quotes and E-Signed Contracts | EQrento
+pl: Oferty i umowy – wyceny wynajmu i umowy z podpisem elektronicznym | EQrento
+nl: Offertes &amp; contracten – verhuuroffertes en digitaal ondertekende contracten | EQrento
+
+# meta[content=description]
+en: Build rental offers from live fleet availability in under a minute and turn them into contracts your customer signs on the phone. Included in every EQrento plan.
+pl: W niecałą minutę przygotujesz ofertę wynajmu z aktualnej dostępności floty i zamienisz ją w umowę, którą klient podpisze na telefonie. W każdym planie EQrento.
+nl: Maak in minder dan een minuut een verhuurofferte op basis van de actuele beschikbaarheid van je vloot en zet die om in een contract dat je klant op de smartphone ondertekent. Inbegrepen in elk EQrento-pakket.
+
+# p.kicker
+en: Key features · Offers &amp; contracts
+pl: Funkcje · Oferty i umowy
+nl: Functies · Offertes &amp; contracten
+
+# h1.h2
+en: An offer in under a minute. <br>A signed contract one click later.
+pl: Oferta w niecałą minutę. <br>Podpisana umowa – jedno kliknięcie dalej.
+nl: Een offerte in minder dan een minuut. <br>Eén klik later een ondertekend contract.
+
+# p.lead
+en: Build offers straight from live fleet availability, priced from your own price lists. One click turns an accepted offer into a contract your customer signs on their&nbsp;phone.
+pl: Twórz oferty prosto z aktualnej dostępności floty, wyceniane według Twoich cenników. Jedno kliknięcie zamienia zaakceptowaną ofertę w umowę, którą klient podpisuje na swoim&nbsp;telefonie.
+nl: Stel offertes direct samen vanuit de actuele beschikbaarheid van je vloot, met prijzen uit je eigen prijslijsten. Eén klik maakt van een geaccepteerde offerte een contract dat je klant ondertekent op de&nbsp;smartphone.
+
+# img[alt]
+en: A contract in EQrento created from an offer: its status timeline, the machine, the rental dates, the price list and the declared working days
+pl: Umowa w EQrento utworzona z oferty: oś statusów, maszyna, daty najmu, cennik i deklarowane dni pracy
+nl: Een contract in EQrento, aangemaakt vanuit een offerte: de statustijdlijn, de machine, de huurperiode, de prijslijst en de opgegeven werkdagen
+
+# h3
+en: Quote from live availability
+pl: Oferta z aktualnej dostępności
+nl: Offertes vanuit live beschikbaarheid
+
+# p
+en: Start an offer from the equipment calendar or the equipment list and see what is free on the dates your customer asks for&nbsp;– before you promise&nbsp;anything.
+pl: Utwórz ofertę z kalendarza lub listy sprzętu i od razu zobacz, co jest wolne w terminie, o który pyta klient – zanim cokolwiek&nbsp;obiecasz.
+nl: Start een offerte vanuit de materieelkalender of de materieellijst en je ziet meteen wat er vrij is in de periode die je klant vraagt – nog voordat je iets&nbsp;belooft.
+
+# h3
+en: Your price lists do the math
+pl: Twoje cenniki liczą za Ciebie
+nl: Je prijslijsten doen het rekenwerk
+
+# p
+en: <span class="nowrap">Day-range</span> rates that fall as the rental gets longer, monthly rates and customer price lists are applied for you. Discounts, a minimum rental period and extra costs go on the same&nbsp;offer.
+pl: System sam stosuje cenniki z przedziałami, w których stawka dzienna maleje wraz z długością najmu, stawki miesięczne i cenniki klientów. Rabaty, minimalny okres najmu i koszty dodatkowe dodasz do tej samej&nbsp;oferty.
+nl: Gestaffelde dagtarieven die dalen naarmate de huur langer duurt, maandtarieven en klantprijslijsten worden automatisch toegepast. Kortingen, een minimale huurperiode en extra kosten zet je op dezelfde&nbsp;offerte.
+
+# h3
+en: One click to a contract, signed on the phone
+pl: Umowa jednym kliknięciem, podpis na telefonie
+nl: Eén klik naar een contract, mobiel ondertekend
+
+# p
+en: An accepted offer becomes a contract in one click. Your customer signs it electronically on their phone, and both PDFs come out in your own&nbsp;template.
+pl: Zaakceptowana oferta staje się umową jednym kliknięciem. Klient podpisuje ją elektronicznie na swoim telefonie, a oba pliki PDF powstają według Twojego własnego&nbsp;szablonu.
+nl: Een geaccepteerde offerte wordt met één klik een contract. Je klant ondertekent het elektronisch op de smartphone, en beide PDF’s worden opgemaakt in je eigen&nbsp;sjabloon.
+
+# h3
+en: Sent from your own mailbox
+pl: Wysyłka z Twojej skrzynki
+nl: Vanuit je eigen mailbox
+
+# p
+en: Offers and contracts go out by email straight from EQrento, from your own address. A status timeline shows what was sent, accepted and&nbsp;signed.
+pl: Oferty i umowy wysyłasz mailem prosto z EQrento, z własnego adresu. Oś statusów pokazuje, co zostało wysłane, zaakceptowane i podpisane.
+nl: Offertes en contracten verstuur je per e-mail rechtstreeks vanuit EQrento, vanaf je eigen adres. Een statustijdlijn laat zien wat er is verstuurd, geaccepteerd en&nbsp;ondertekend.
+
+# p.lead
+en: Everything in Offers &amp; contracts. A tag marks the plan where a feature starts above&nbsp;Essential.
+pl: Wszystko w module Oferty i umowy. Funkcje z planów wyższych niż Essential mają etykietę z nazwą&nbsp;planu.
+nl: Alles in de module Offertes &amp; contracten. Een label toont het pakket waarin een functie zit, als dat hoger is dan&nbsp;Essential.
+
+# h3
+en: Offers
+pl: Oferty
+nl: Offertes
+
+# li
+en: Offers built from the equipment calendar or the equipment list, with availability shown for the chosen dates
+pl: Oferty tworzone z kalendarza lub listy sprzętu, z podglądem dostępności na wybrane daty
+nl: Offertes vanuit de materieelkalender of de materieellijst, met de beschikbaarheid in de gekozen periode
+
+# li
+en: <span class="nowrap">Day-range</span> price lists (the rate falls as the rental gets longer) or monthly rates, and price lists for individual customers
+pl: Cenniki z przedziałami (stawka dzienna maleje wraz z długością najmu) lub stawki miesięczne oraz cenniki indywidualne klientów
+nl: Gestaffelde dagprijslijsten (het tarief daalt naarmate de huur langer duurt) of maandtarieven, en prijslijsten per klant
+
+# li
+en: The <span class="nowrap">day-range</span> rate can follow the actual length of the rental or the declared period
+pl: Przedział cennika dobierany według faktycznej długości najmu albo zadeklarowanego okresu
+nl: Het staffeltarief kan uitgaan van de werkelijke huurduur of van de opgegeven periode
+
+# li
+en: Any price can be changed on the offer
+pl: Każdą cenę możesz zmienić na ofercie
+nl: Elke prijs is op de offerte aan te passen
+
+# li
+en: Discounts, a minimum rental period and declared working days (e.g. <span class="nowrap">Mon–Fri</span>)
+pl: Rabaty, minimalny okres najmu i deklarowane dni pracy (np. <span class="nowrap">pon.–pt.</span>)
+nl: Kortingen, een minimale huurperiode en opgegeven werkdagen (bijv. <span class="nowrap">ma–vr</span>)
+
+# li
+en: Additional costs: transport, insurance, fuel, cleaning and services&nbsp;– also ones billed on the next invoice
+pl: Koszty dodatkowe: transport, ubezpieczenie, paliwo, mycie i usługi – także doliczane do następnej faktury
+nl: Extra kosten: transport, verzekering, brandstof, schoonmaak en diensten – ook kosten die pas op de volgende factuur komen
+
+# li
+en: Attachments such as a boom lift’s reach chart or the machine’s documents
+pl: Załączniki, np. wykres zasięgu podnośnika lub dokumenty maszyny
+nl: Bijlagen zoals het werkdiagram van een hoogwerker of de documenten van de machine
+
+# li
+en: Offer PDF in your own template, sent by email straight from the system, from your own mailbox
+pl: PDF oferty we własnym szablonie, wysyłany mailem prosto z systemu, z Twojej skrzynki
+nl: PDF van de offerte in je eigen sjabloon, per e-mail verstuurd vanuit het systeem, vanaf je eigen mailbox
+
+# li
+en: Status timeline: new → sent → accepted → contract created
+pl: Oś statusów: nowa → wysłana → zaakceptowana → utworzona umowa
+nl: Statustijdlijn: nieuw → verstuurd → geaccepteerd → contract aangemaakt
+
+# li
+en: Sales offers next to the rental ones <span class="mod-tag">Enterprise</span>
+pl: Oferty sprzedaży obok ofert wynajmu <span class="mod-tag">Enterprise</span>
+nl: Verkoopoffertes naast de verhuuroffertes <span class="mod-tag">Enterprise</span>
+
+# h3
+en: Contracts
+pl: Umowy
+nl: Contracten
+
+# li
+en: An accepted offer becomes a contract in one click
+pl: Zaakceptowana oferta staje się umową jednym kliknięciem
+nl: Een geaccepteerde offerte wordt met één klik een contract
+
+# li
+en: Electronic signature on the customer’s phone
+pl: Podpis elektroniczny klienta na telefonie
+nl: Elektronische handtekening op de smartphone van de klant
+
+# li
+en: Contract PDF in your own template, e.g. a <span class="nowrap">one-page</span> contract with a link to your terms and conditions
+pl: PDF umowy we własnym szablonie, np. jednostronicowa umowa z odnośnikiem do Twoich ogólnych warunków najmu
+nl: PDF van het contract in je eigen sjabloon, bijv. een contract van één pagina met een link naar je algemene voorwaarden
+
+# li
+en: Status timeline: new → sent → signed → completed
+pl: Oś statusów: nowa → wysłana → podpisana → zakończona
+nl: Statustijdlijn: nieuw → verstuurd → ondertekend → afgerond
+
+# li
+en: Contract list with the contact person, filtered by date, company and status
+pl: Lista umów z osobą kontaktową, z filtrami według daty, firmy i statusu
+nl: Contractenlijst met de contactpersoon, te filteren op datum, bedrijf en status
+
+# li
+en: Overdue contracts and extensions
+pl: Umowy po terminie i przedłużenia
+nl: Contracten na de einddatum en verlengingen
+
+# li
+en: Equipment status and unavailability shown on the contract
+pl: Status sprzętu i informacja o niedostępności widoczne na umowie
+nl: Status en niet-beschikbaarheid van het materieel zichtbaar op het contract
+
+# li
+en: Breakdowns, downtime and returns reported straight from the contract
+pl: Zgłaszanie awarii, przestojów i zwrotów prosto z umowy
+nl: Storingen, stilstand en retouren direct vanuit het contract melden
+
+# li
+en: History of offers and contracts for every customer and every machine
+pl: Historia ofert i umów przy każdym kliencie i każdej maszynie
+nl: Historie van offertes en contracten per klant en per machine
+
+# li
+en: Weekend and date pricing rules, multiple currencies <span class="mod-tag">Complete</span>
+pl: Reguły cen weekendowych i dla wybranych dat, wiele walut <span class="mod-tag">Complete</span>
+nl: Prijsregels voor weekenden en specifieke datums, meerdere valuta <span class="mod-tag">Complete</span>
+
+# li
+en: A salesperson assigned to the offer, contract and invoice, with a results report <span class="mod-tag">Connected</span>
+pl: Przypisanie handlowca do oferty, umowy i faktury, z raportem wyników <span class="mod-tag">Connected</span>
+nl: Een verkoper gekoppeld aan offerte, contract en factuur, met een resultatenrapport <span class="mod-tag">Connected</span>
+
+# h3
+en: Customers
+pl: Kontrahenci
+nl: Klanten
+
+# li
+en: Customer database with contact people, notes and documents
+pl: Baza kontrahentów z osobami kontaktowymi, notatkami i dokumentami
+nl: Klantenbestand met contactpersonen, notities en documenten
+
+# li
+en: Customer statistics: paid and overdue invoices, active contracts and equipment on rent right now
+pl: Statystyki kontrahenta: faktury opłacone i zaległe, aktywne umowy i sprzęt aktualnie na wynajmie
+nl: Klantstatistieken: betaalde en achterstallige facturen, actieve contracten en materieel dat nu verhuurd is
+
+# li
+en: Company data fetched from the Polish business register (GUS) and bank accounts checked against the VAT white list <span class="mod-tag mod-tag--plain">Poland</span>
+pl: Dane firmy pobierane z GUS i rachunki bankowe sprawdzane na białej liście podatników VAT <span class="mod-tag mod-tag--plain">Polska</span>
+nl: Bedrijfsgegevens opgehaald uit het Poolse bedrijfsregister (GUS) en bankrekeningen gecontroleerd op de witte lijst van btw-plichtigen <span class="mod-tag mod-tag--plain">Polen</span>
+
+# span.mod-link__text
+en: Offers see every machine’s availability, status and inspection dates.
+pl: W ofercie widać dostępność, status i terminy przeglądów każdej maszyny.
+nl: Offertes tonen van elke machine de beschikbaarheid, de status en de keuringsdatum.
+
+# span.mod-link__text
+en: A signed contract creates its delivery and pickup.
+pl: Podpisana umowa sama tworzy dostawę i odbiór.
+nl: Een ondertekend contract maakt levering en ophaling aan.
+
+# span.mod-link__text
+en: After the return, the invoice is calculated from the contract.
+pl: Po zwrocie faktura wylicza się sama na podstawie umowy.
+nl: Na inlevering wordt de factuur berekend op basis van het contract.
+
+# p
+en: Offers, contracts and the customer database are part of Essential. Weekend and date pricing rules and multiple currencies start with Complete, and a salesperson can be assigned from&nbsp;Connected.
+pl: Oferty, umowy i baza klientów są w planie Essential. Reguły cen weekendowych i dla wybranych dat oraz obsługa wielu walut są dostępne od planu Complete, a przypisanie handlowca – od&nbsp;Connected.
+nl: Offertes, contracten en het klantenbestand zitten in Essential. Prijsregels voor weekenden en specifieke datums en meerdere valuta komen erbij vanaf Complete, en vanaf Connected kun je een verkoper&nbsp;toewijzen.
+

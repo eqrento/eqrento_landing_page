@@ -4,8 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cookie Policy – EQrento</title>
-  <meta name="description" content="What the EQrento website stores on your device (no cookies at present, only your cookie-banner choice), the legal basis, and how to manage your choices.">
+  <meta name="description" content="What the EQrento website stores on your device, the legal basis, and how to manage your choices.">
   <link rel="canonical" href="https://eqrento.com/cookie-policy.html">
+  <link rel="alternate" hreflang="en" href="https://eqrento.com/cookie-policy.html">
+  <link rel="alternate" hreflang="pl" href="https://eqrento.com/pl/cookie-policy.html">
+  <link rel="alternate" hreflang="nl" href="https://eqrento.com/nl/cookie-policy.html">
+  <link rel="alternate" hreflang="x-default" href="https://eqrento.com/cookie-policy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EQrento">
   <meta property="og:locale" content="en_US">
@@ -22,9 +26,11 @@
   <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
   <link rel="manifest" href="site.webmanifest">
+  <!-- a Polish or Dutch browser gets the page in its language (assets/js/lang.js; English pages only) -->
+  <script src="assets/js/lang.js?v=20261204a"></script>
   <script>document.documentElement.classList.add('js')</script>
   <link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261124a">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261204b">
 </head>
 <body>
 
@@ -64,7 +70,15 @@
       </ul>
     </nav>
 
-    <a href="./#book-demo" class="btn btn--primary header__cta">Book a demo</a>
+    <!-- the language switcher: links set by i18n/build.pl (the same page in each language) -->
+    <div class="header__end">
+      <nav class="lang" aria-label="Language">
+        <a href="cookie-policy.html" hreflang="en" lang="en" aria-label="English" translate="no" aria-current="true">EN</a>
+        <a href="pl/cookie-policy.html" hreflang="pl" lang="pl" aria-label="Polski" translate="no">PL</a>
+        <a href="nl/cookie-policy.html" hreflang="nl" lang="nl" aria-label="Nederlands" translate="no">NL</a>
+      </nav>
+      <a href="./#book-demo" class="btn btn--primary header__cta">Book a demo</a>
+    </div>
 
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
@@ -95,10 +109,17 @@
     <li><a href="pricing">Pricing</a></li>
     <li><a href="./#faq">FAQ</a></li>
   </ul>
-  <a href="./#book-demo" class="btn btn--primary btn--arrow mobile-menu__cta">
-    <span>Book a 30-minute demo</span>
-    <span class="btn__icon"><img src="assets/icons/arrow-btn.svg" width="24" height="24" alt=""></span>
-  </a>
+  <div class="mobile-menu__end">
+    <nav class="lang lang--menu" aria-label="Language">
+      <a href="cookie-policy.html" hreflang="en" lang="en" aria-label="English" translate="no" aria-current="true">EN</a>
+      <a href="pl/cookie-policy.html" hreflang="pl" lang="pl" aria-label="Polski" translate="no">PL</a>
+      <a href="nl/cookie-policy.html" hreflang="nl" lang="nl" aria-label="Nederlands" translate="no">NL</a>
+    </nav>
+    <a href="./#book-demo" class="btn btn--primary btn--arrow mobile-menu__cta">
+      <span>Book a 30-minute demo</span>
+      <span class="btn__icon"><img src="assets/icons/arrow-btn.svg" width="24" height="24" alt=""></span>
+    </a>
+  </div>
 </div>
 
 <main id="main" class="legal">
@@ -106,8 +127,10 @@
   <header class="legal__head">
     <p class="kicker">EQrento Website</p>
     <h1 class="legal__title">Cookie Policy</h1>
-    <!-- with every update: change both the date and its datetime, and raise VERSION in the cookie-consent part of
-         main.js, so that every visitor is asked again (section 2 promises that) -->
+    <!-- with every update of what is stored, why, by whom or for how long: change both the date and its datetime, and
+         raise VERSION in the cookie-consent part of main.js (and CONSENT_VERSION in the offers' powloka.js, then
+         re-encrypt them), so that every visitor is asked again (section 2 promises that). A wording fix that changes none
+         of this keeps the date and VERSION (4 Dec 2026: the names of the offer pages' button in English and Latvian). -->
     <p class="legal__date">Last updated: <time datetime="2026-11-23">23&nbsp;November 2026</time></p>
   </header>
 
@@ -234,7 +257,7 @@
     <p><strong>Analytics</strong> covers Google Analytics&nbsp;4, Hotjar and Microsoft Clarity. <strong>Marketing</strong> covers the Google Ads conversion linker and the advertising-related Microsoft cookies used by Clarity. Google Tag Manager loads these tools only after you agree to Analytics; if you agree to Analytics but not to Marketing, the marketing items are not stored.</p>
     <!-- “Cookie settings” here is a button: it opens the cookie banner, like the one in the footer -->
     <p>Until you make a choice, only necessary items are used, and we do not treat continued browsing as consent. You can change or withdraw your consent at any time via <button type="button" class="legal__cookie-btn" data-cookie-open>Cookie settings</button> in the Website footer. When you withdraw consent, we delete the first-party items of these tools from your browser and reload the page, so that they stop working; cookies set on Microsoft’s domains can be deleted in your browser settings. Withdrawal does not affect the lawfulness of processing carried out before it.</p>
-    <p>Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page. It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.</p>
+    <p>Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page (“Cookie settings” in the English version of an offer, “Sīkdatņu iestatījumi” in the Latvian version). It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.</p>
     <p>You can also decide in your browser settings whether websites may store and read information on your device, and delete what is already stored:</p>
     <ul>
       <li><a href="https://support.google.com/chrome/answer/95647">Google Chrome</a></li>
@@ -349,6 +372,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261123c" defer></script>
+<script src="assets/js/main.js?v=20261204a" defer></script>
 </body>
 </html>

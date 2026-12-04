@@ -6,6 +6,10 @@
   <title>Privacy Policy – EQrento</title>
   <meta name="description" content="How SOLTIX Sp. z o.o. processes the personal data of EQrento website visitors, people who request a demo and business contacts: purposes, legal bases, retention periods and your GDPR rights.">
   <link rel="canonical" href="https://eqrento.com/privacy-policy.html">
+  <link rel="alternate" hreflang="en" href="https://eqrento.com/privacy-policy.html">
+  <link rel="alternate" hreflang="pl" href="https://eqrento.com/pl/privacy-policy.html">
+  <link rel="alternate" hreflang="nl" href="https://eqrento.com/nl/privacy-policy.html">
+  <link rel="alternate" hreflang="x-default" href="https://eqrento.com/privacy-policy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EQrento">
   <meta property="og:locale" content="en_US">
@@ -22,9 +26,11 @@
   <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
   <link rel="manifest" href="site.webmanifest">
+  <!-- a Polish or Dutch browser gets the page in its language (assets/js/lang.js; English pages only) -->
+  <script src="assets/js/lang.js?v=20261204a"></script>
   <script>document.documentElement.classList.add('js')</script>
   <link rel="preload" href="assets/fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261124a">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261204b">
 </head>
 <body>
 
@@ -64,7 +70,15 @@
       </ul>
     </nav>
 
-    <a href="./#book-demo" class="btn btn--primary header__cta">Book a demo</a>
+    <!-- the language switcher: links set by i18n/build.pl (the same page in each language) -->
+    <div class="header__end">
+      <nav class="lang" aria-label="Language">
+        <a href="privacy-policy.html" hreflang="en" lang="en" aria-label="English" translate="no" aria-current="true">EN</a>
+        <a href="pl/privacy-policy.html" hreflang="pl" lang="pl" aria-label="Polski" translate="no">PL</a>
+        <a href="nl/privacy-policy.html" hreflang="nl" lang="nl" aria-label="Nederlands" translate="no">NL</a>
+      </nav>
+      <a href="./#book-demo" class="btn btn--primary header__cta">Book a demo</a>
+    </div>
 
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
@@ -95,10 +109,17 @@
     <li><a href="pricing">Pricing</a></li>
     <li><a href="./#faq">FAQ</a></li>
   </ul>
-  <a href="./#book-demo" class="btn btn--primary btn--arrow mobile-menu__cta">
-    <span>Book a 30-minute demo</span>
-    <span class="btn__icon"><img src="assets/icons/arrow-btn.svg" width="24" height="24" alt=""></span>
-  </a>
+  <div class="mobile-menu__end">
+    <nav class="lang lang--menu" aria-label="Language">
+      <a href="privacy-policy.html" hreflang="en" lang="en" aria-label="English" translate="no" aria-current="true">EN</a>
+      <a href="pl/privacy-policy.html" hreflang="pl" lang="pl" aria-label="Polski" translate="no">PL</a>
+      <a href="nl/privacy-policy.html" hreflang="nl" lang="nl" aria-label="Nederlands" translate="no">NL</a>
+    </nav>
+    <a href="./#book-demo" class="btn btn--primary btn--arrow mobile-menu__cta">
+      <span>Book a 30-minute demo</span>
+      <span class="btn__icon"><img src="assets/icons/arrow-btn.svg" width="24" height="24" alt=""></span>
+    </a>
+  </div>
 </div>
 
 <main id="main" class="legal">
@@ -106,7 +127,7 @@
   <header class="legal__head">
     <p class="kicker">EQrento Website</p>
     <h1 class="legal__title">Privacy Policy</h1>
-    <!-- with every update: change both the date and its datetime -->
+    <!-- with every update: change both the date and its datetime (a wording fix that changes no processing keeps it – 4 Dec 2026: the names of the offer pages' button) -->
     <p class="legal__date">Last updated: <time datetime="2026-11-23">23&nbsp;November 2026</time></p>
   </header>
 
@@ -149,7 +170,7 @@
         <tr role="row">
           <th role="rowheader" scope="row">Website statistics and recordings of visits (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity)&nbsp;– only if you agree to analytics cookies</th>
           <td role="cell" data-label="Personal data">Online identifiers stored in cookies; pages viewed and what you do on them&nbsp;– clicks, taps, mouse movements, scrolling and the page content as shown, also on offer pages prepared for individual clients (opening the offer, viewing its parts); date and time; approximate location (country or city) determined from the IP address; type of device, screen size and browser; the referring page and campaign. Text typed into form fields is not recorded</td>
-          <td role="cell" data-label="Legal basis">Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings”</td>
+          <td role="cell" data-label="Legal basis">Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings” (on an offer page in Polish: “Ustawienia cookies”, in Latvian: “Sīkdatņu iestatījumi”)</td>
           <td role="cell" data-label="How long we keep it">Google Analytics: up to 14&nbsp;months, then only aggregated statistics; Hotjar: 365&nbsp;days; Microsoft Clarity: recordings up to 30&nbsp;days, heatmaps up to 9&nbsp;months; the cookies as listed in the Cookie Policy</td>
         </tr>
         <tr role="row">
@@ -354,6 +375,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=20261123c" defer></script>
+<script src="assets/js/main.js?v=20261204a" defer></script>
 </body>
 </html>

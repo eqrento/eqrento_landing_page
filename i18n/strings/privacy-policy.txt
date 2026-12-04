@@ -1,0 +1,518 @@
+# EQrento translations – privacy-policy.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Privacy Policy – EQrento
+pl: Polityka prywatności – EQrento
+nl: Privacybeleid – EQrento
+
+# meta[content=description]
+en: How SOLTIX Sp. z o.o. processes the personal data of EQrento website visitors, people who request a demo and business contacts: purposes, legal bases, retention periods and your GDPR rights.
+pl: Jak SOLTIX Sp. z o.o. przetwarza dane osobowe osób odwiedzających serwis EQrento, zgłaszających się na demo oraz kontaktów biznesowych: cele, podstawy prawne, okresy przechowywania i Twoje prawa wynikające z RODO.
+nl: Hoe SOLTIX Sp. z o.o. de persoonsgegevens verwerkt van bezoekers van de EQrento-website, mensen die een demo aanvragen en zakelijke contacten: doelen, rechtsgronden, bewaartermijnen en je rechten onder de AVG.
+
+# meta[content=og:description]
+en: How SOLTIX Sp. z o.o. processes the personal data of EQrento website visitors, people who request a demo and business contacts.
+pl: Jak SOLTIX Sp. z o.o. przetwarza dane osobowe osób odwiedzających serwis EQrento, zgłaszających się na demo oraz kontaktów biznesowych.
+nl: Hoe SOLTIX Sp. z o.o. de persoonsgegevens verwerkt van bezoekers van de EQrento-website, mensen die een demo aanvragen en zakelijke contacten.
+
+# h2
+en: 1. About this Policy
+pl: 1. O tej Polityce
+nl: 1. Over dit Privacybeleid
+
+# p
+en: This Privacy Policy explains how we process personal data of people who visit the EQrento website, contact us, request a demo or are our business contacts. It contains the information required by Articles&nbsp;13 and&nbsp;14 of Regulation (EU)&nbsp;2016/679 (General Data Protection Regulation, “GDPR”).
+pl: Ta Polityka prywatności wyjaśnia, jak przetwarzamy dane osobowe osób, które odwiedzają serwis EQrento, kontaktują się z nami, proszą o demo lub należą do naszych kontaktów biznesowych. Zawiera informacje wymagane przez art.&nbsp;13 i 14 rozporządzenia (UE)&nbsp;2016/679 (ogólnego rozporządzenia o ochronie danych, „RODO”).
+nl: Dit Privacybeleid legt uit hoe we persoonsgegevens verwerken van mensen die de EQrento-website bezoeken, contact met ons opnemen, een demo aanvragen of zakelijke contacten van ons zijn. Het bevat de informatie die de artikelen&nbsp;13 en&nbsp;14 van Verordening (EU)&nbsp;2016/679 (Algemene verordening gegevensbescherming, “AVG”) vereisen.
+
+# p
+en: In this Policy, “we”, “us” and “our” mean SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., the company that develops and operates EQrento. “Website” means eqrento.com together with its subpages.
+pl: W tej Polityce „my”, „nas” i „nasz” oznaczają SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., spółkę, która rozwija i prowadzi EQrento. „Serwis” oznacza eqrento.com wraz z podstronami.
+nl: In dit Privacybeleid wordt met “wij”, “ons” en “onze” SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. bedoeld, het bedrijf dat EQrento ontwikkelt en exploiteert. Met “Website” bedoelen we eqrento.com, inclusief de subpagina’s.
+
+# p
+en: This Policy does not cover the EQrento application, i.e. the software our customers log into. Processing within the application is described in the EQrento Terms of Service and the Application Privacy Policy. Data that customers enter into the application about their own clients, employees or contractors is processed by us only on the customer’s behalf, as a processor under Article&nbsp;28 GDPR&nbsp;– questions about such data should be addressed to that customer.
+pl: Ta Polityka nie dotyczy aplikacji EQrento, czyli oprogramowania, do którego logują się nasi klienci. Przetwarzanie danych w aplikacji opisano w Regulaminie EQrento i w Polityce prywatności aplikacji. Dane, które klienci wprowadzają do aplikacji o swoich klientach, pracownikach lub podwykonawcach, przetwarzamy wyłącznie w imieniu danego klienta, jako podmiot przetwarzający zgodnie z art.&nbsp;28 RODO – z pytaniami o takie dane zwróć się do tego klienta.
+nl: Dit Privacybeleid geldt niet voor de EQrento-applicatie, oftewel de software waarop onze klanten inloggen. De verwerking binnen de applicatie wordt beschreven in de Servicevoorwaarden van EQrento en het Privacybeleid van de applicatie. Gegevens die klanten in de applicatie invoeren over hun eigen klanten, werknemers of onderaannemers, verwerken we uitsluitend namens die klant, als verwerker in de zin van artikel&nbsp;28 AVG – met vragen over die gegevens kun je terecht bij die klant.
+
+# p
+en: Cookies and similar technologies used on the Website are described in our <a href="cookie-policy.html">Cookie Policy</a>, available in the Website footer.
+pl: Pliki cookies i podobne technologie używane w Serwisie opisujemy w naszej <a href="cookie-policy.html">Polityce cookies</a>, dostępnej w stopce Serwisu.
+nl: Cookies en vergelijkbare technieken die op de Website worden gebruikt, beschrijven we in ons <a href="cookie-policy.html">Cookiebeleid</a>, dat je in de footer van de Website vindt.
+
+# h2
+en: 2. Who we are and how to contact us
+pl: 2. Kim jesteśmy i jak się z nami skontaktować
+nl: 2. Wie we zijn en hoe je contact met ons opneemt
+
+# p
+en: The controller of your personal data is <strong>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Poland. The company is entered in the Register of Entrepreneurs of the National Court Register (KRS) under number 0001036416, kept by the District Court in Zielona Góra, VIII Commercial Division of the National Court Register. NIP (VAT&nbsp;ID): PL9292077160, REGON: 525345988, share capital: PLN&nbsp;10,000.
+pl: Administratorem Twoich danych osobowych jest <strong>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polska. Spółka jest wpisana do rejestru przedsiębiorców Krajowego Rejestru Sądowego (KRS), prowadzonego przez Sąd Rejonowy w Zielonej Górze, VIII Wydział Gospodarczy Krajowego Rejestru Sądowego, pod numerem 0001036416. NIP (VAT&nbsp;UE): PL9292077160, REGON: 525345988, kapitał zakładowy: 10&nbsp;000 zł.
+nl: De verwerkingsverantwoordelijke voor je persoonsgegevens is <strong>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polen. Het bedrijf is ingeschreven in het ondernemersregister van het Nationaal Gerechtelijk Register (KRS), dat wordt bijgehouden door de districtsrechtbank in Zielona Góra, VIII Afdeling Handelszaken van het Nationaal Gerechtelijk Register, onder nummer 0001036416. NIP (btw-identificatienummer): PL9292077160, REGON: 525345988, aandelenkapitaal: PLN&nbsp;10.000.
+
+# p
+en: You can contact us about any matter concerning your personal data:
+pl: W każdej sprawie dotyczącej Twoich danych osobowych możesz skontaktować się z nami:
+nl: Je kunt contact met ons opnemen over alles wat met je persoonsgegevens te maken heeft:
+
+# li
+en: by <span class="nowrap">e-mail</span>: <a href="mailto:contact@eqrento.com">contact@eqrento.com</a>
+pl: <span class="nowrap">e-mailem</span>: <a href="mailto:contact@eqrento.com">contact@eqrento.com</a>
+nl: per <span class="nowrap">e-mail</span>: <a href="mailto:contact@eqrento.com">contact@eqrento.com</a>
+
+# li
+en: by post: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Poland
+pl: listownie: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polska
+nl: per post: SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polen
+
+# p
+en: We have not appointed a data protection officer. Please contact us directly using the details above.
+pl: Nie wyznaczyliśmy inspektora ochrony danych. Skontaktuj się z nami bezpośrednio, korzystając z danych podanych powyżej.
+nl: We hebben geen functionaris voor gegevensbescherming aangesteld. Neem rechtstreeks contact met ons op via de gegevens hierboven.
+
+# h2
+en: 3. What data we process, why and for how long
+pl: 3. Jakie dane przetwarzamy, w jakim celu i jak długo
+nl: 3. Welke gegevens we verwerken, waarom en hoe lang
+
+# p
+en: We use personal data only for the purposes below. Each purpose has its own legal basis under Article&nbsp;6(1) GDPR and its own retention period.
+pl: Wykorzystujemy dane osobowe wyłącznie w celach opisanych poniżej. Każdy z nich ma własną podstawę prawną z art.&nbsp;6 ust.&nbsp;1 RODO i własny okres przechowywania danych.
+nl: We gebruiken persoonsgegevens alleen voor de doelen hieronder. Elk doel heeft een eigen rechtsgrond volgens artikel&nbsp;6, lid&nbsp;1 AVG en een eigen bewaartermijn.
+
+# th
+en: Personal data
+pl: Dane osobowe
+nl: Persoonsgegevens
+
+# th
+en: Legal basis
+pl: Podstawa prawna
+nl: Rechtsgrond
+
+# th
+en: How long we keep it
+pl: Jak długo je przechowujemy
+nl: Hoe lang we ze bewaren
+
+# th
+en: Running the Website and keeping it secure
+pl: Prowadzenie Serwisu i dbanie o jego bezpieczeństwo
+nl: Beheer en beveiliging van de Website
+
+# td
+en: IP address, date and time of the visit, page requested, referring page, browser and operating system, server response code&nbsp;– recorded automatically in server logs
+pl: Adres IP, data i godzina wizyty, żądana strona, strona odsyłająca, przeglądarka i system operacyjny, kod odpowiedzi serwera – zapisywane automatycznie w logach serwera
+nl: IP-adres, datum en tijd van het bezoek, opgevraagde pagina, verwijzende pagina, browser en besturingssysteem, responscode van de server – automatisch vastgelegd in de serverlogs
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in delivering a working, secure Website, detecting abuse and fixing errors
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na zapewnieniu sprawnie działającego i bezpiecznego Serwisu, wykrywaniu nadużyć i usuwaniu błędów
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om een goed werkende, veilige Website te bieden, misbruik op te sporen en fouten te herstellen
+
+# td
+en: Up to 30&nbsp;days; longer only if needed to investigate a specific security incident
+pl: Do 30 dni; dłużej tylko wtedy, gdy jest to potrzebne do zbadania konkretnego incydentu bezpieczeństwa
+nl: Maximaal 30 dagen; langer alleen als dat nodig is om een specifiek beveiligingsincident te onderzoeken
+
+# th
+en: Website statistics and recordings of visits (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity)&nbsp;– only if you agree to analytics cookies
+pl: Statystyki Serwisu i nagrania wizyt (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – tylko jeśli zgodzisz się na cookies analityczne
+nl: Statistieken van de Website en opnames van bezoeken (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – alleen als je toestemming geeft voor analytische cookies
+
+# td
+en: Online identifiers stored in cookies; pages viewed and what you do on them&nbsp;– clicks, taps, mouse movements, scrolling and the page content as shown, also on offer pages prepared for individual clients (opening the offer, viewing its parts); date and time; approximate location (country or city) determined from the IP address; type of device, screen size and browser; the referring page and campaign. Text typed into form fields is not recorded
+pl: Identyfikatory internetowe zapisane w plikach cookies; oglądane strony i to, co na nich robisz – kliknięcia, dotknięcia, ruchy myszy, przewijanie i treść strony w postaci, w jakiej jest wyświetlana, także na stronach ofert przygotowanych dla poszczególnych klientów (otwarcie oferty, oglądanie jej części); data i godzina; przybliżona lokalizacja (kraj lub miasto) ustalana na podstawie adresu IP; rodzaj urządzenia, rozmiar ekranu i przeglądarka; strona odsyłająca i kampania. Tekst wpisywany w pola formularzy nie jest rejestrowany
+nl: Online identificatoren die in cookies zijn opgeslagen; bekeken pagina’s en wat je daarop doet – klikken, tikken, muisbewegingen, scrollen en de pagina-inhoud zoals die wordt weergegeven, ook op offertepagina’s die voor individuele klanten zijn opgesteld (het openen van de offerte, het bekijken van onderdelen ervan); datum en tijd; geschatte locatie (land of stad), bepaald op basis van het IP-adres; type apparaat, schermgrootte en browser; de verwijzende pagina en campagne. Tekst die je in formuliervelden typt, wordt niet vastgelegd
+
+# td
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings” (on an offer page in Polish: “Ustawienia cookies”, in Latvian: “Sīkdatņu iestatījumi”)
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies lub w komunikacie na stronie oferty; możesz ją w każdej chwili wycofać w „Ustawieniach cookies” (na stronie oferty w wersji angielskiej: „Cookie settings”, w łotewskiej: „Sīkdatņu iestatījumi”)
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner of in de melding op een offertepagina; je kunt die altijd intrekken via “Cookie-instellingen” (op een offertepagina in het Pools: “Ustawienia cookies”, in het Engels: “Cookie settings”, in het Lets: “Sīkdatņu iestatījumi”)
+
+# td
+en: Google Analytics: up to 14&nbsp;months, then only aggregated statistics; Hotjar: 365&nbsp;days; Microsoft Clarity: recordings up to 30&nbsp;days, heatmaps up to 9&nbsp;months; the cookies as listed in the Cookie Policy
+pl: Google Analytics: do 14 miesięcy, potem wyłącznie zbiorcze statystyki; Hotjar: 365 dni; Microsoft Clarity: nagrania do 30 dni, mapy cieplne do 9 miesięcy; pliki cookies: jak podano w Polityce cookies
+nl: Google Analytics: maximaal 14 maanden, daarna alleen geaggregeerde statistieken; Hotjar: 365 dagen; Microsoft Clarity: opnames maximaal 30 dagen, heatmaps maximaal 9 maanden; de cookies: zoals vermeld in het Cookiebeleid
+
+# th
+en: Measuring the results of our Google Ads campaigns&nbsp;– only if you agree to marketing cookies
+pl: Mierzenie wyników naszych kampanii Google Ads – tylko jeśli zgodzisz się na cookies marketingowe
+nl: Meten van de resultaten van onze Google Ads-campagnes – alleen als je toestemming geeft voor marketingcookies
+
+# td
+en: Information about the Google ad you clicked to reach the Website (click identifier), date and time, and whether you then sent a demo request
+pl: Informacja o klikniętej reklamie Google, która doprowadziła Cię do Serwisu (identyfikator kliknięcia), data i godzina oraz to, czy potem otrzymaliśmy od Ciebie zgłoszenie na demo
+nl: Informatie over de Google-advertentie waarop je hebt geklikt om op de Website te komen (klik-ID), datum en tijd, en of je daarna een demo-aanvraag hebt verstuurd
+
+# td
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent to marketing cookies; you can withdraw it at any time via “Cookie settings”
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda na cookies marketingowe; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming voor marketingcookies; je kunt die altijd intrekken via “Cookie-instellingen”
+
+# td
+en: The cookies up to 90&nbsp;days; the results are kept in our Google Ads account as campaign statistics
+pl: Pliki cookies – do 90 dni; wyniki są przechowywane na naszym koncie Google Ads jako statystyki kampanii
+nl: De cookies maximaal 90 dagen; de resultaten worden in ons Google Ads-account bewaard als campagnestatistieken
+
+# th
+en: Handling your demo request (“Book a demo” form)
+pl: Obsługa Twojego zgłoszenia na demo (formularz „Umów demo”)
+nl: Afhandeling van je demo-aanvraag (formulier “Plan een demo”)
+
+# td
+en: Company name, your name, <span class="nowrap">e-mail</span> address, phone number (optional), what your company rents, fleet size, your note (optional)
+pl: Nazwa firmy, imię i nazwisko, adres <span class="nowrap">e-mail</span>, numer telefonu (opcjonalnie), co wynajmuje Twoja firma, wielkość floty, Twoja wiadomość (opcjonalnie)
+nl: Bedrijfsnaam, je naam, <span class="nowrap">e-mailadres</span>, telefoonnummer (optioneel), wat je bedrijf verhuurt, vlootgrootte, je bericht (optioneel)
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in answering business enquiries and presenting EQrento; if you act as a sole trader: Art.&nbsp;6(1)(b) GDPR&nbsp;– steps taken at your request before entering into a contract
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na odpowiadaniu na zapytania biznesowe i prezentowaniu EQrento; jeśli prowadzisz jednoosobową działalność gospodarczą: art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;b RODO – działania podejmowane na Twoje żądanie przed zawarciem umowy
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om zakelijke vragen te beantwoorden en EQrento te presenteren; als je een eenmanszaak hebt: art.&nbsp;6, lid&nbsp;1, onder&nbsp;b AVG – maatregelen die op jouw verzoek vóór de sluiting van een overeenkomst worden genomen
+
+# td
+en: Until your request is handled, then up to 3&nbsp;years from our last contact, unless you object earlier
+pl: Do czasu obsłużenia zgłoszenia, a następnie do 3 lat od naszego ostatniego kontaktu, chyba że wcześniej wniesiesz sprzeciw
+nl: Tot je aanvraag is afgehandeld, daarna maximaal 3 jaar na ons laatste contact, tenzij je eerder bezwaar maakt
+
+# th
+en: Knowing where demo requests come from and blocking spam
+pl: Ustalanie, skąd pochodzą zgłoszenia na demo, i blokowanie spamu
+nl: Nagaan waar demo-aanvragen vandaan komen en spam blokkeren
+
+# td
+en: Sent automatically with the form: the button and page used, the referring page, campaign parameters in the link (utm, gclid, fbclid), time zone, browser language, time taken to fill in the form
+pl: Wysyłane automatycznie wraz z formularzem: użyty przycisk i strona, strona odsyłająca, parametry kampanii w linku (utm, gclid, fbclid), strefa czasowa, język przeglądarki, czas wypełniania formularza
+nl: Automatisch meegestuurd met het formulier: de gebruikte knop en pagina, de verwijzende pagina, campagneparameters in de link (utm, gclid, fbclid), tijdzone, browsertaal, de tijd die nodig was om het formulier in te vullen
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in measuring how well our marketing works and protecting the form against spam
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na mierzeniu skuteczności naszego marketingu i ochronie formularza przed spamem
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om te meten hoe goed onze marketing werkt en het formulier tegen spam te beschermen
+
+# td
+en: Together with the demo request
+pl: Razem ze zgłoszeniem na demo
+nl: Samen met de demo-aanvraag
+
+# th
+en: Answering <span class="nowrap">e-mails</span> and phone calls
+pl: Odpowiadanie na <span class="nowrap">e-maile</span> i telefony
+nl: Beantwoorden van <span class="nowrap">e-mails</span> en telefoontjes
+
+# td
+en: Your contact details and the content of your message or call, including a pre-filled <span class="nowrap">e-mail</span> sent when the form cannot be submitted
+pl: Twoje dane kontaktowe i treść Twojej wiadomości lub rozmowy, w tym wstępnie wypełnionego <span class="nowrap">e-maila</span> wysyłanego wtedy, gdy nie można przesłać formularza
+nl: Je contactgegevens en de inhoud van je bericht of gesprek, inclusief een vooraf ingevulde <span class="nowrap">e-mail</span> die wordt verstuurd als het formulier niet kan worden verzonden
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in answering enquiries; Art.&nbsp;6(1)(b) GDPR if the enquiry concerns a contract with you
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na odpowiadaniu na zapytania; art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;b RODO, jeśli zapytanie dotyczy umowy z Tobą
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om vragen te beantwoorden; art.&nbsp;6, lid&nbsp;1, onder&nbsp;b AVG als de vraag over een overeenkomst met jou gaat
+
+# td
+en: As for demo requests
+pl: Jak w przypadku zgłoszeń na demo
+nl: Zoals bij demo-aanvragen
+
+# th
+en: Holding the demo and preparing an offer
+pl: Przeprowadzenie demo i przygotowanie oferty
+nl: Geven van de demo en opstellen van een offerte
+
+# td
+en: Data from your request, notes from the meeting, details needed to send you an online meeting invitation
+pl: Dane z Twojego zgłoszenia, notatki ze spotkania, dane potrzebne do wysłania Ci zaproszenia na spotkanie online
+nl: Gegevens uit je aanvraag, aantekeningen van het gesprek, gegevens die nodig zijn om je een uitnodiging voor een onlinemeeting te sturen
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in presenting and selling our product; Art.&nbsp;6(1)(b) GDPR if you will be the party to the contract
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na prezentowaniu i sprzedaży naszego produktu; art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;b RODO, jeśli to Ty będziesz stroną umowy
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om ons product te presenteren en te verkopen; art.&nbsp;6, lid&nbsp;1, onder&nbsp;b AVG als jij partij bij de overeenkomst wordt
+
+# th
+en: Maintaining relations with business contacts and prospective customers
+pl: Utrzymywanie relacji z kontaktami biznesowymi i potencjalnymi klientami
+nl: Onderhouden van relaties met zakelijke contacten en potentiële klanten
+
+# td
+en: Name, position, company, business <span class="nowrap">e-mail</span> address and phone number, history of our contacts
+pl: Imię i nazwisko, stanowisko, firma, służbowy adres <span class="nowrap">e-mail</span> i numer telefonu, historia naszych kontaktów
+nl: Naam, functie, bedrijf, zakelijk <span class="nowrap">e-mailadres</span> en telefoonnummer, geschiedenis van onze contacten
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in developing business relations and marketing our own products
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na rozwijaniu relacji biznesowych i marketingu własnych produktów
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang bij het ontwikkelen van zakelijke relaties en bij marketing voor onze eigen producten
+
+# td
+en: Up to 3&nbsp;years from obtaining your data or your last reply; after an objection, only what we need to avoid contacting you again
+pl: Do 3 lat od pozyskania Twoich danych lub od Twojej ostatniej odpowiedzi; po wniesieniu sprzeciwu – tylko to, co jest nam potrzebne, aby więcej się z Tobą nie kontaktować
+nl: Maximaal 3 jaar na het verkrijgen van je gegevens of na je laatste reactie; na een bezwaar alleen wat we nodig hebben om geen contact meer met je op te nemen
+
+# th
+en: Sending commercial information by <span class="nowrap">e-mail</span> or phone
+pl: Wysyłanie informacji handlowych <span class="nowrap">e-mailem</span> lub telefonicznie
+nl: Versturen van commerciële informatie per <span class="nowrap">e-mail</span> of telefoon
+
+# td
+en: <span class="nowrap">E-mail</span> address or phone number, record of your consent
+pl: Adres <span class="nowrap">e-mail</span> lub numer telefonu, zapis Twojej zgody
+nl: <span class="nowrap">E-mailadres</span> of telefoonnummer, registratie van je toestemming
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– direct marketing of our own products; where the law requires prior consent (in Poland: Article&nbsp;398 of the Electronic Communications Law of 12&nbsp;July 2024), we contact you only with your consent
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – marketing bezpośredni naszych własnych produktów; tam, gdzie prawo wymaga uprzedniej zgody (w Polsce: art.&nbsp;398 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej), kontaktujemy się z Tobą wyłącznie za Twoją zgodą
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – direct marketing voor onze eigen producten; waar de wet voorafgaande toestemming vereist (in Polen: artikel&nbsp;398 van de Wet elektronische communicatie van 12 juli 2024), nemen we alleen met je toestemming contact met je op
+
+# td
+en: Until you withdraw your consent or object
+pl: Do czasu wycofania zgody lub wniesienia sprzeciwu
+nl: Tot je je toestemming intrekt of bezwaar maakt
+
+# th
+en: Establishing, pursuing or defending legal claims
+pl: Ustalenie, dochodzenie lub obrona roszczeń
+nl: Instelling, uitoefening of onderbouwing van rechtsvorderingen
+
+# td
+en: Data relevant to the claim
+pl: Dane związane z roszczeniem
+nl: Gegevens die relevant zijn voor de vordering
+
+# td
+en: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in protecting our rights
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na ochronie naszych praw
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om onze rechten te beschermen
+
+# td
+en: Until the claims become time-barred&nbsp;– as a rule 6&nbsp;years, or 3&nbsp;years for claims related to business activity, ending on the last day of a calendar year (Polish Civil Code)
+pl: Do przedawnienia roszczeń – co do zasady 6 lat, a w przypadku roszczeń związanych z prowadzeniem działalności gospodarczej 3 lata; koniec terminu przypada na ostatni dzień roku kalendarzowego (Kodeks cywilny)
+nl: Tot de vorderingen zijn verjaard – in de regel 6 jaar, of 3 jaar voor vorderingen die verband houden met een bedrijfsactiviteit, eindigend op de laatste dag van een kalenderjaar (Pools Burgerlijk Wetboek)
+
+# th
+en: Handling requests to exercise your GDPR rights
+pl: Obsługa żądań dotyczących realizacji Twoich praw z RODO
+nl: Afhandeling van verzoeken om je rechten onder de AVG uit te oefenen
+
+# td
+en: Data needed to identify you and handle your request, our correspondence
+pl: Dane potrzebne do Twojej identyfikacji i obsługi Twojego żądania, nasza korespondencja
+nl: Gegevens die nodig zijn om je te identificeren en je verzoek af te handelen, onze correspondentie
+
+# td
+en: Art.&nbsp;6(1)(c) GDPR&nbsp;– our legal obligations under Articles&nbsp;12–22 GDPR
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;c RODO – ciążące na nas obowiązki prawne wynikające z art.&nbsp;12–22 RODO
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;c AVG – onze wettelijke verplichtingen op grond van de artikelen&nbsp;12–22 AVG
+
+# td
+en: Until claims related to the request become time-barred
+pl: Do przedawnienia roszczeń związanych z żądaniem
+nl: Tot vorderingen in verband met het verzoek zijn verjaard
+
+# p
+en: Google Analytics&nbsp;4, Hotjar, Microsoft Clarity, the Google Ads conversion linker and their cookies are described in more detail in the <a href="cookie-policy.html#analytics-marketing">Cookie Policy</a>. Before we start using any other analytics or marketing tool, we will describe it there and ask for your consent.
+pl: Google Analytics&nbsp;4, Hotjar, Microsoft Clarity, tag łączący konwersje Google Ads i ich pliki cookies opisujemy dokładniej w <a href="cookie-policy.html#analytics-marketing">Polityce cookies</a>. Zanim zaczniemy używać innego narzędzia analitycznego lub marketingowego, opiszemy je tam i poprosimy Cię o zgodę.
+nl: Google Analytics&nbsp;4, Hotjar, Microsoft Clarity, de Conversion Linker van Google Ads en hun cookies worden uitgebreider beschreven in het <a href="cookie-policy.html#analytics-marketing">Cookiebeleid</a>. Voordat we een andere analyse- of marketingtool gaan gebruiken, beschrijven we die daar en vragen we je om toestemming.
+
+# p
+en: If your company becomes our customer, processing connected with the subscription is described in the EQrento Terms of Service and the Application Privacy Policy.
+pl: Jeśli Twoja firma zostanie naszym klientem, przetwarzanie danych związane z subskrypcją opisano w Regulaminie EQrento i w Polityce prywatności aplikacji.
+nl: Als je bedrijf klant bij ons wordt, wordt de verwerking in verband met het abonnement beschreven in de Servicevoorwaarden van EQrento en het Privacybeleid van de applicatie.
+
+# h2
+en: 4. Where your data comes from and whether you must provide it
+pl: 4. Skąd mamy Twoje dane i czy musisz je podać
+nl: 4. Waar je gegevens vandaan komen en of je ze moet verstrekken
+
+# p
+en: Most data comes directly from you&nbsp;– through the demo form, by <span class="nowrap">e-mail</span> or by phone. Technical data is recorded automatically when your browser connects to the Website.
+pl: Większość danych otrzymujemy bezpośrednio od Ciebie – przez formularz demo, <span class="nowrap">e-mailem</span> lub telefonicznie. Dane techniczne są zapisywane automatycznie, gdy Twoja przeglądarka łączy się z Serwisem.
+nl: De meeste gegevens krijgen we rechtstreeks van jou – via het demoformulier, per <span class="nowrap">e-mail</span> of telefonisch. Technische gegevens worden automatisch vastgelegd wanneer je browser verbinding maakt met de Website.
+
+# p
+en: If you are our business contact and did not give us your data yourself, we obtained it from your employer or a colleague (for example, when they book a demo for your team), from public sources such as company websites, business registers and professional networks (e.g. LinkedIn), from trade fairs and industry events, or from providers of business contact data. In that case we process only your business contact data listed in <a href="#data-we-process">section&nbsp;3</a>.
+pl: Jeśli należysz do naszych kontaktów biznesowych, a nie otrzymaliśmy Twoich danych bezpośrednio od Ciebie, pozyskaliśmy je od Twojego pracodawcy lub kogoś, z kim pracujesz (np. przy umawianiu demo dla Twojego zespołu), z publicznych źródeł, takich jak strony internetowe firm, rejestry przedsiębiorców i portale zawodowe (np. LinkedIn), z targów i wydarzeń branżowych albo od dostawców służbowych danych kontaktowych. W takim przypadku przetwarzamy wyłącznie Twoje służbowe dane kontaktowe wymienione w <a href="#data-we-process">punkcie&nbsp;3</a>.
+nl: Als je een zakelijk contact van ons bent en je gegevens niet zelf aan ons hebt gegeven, hebben we ze verkregen van je werkgever of een collega (bijvoorbeeld wanneer die een demo voor je team inplant), uit openbare bronnen zoals bedrijfswebsites, bedrijfsregisters en professionele netwerken (bijv. LinkedIn), van beurzen en branche-evenementen, of van aanbieders van zakelijke contactgegevens. In dat geval verwerken we alleen je zakelijke contactgegevens die in <a href="#data-we-process">punt&nbsp;3</a> worden genoemd.
+
+# p
+en: Providing data is voluntary. In the demo form, the company name, your name, <span class="nowrap">e-mail</span> address, what you rent and your fleet size are required&nbsp;– without them we cannot arrange the demo. Without your contact details we cannot reply to you.
+pl: Podanie danych jest dobrowolne. W formularzu demo wymagane są: nazwa firmy, imię i nazwisko, adres <span class="nowrap">e-mail</span>, informacja, co wynajmujesz, i wielkość floty – bez nich nie możemy umówić demo. Bez Twoich danych kontaktowych nie możemy Ci odpowiedzieć.
+nl: Het verstrekken van gegevens is vrijwillig. In het demoformulier zijn de bedrijfsnaam, je naam, je <span class="nowrap">e-mailadres</span>, wat je verhuurt en je vlootgrootte verplicht – zonder die gegevens kunnen we de demo niet inplannen. Zonder je contactgegevens kunnen we je niet antwoorden.
+
+# h2
+en: 5. Who receives your data
+pl: 5. Kto otrzymuje Twoje dane
+nl: 5. Wie je gegevens ontvangt
+
+# p
+en: We share personal data only with entities that support our business, and only as far as they need it:
+pl: Udostępniamy dane osobowe wyłącznie podmiotom, które wspierają naszą działalność, i tylko w zakresie, w jakim są im potrzebne:
+nl: We delen persoonsgegevens alleen met partijen die ons bedrijf ondersteunen, en alleen voor zover zij die nodig hebben:
+
+# li
+en: <strong>OVH&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Swobodna&nbsp;1, 50-088&nbsp;Wrocław, Poland&nbsp;– hosting of the Website and of the service that forwards requests from the demo form to our e-mail (server located in Poland; requests are not stored on&nbsp;it);
+pl: <strong>OVH&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Swobodna&nbsp;1, 50-088&nbsp;Wrocław, Polska – hosting Serwisu oraz usługi, która przekazuje zgłoszenia z formularza demo na naszą skrzynkę <span class="nowrap">e-mail</span> (serwer znajduje się w Polsce; zgłoszenia nie są na nim przechowywane);
+nl: <strong>OVH&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Swobodna&nbsp;1, 50-088&nbsp;Wrocław, Polen – hosting van de Website en van de dienst die aanvragen uit het demoformulier doorstuurt naar ons <span class="nowrap">e-mailadres</span> (de server staat in Polen; aanvragen worden er niet op opgeslagen);
+
+# li
+en: <strong>Google</strong>&nbsp;– Google Workspace, our <span class="nowrap">e-mail</span> service, through which we receive requests sent via the demo form; and, only if you agree to the relevant cookies, Google Tag Manager, Google Analytics&nbsp;4 and the Google Ads conversion linker (Google Ireland Limited);
+pl: <strong>Google</strong> – Google Workspace, nasza usługa poczty <span class="nowrap">e-mail</span>, przez którą otrzymujemy zgłoszenia wysłane formularzem demo; a także – tylko jeśli zgodzisz się na odpowiednie pliki cookies – Google Tag Manager, Google Analytics&nbsp;4 i tag łączący konwersje Google Ads (Google Ireland Limited);
+nl: <strong>Google</strong> – Google Workspace, onze <span class="nowrap">e-maildienst</span>, waarmee we aanvragen ontvangen die via het demoformulier zijn verstuurd; en, alleen als je toestemming geeft voor de betreffende cookies, Google Tag Manager, Google Analytics&nbsp;4 en de Conversion Linker van Google Ads (Google Ireland Limited);
+
+# li
+en: <strong>Hotjar Limited</strong> (Malta)&nbsp;– Hotjar, which records visits and creates heatmaps if you agree to analytics cookies; according to Hotjar, it may also reuse this data to develop and improve its own tools and services;
+pl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; jak podaje Hotjar, może on też ponownie wykorzystywać te dane do rozwijania i ulepszania własnych narzędzi i usług;
+nl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; volgens Hotjar kan het deze gegevens ook hergebruiken om zijn eigen tools en diensten te ontwikkelen en te verbeteren;
+
+# li
+en: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland&nbsp;– Microsoft Clarity, which records visits and creates heatmaps if you agree to analytics cookies; Microsoft acts as a controller of this data;
+pl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia – Microsoft Clarity, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; Microsoft działa jako administrator tych danych;
+nl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland – Microsoft Clarity, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens;
+
+# li
+en: providers of other IT tools we use for sales and customer contact, such as CRM, <span class="nowrap">e-mail</span> and meeting-scheduling software and video-conferencing services for online demos;
+pl: dostawcy innych narzędzi informatycznych, których używamy w sprzedaży i kontaktach z klientami, takich jak oprogramowanie CRM, poczta <span class="nowrap">e-mail</span>, narzędzia do umawiania spotkań oraz usługi wideokonferencji do prezentacji demo online;
+nl: aanbieders van andere IT-tools die we gebruiken voor verkoop en klantcontact, zoals software voor CRM, <span class="nowrap">e-mail</span> en het plannen van afspraken, en videoconferentiediensten voor online demo’s;
+
+# li
+en: IT, legal, tax and accounting advisers, when their work requires it.
+pl: doradcy IT, prawni, podatkowi i księgowi, gdy wymaga tego ich praca.
+nl: IT-, juridische, fiscale en boekhoudkundige adviseurs, wanneer hun werk dat vereist.
+
+# p
+en: Our service providers process data on our behalf, under data processing agreements and according to our instructions (Article&nbsp;28 GDPR); the exceptions, Microsoft for Clarity and Hotjar’s own reuse of data, are described above. We may also disclose data to courts, public authorities and other bodies when the law requires us to. We do not sell personal data.
+pl: Nasi usługodawcy przetwarzają dane w naszym imieniu, na podstawie umów powierzenia przetwarzania danych i zgodnie z naszymi poleceniami (art.&nbsp;28 RODO); wyjątki – Microsoft w przypadku Clarity oraz ponowne wykorzystywanie danych przez Hotjar do własnych celów – opisaliśmy powyżej. Możemy też ujawniać dane sądom, organom publicznym i innym podmiotom, gdy wymaga tego od nas prawo. Nie sprzedajemy danych osobowych.
+nl: Onze dienstverleners verwerken gegevens namens ons, op basis van verwerkersovereenkomsten en volgens onze instructies (artikel&nbsp;28 AVG); de uitzonderingen, Microsoft voor Clarity en het eigen hergebruik van gegevens door Hotjar, staan hierboven beschreven. We kunnen gegevens ook verstrekken aan rechtbanken, overheidsinstanties en andere instanties als de wet ons daartoe verplicht. We verkopen geen persoonsgegevens.
+
+# h2
+en: 6. Transfers outside the European Economic Area
+pl: 6. Przekazywanie danych poza Europejski Obszar Gospodarczy
+nl: 6. Doorgifte buiten de Europese Economische Ruimte
+
+# p
+en: The Website is hosted by OVH within the European Economic Area (EEA). Some of our other providers, in particular Google, Microsoft and some of Hotjar’s sub-processors, may process data outside the EEA, including in the United States.
+pl: Serwis jest hostowany przez OVH na terenie Europejskiego Obszaru Gospodarczego (EOG). Część naszych pozostałych dostawców – w szczególności Google, Microsoft i niektóre podmioty podprzetwarzające Hotjar – może przetwarzać dane poza EOG, w tym w Stanach Zjednoczonych.
+nl: De Website wordt door OVH gehost binnen de Europese Economische Ruimte (EER). Sommige van onze andere aanbieders, met name Google, Microsoft en een aantal subverwerkers van Hotjar, kunnen gegevens buiten de EER verwerken, ook in de Verenigde Staten.
+
+# p
+en: In such cases we transfer data only with the safeguards required by Chapter&nbsp;V GDPR:
+pl: W takich przypadkach przekazujemy dane wyłącznie z zabezpieczeniami wymaganymi przez rozdział&nbsp;V RODO:
+nl: In die gevallen geven we gegevens alleen door met de waarborgen die hoofdstuk&nbsp;V AVG vereist:
+
+# li
+en: an adequacy decision of the European Commission&nbsp;– for the United States, the <span class="nowrap">EU–U.S.</span> Data Privacy Framework (Commission Implementing Decision (EU)&nbsp;2023/1795 of 10&nbsp;July 2023), for recipients certified under it; and/or
+pl: decyzja Komisji Europejskiej stwierdzająca odpowiedni stopień ochrony – w przypadku Stanów Zjednoczonych ramy ochrony danych <span class="nowrap">UE–USA</span> (decyzja wykonawcza Komisji (UE)&nbsp;2023/1795 z dnia 10 lipca 2023 r.) w odniesieniu do odbiorców, którzy uzyskali certyfikację na ich podstawie; lub
+nl: een adequaatheidsbesluit van de Europese Commissie – voor de Verenigde Staten het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming (Uitvoeringsbesluit (EU)&nbsp;2023/1795 van de Commissie van 10 juli 2023), voor ontvangers die op grond daarvan zijn gecertificeerd; en/of
+
+# li
+en: standard contractual clauses adopted by the European Commission (Commission Implementing Decision (EU)&nbsp;2021/914 of 4&nbsp;June 2021).
+pl: standardowe klauzule umowne przyjęte przez Komisję Europejską (decyzja wykonawcza Komisji (UE)&nbsp;2021/914 z dnia 4 czerwca 2021 r.).
+nl: standaardcontractbepalingen die door de Europese Commissie zijn vastgesteld (Uitvoeringsbesluit (EU)&nbsp;2021/914 van de Commissie van 4 juni 2021).
+
+# p
+en: You can obtain a copy of these safeguards, or information on where they are available, by contacting us.
+pl: Kopię tych zabezpieczeń lub informację o tym, gdzie są dostępne, możesz uzyskać, kontaktując się z nami.
+nl: Je kunt een kopie van deze waarborgen, of informatie over waar ze beschikbaar zijn, krijgen door contact met ons op te nemen.
+
+# h2
+en: 7. Your rights
+pl: 7. Twoje prawa
+nl: 7. Je rechten
+
+# p
+en: Under the GDPR you have the right to:
+pl: Na podstawie RODO masz prawo do:
+nl: Op grond van de AVG heb je het recht om:
+
+# li
+en: access your data and receive a copy of it (Article&nbsp;15);
+pl: dostępu do swoich danych i otrzymania ich kopii (art.&nbsp;15);
+nl: je gegevens in te zien en er een kopie van te krijgen (artikel&nbsp;15);
+
+# li
+en: have inaccurate data corrected (Article&nbsp;16);
+pl: sprostowania nieprawidłowych danych (art.&nbsp;16);
+nl: onjuiste gegevens te laten corrigeren (artikel&nbsp;16);
+
+# li
+en: have your data erased (Article&nbsp;17);
+pl: usunięcia swoich danych (art.&nbsp;17);
+nl: je gegevens te laten wissen (artikel&nbsp;17);
+
+# li
+en: restrict processing (Article&nbsp;18);
+pl: ograniczenia przetwarzania (art.&nbsp;18);
+nl: de verwerking te laten beperken (artikel&nbsp;18);
+
+# li
+en: receive the data you provided in a structured, commonly used, machine-readable format and transmit it to another controller, where we process it on the basis of a contract or your consent (Article&nbsp;20);
+pl: otrzymania dostarczonych nam przez Ciebie danych w ustrukturyzowanym, powszechnie używanym formacie nadającym się do odczytu maszynowego oraz przesłania ich innemu administratorowi, jeśli przetwarzamy je na podstawie umowy lub Twojej zgody (art.&nbsp;20);
+nl: de gegevens die je ons hebt verstrekt in een gestructureerde, gangbare en machineleesbare vorm te ontvangen en over te dragen aan een andere verwerkingsverantwoordelijke, als we ze verwerken op basis van een overeenkomst of je toestemming (artikel&nbsp;20);
+
+# li
+en: withdraw your consent at any time, where processing is based on consent&nbsp;– this does not affect processing carried out before the withdrawal (Article&nbsp;7(3)).
+pl: wycofania zgody w dowolnym momencie, jeśli przetwarzanie odbywa się na podstawie zgody – nie wpływa to na przetwarzanie dokonane przed jej wycofaniem (art.&nbsp;7 ust.&nbsp;3).
+nl: je toestemming op elk moment in te trekken, als de verwerking op toestemming is gebaseerd – dit heeft geen invloed op de verwerking vóór de intrekking (artikel&nbsp;7, lid&nbsp;3).
+
+# p
+en: <strong>Right to object.</strong> You may object at any time, on grounds relating to your particular situation, to processing based on our legitimate interest (Article&nbsp;6(1)(f) GDPR). You may also object at any time, without giving reasons, to the use of your data for direct marketing&nbsp;– we will then stop using it for that purpose (Article&nbsp;21 GDPR).
+pl: <strong>Prawo sprzeciwu.</strong> W każdej chwili możesz wnieść sprzeciw – z przyczyn związanych z Twoją szczególną sytuacją – wobec przetwarzania opartego na naszym prawnie uzasadnionym interesie (art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO). Możesz też w każdej chwili, bez podawania przyczyn, sprzeciwić się wykorzystywaniu swoich danych do celów marketingu bezpośredniego – wtedy przestaniemy je w tym celu wykorzystywać (art.&nbsp;21 RODO).
+nl: <strong>Recht van bezwaar.</strong> Je kunt op elk moment, om redenen die verband houden met je specifieke situatie, bezwaar maken tegen verwerking op basis van ons gerechtvaardigd belang (artikel&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG). Je kunt ook op elk moment, zonder opgave van redenen, bezwaar maken tegen het gebruik van je gegevens voor direct marketing – we gebruiken ze dan niet langer voor dat doel (artikel&nbsp;21 AVG).
+
+# p
+en: To exercise your rights, write to <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> or to our postal address. We will respond without undue delay, at the latest within one month; in complex cases we may extend this by two further months and will tell you why (Article&nbsp;12(3) GDPR). Exercising your rights is, as a rule, free of charge, but we may ask you to confirm your identity.
+pl: Aby skorzystać ze swoich praw, napisz na adres <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> lub na nasz adres pocztowy. Odpowiemy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca; w skomplikowanych sprawach możemy przedłużyć ten termin o kolejne dwa miesiące i poinformujemy Cię o przyczynach (art.&nbsp;12 ust.&nbsp;3 RODO). Korzystanie z praw jest co do zasady bezpłatne, ale możemy poprosić Cię o potwierdzenie tożsamości.
+nl: Wil je je rechten uitoefenen, schrijf dan naar <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> of naar ons postadres. We reageren zonder onnodige vertraging en uiterlijk binnen een maand; in complexe gevallen kunnen we die termijn met nog twee maanden verlengen en laten we je weten waarom (artikel&nbsp;12, lid&nbsp;3 AVG). Het uitoefenen van je rechten is in de regel kosteloos, maar we kunnen je vragen je identiteit te bevestigen.
+
+# p
+en: You can also lodge a complaint with a supervisory authority. In Poland, this is the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych), ul.&nbsp;Moniuszki&nbsp;1A, 00-014&nbsp;Warsaw, <a href="https://uodo.gov.pl">uodo.gov.pl</a>. You may also complain to the authority in the EU country where you live or work, or where the alleged infringement took place (Article&nbsp;77 GDPR).
+pl: Możesz też wnieść skargę do organu nadzorczego. W Polsce jest nim Prezes Urzędu Ochrony Danych Osobowych, ul.&nbsp;Moniuszki&nbsp;1A, 00-014&nbsp;Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>. Skargę możesz złożyć także do organu nadzorczego w państwie UE, w którym mieszkasz lub pracujesz albo w którym doszło do domniemanego naruszenia (art.&nbsp;77 RODO).
+nl: Je kunt ook een klacht indienen bij een toezichthoudende autoriteit. In Polen is dat de voorzitter van het Bureau voor de bescherming van persoonsgegevens (Prezes Urzędu Ochrony Danych Osobowych), ul.&nbsp;Moniuszki&nbsp;1A, 00-014&nbsp;Warschau, <a href="https://uodo.gov.pl">uodo.gov.pl</a>. Je kunt ook een klacht indienen bij de toezichthoudende autoriteit in het EU-land waar je woont of werkt, of waar de vermeende inbreuk heeft plaatsgevonden (artikel&nbsp;77 AVG).
+
+# h2
+en: 8. Automated decision-making and profiling
+pl: 8. Zautomatyzowane podejmowanie decyzji i profilowanie
+nl: 8. Geautomatiseerde besluitvorming en profilering
+
+# p
+en: We do not make decisions about you based solely on automated processing, including profiling, that produce legal effects concerning you or similarly significantly affect you (Article&nbsp;22 GDPR).
+pl: Nie podejmujemy wobec Ciebie decyzji, które opierają się wyłącznie na zautomatyzowanym przetwarzaniu, w tym profilowaniu, i wywołują wobec Ciebie skutki prawne lub w podobny sposób istotnie na Ciebie wpływają (art.&nbsp;22 RODO).
+nl: We nemen geen besluiten over jou die uitsluitend zijn gebaseerd op geautomatiseerde verwerking, waaronder profilering, en die rechtsgevolgen voor je hebben of je op vergelijkbare wijze in aanmerkelijke mate treffen (artikel&nbsp;22 AVG).
+
+# h2
+en: 9. Security, links to other websites and children
+pl: 9. Bezpieczeństwo, linki do innych stron i dzieci
+nl: 9. Beveiliging, links naar andere websites en kinderen
+
+# p
+en: We protect personal data with technical and organisational measures appropriate to the risk (Article&nbsp;32 GDPR). These include an encrypted connection to the Website (HTTPS), access to data limited to authorised persons, and data processing agreements with our service providers.
+pl: Chronimy dane osobowe za pomocą środków technicznych i organizacyjnych odpowiednich do ryzyka (art.&nbsp;32 RODO). Należą do nich szyfrowane połączenie z Serwisem (HTTPS), dostęp do danych ograniczony do upoważnionych osób oraz umowy powierzenia przetwarzania danych zawarte z naszymi usługodawcami.
+nl: We beschermen persoonsgegevens met technische en organisatorische maatregelen die passen bij het risico (artikel&nbsp;32 AVG). Daartoe behoren een versleutelde verbinding met de Website (HTTPS), toegang tot gegevens die beperkt is tot bevoegde personen, en verwerkersovereenkomsten met onze dienstverleners.
+
+# p
+en: The Website may contain links to other websites. Their operators decide how they process data, so please read their privacy policies.
+pl: Serwis może zawierać linki do innych stron internetowych. Podmioty, które je prowadzą, decydują o tym, jak przetwarzają dane, dlatego zapoznaj się z ich politykami prywatności.
+nl: De Website kan links naar andere websites bevatten. De beheerders daarvan bepalen hoe zij gegevens verwerken, dus lees hun privacybeleid.
+
+# p
+en: The Website is intended for businesses. It is not directed at children, and we do not knowingly collect their data.
+pl: Serwis jest przeznaczony dla firm. Nie jest skierowany do dzieci i nie zbieramy świadomie ich danych.
+nl: De Website is bedoeld voor bedrijven en niet gericht op kinderen; we verzamelen niet bewust gegevens van kinderen.
+
+# h2
+en: 10. Cookies and changes to this Policy
+pl: 10. Pliki cookies i zmiany tej Polityki
+nl: 10. Cookies en wijzigingen in dit Privacybeleid
+
+# p
+en: Information about cookies and similar technologies used on the Website, and about managing your choices, is in our <a href="cookie-policy.html">Cookie Policy</a>.
+pl: Informacje o plikach cookies i podobnych technologiach używanych w Serwisie oraz o zarządzaniu swoimi wyborami znajdziesz w naszej <a href="cookie-policy.html">Polityce cookies</a>.
+nl: Informatie over cookies en vergelijkbare technieken die op de Website worden gebruikt, en over het beheren van je keuzes, vind je in ons <a href="cookie-policy.html">Cookiebeleid</a>.
+
+# p
+en: We will update this Policy whenever the way we process personal data changes, for example when we start using a new tool. The current version is always available on the Website, with the date of the last update at the top. We will also announce significant changes on the Website.
+pl: Będziemy aktualizować tę Politykę za każdym razem, gdy zmieni się sposób, w jaki przetwarzamy dane osobowe, na przykład gdy zaczniemy używać nowego narzędzia. Aktualna wersja jest zawsze dostępna w Serwisie, a na jej początku podajemy datę ostatniej aktualizacji. O istotnych zmianach poinformujemy także w Serwisie.
+nl: We werken dit Privacybeleid bij telkens wanneer de manier waarop we persoonsgegevens verwerken verandert, bijvoorbeeld wanneer we een nieuwe tool gaan gebruiken. De actuele versie staat altijd op de Website, met bovenaan de datum van de laatste update. Belangrijke wijzigingen maken we ook op de Website bekend.
+

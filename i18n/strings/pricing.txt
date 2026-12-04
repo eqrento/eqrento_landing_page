@@ -1,0 +1,848 @@
+# EQrento translations – pricing.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: EQrento Pricing – Plans from €199/month | Equipment Rental Software
+pl: Cennik EQrento – plany od 199 €/mies. | Oprogramowanie dla wypożyczalni sprzętu
+nl: Prijzen van EQrento – pakketten vanaf €199/maand | Software voor materieelverhuur
+
+# meta[content=description]
+en: Compare EQrento plans: Essential, Complete, Connected and Enterprise. Unlimited users and branches in every plan. Plans from €199/month, billed yearly.
+pl: Porównaj plany EQrento: Essential, Complete, Connected i Enterprise. Bez limitu użytkowników i oddziałów w każdym planie. Plany od 199 €/mies. przy płatności rocznej.
+nl: Vergelijk de pakketten van EQrento: Essential, Complete, Connected en Enterprise. Onbeperkt gebruikers en vestigingen in elk pakket. Pakketten vanaf €199/maand, bij jaarlijkse betaling.
+
+# p.lead
+en: Every plan includes unlimited users and branches. Choose by fleet size and the modules you&nbsp;need.
+pl: W każdym planie dodasz dowolną liczbę użytkowników i oddziałów. Wybierz plan według wielkości floty i potrzebnych&nbsp;modułów.
+nl: In elk pakket zitten onbeperkt gebruikers en vestigingen. Kies op basis van je vlootgrootte en de modules die je nodig&nbsp;hebt.
+
+# div[aria-label]
+en: Billing period
+pl: Okres rozliczeniowy
+nl: Betaalperiode
+
+# button.billing__opt
+en: Yearly <span class="billing__save">−20%</span>
+pl: Rocznie <span class="billing__save">−20%</span>
+nl: Jaarlijks <span class="billing__save">−20%</span>
+
+# button.billing__opt
+en: Monthly
+pl: Miesięcznie
+nl: Maandelijks
+
+# p.plan__desc
+en: Fleet, offers, contracts and invoices in one&nbsp;place&nbsp;– for smaller fleets leaving spreadsheets&nbsp;behind.
+pl: Flota, oferty, umowy i faktury w jednym&nbsp;miejscu – dla mniejszych flot, które wyrosły z arkuszy&nbsp;kalkulacyjnych.
+nl: Vloot, offertes, contracten en facturen op één&nbsp;plek – voor kleinere vloten die afscheid nemen van&nbsp;spreadsheets.
+
+# small[data-monthly]
+en: billed monthly
+pl: przy płatności miesięcznej
+nl: bij maandelijkse betaling
+
+# p.plan__intro
+en: What’s included:
+pl: Co otrzymujesz:
+nl: Dit zit erin:
+
+# li
+en: Offers built from live fleet availability
+pl: Oferty na podstawie aktualnej dostępności floty
+nl: Offertes op basis van actuele vlootbeschikbaarheid
+
+# li
+en: Contracts in one click, signed electronically
+pl: Umowy jednym kliknięciem, podpisywane elektronicznie
+nl: Contracten met één klik, elektronisch ondertekend
+
+# li
+en: Equipment calendar with history per machine
+pl: Kalendarz sprzętu z historią każdej maszyny
+nl: Materieelkalender met historie per machine
+
+# li
+en: Automatic pricing and discounts
+pl: Automatyczne wyliczanie cen i rabatów
+nl: Automatische prijsberekening en kortingen
+
+# li
+en: Service reminders and fault reporting
+pl: Przypomnienia serwisowe i zgłaszanie awarii
+nl: Herinneringen voor onderhoud en storingsmeldingen
+
+# li
+en: Invoices sent to your accounting system
+pl: Faktury przesyłane do Twojego systemu księgowego
+nl: Facturen doorgestuurd naar je boekhoudsysteem
+
+# p.plan__desc
+en: The full rental cycle, from offer to invoice, with transport, service and the driver &amp; mechanic&nbsp;app.
+pl: Pełny cykl wynajmu, od oferty po fakturę, z transportem, serwisem oraz aplikacją kierowcy i mechanika.
+nl: De volledige verhuurcyclus, van offerte tot factuur, met transport, service en de chauffeurs- en&nbsp;monteursapp.
+
+# p.plan__intro
+en: Everything in Essential, plus:
+pl: Wszystko z Essential, a do tego:
+nl: Alles van Essential, plus:
+
+# li
+en: Transport planning with the driver app
+pl: Planowanie transportu z aplikacją kierowcy
+nl: Transportplanning met de chauffeursapp
+
+# li
+en: Full service module with the mechanic app
+pl: Pełny moduł serwisu z aplikacją mechanika
+nl: Volledige servicemodule met de monteursapp
+
+# li
+en: Handover and repair protocols with photos and signatures
+pl: Protokoły przekazania i naprawy ze zdjęciami i podpisami
+nl: Overdrachts- en reparatierapporten met foto’s en handtekeningen
+
+# li
+en: QR codes on every machine
+pl: Kody QR na każdej maszynie
+nl: QR-codes op elke machine
+
+# li
+en: Weekend and date pricing rules
+pl: Reguły cen weekendowych i na wybrane daty
+nl: Prijsregels voor weekenden en specifieke datums
+
+# li
+en: User permissions and multiple currencies
+pl: Uprawnienia użytkowników i wiele walut
+nl: Gebruikersrechten en meerdere valuta’s
+
+# p.plan__desc
+en: Telematics and GPS that bill every extra hour, once you approve&nbsp;it.
+pl: Telematyka i GPS: każda dodatkowa godzina trafia na fakturę, gdy ją&nbsp;zatwierdzisz.
+nl: Telematica en GPS: elk extra uur op de factuur, zodra jij het&nbsp;goedkeurt.
+
+# p.plan__intro
+en: Everything in Complete, plus:
+pl: Wszystko z Complete, a do tego:
+nl: Alles van Complete, plus:
+
+# li
+en: Live GPS map of the whole fleet
+pl: Mapa GPS całej floty na żywo
+nl: Live GPS-kaart van de hele vloot
+
+# li
+en: Engine hours checked against contract limits
+pl: Motogodziny porównywane z limitami z umowy
+nl: Draaiuren getoetst aan de contractlimieten
+
+# li
+en: Overtime and weekend work billed after your approval
+pl: Nadgodziny i praca w weekendy na fakturze po Twojej akceptacji
+nl: Overuren en weekendwerk gefactureerd na jouw goedkeuring
+
+# li
+en: Fuel and cleaning charges added automatically
+pl: Dopłaty za paliwo i mycie doliczane automatycznie
+nl: Brandstof- en reinigingskosten automatisch toegevoegd
+
+# li
+en: Supervisor approvals and activity logs
+pl: Akceptacja przełożonego i logi aktywności
+nl: Goedkeuring door leidinggevende en activiteitenlogboek
+
+# li
+en: Priority support
+pl: Priorytetowe wsparcie
+nl: Support met voorrang
+
+# p.plan__desc
+en: Unlimited fleet, custom integrations and a dedicated&nbsp;team.
+pl: Flota bez limitu, integracje na zamówienie i zespół przypisany do Twojej&nbsp;firmy.
+nl: Onbeperkte vloot, koppelingen op maat en een vast team voor&nbsp;jou.
+
+# small.plan__billing
+en: tailored to your fleet
+pl: na miarę Twojej floty
+nl: op maat van je vloot
+
+# a.btn
+en: Contact us
+pl: Napisz do nas
+nl: Neem contact op
+
+# p.plan__intro
+en: Everything in Connected, plus:
+pl: Wszystko z Connected, a do tego:
+nl: Alles van Connected, plus:
+
+# li
+en: Warehouse (WMS) for parts and products
+pl: Magazyn (WMS) części i towarów
+nl: Magazijn (WMS) voor onderdelen en producten
+
+# li
+en: Equipment and parts sales with after-sales service
+pl: Sprzedaż maszyn i części z obsługą posprzedażową
+nl: Verkoop van materieel en onderdelen, met service na verkoop
+
+# li
+en: Custom API integrations and development
+pl: Integracje API i rozwój funkcji na zamówienie
+nl: API-koppelingen en ontwikkeling op maat
+
+# li
+en: Dedicated account manager
+pl: Opiekun klienta
+nl: Eigen accountmanager
+
+# li
+en: Service level agreement (SLA)
+pl: Gwarantowany poziom usług (SLA)
+nl: Service level agreement (SLA)
+
+# li
+en: Migration of your fleet, history and open&nbsp;contracts
+pl: Migracja floty, historii i trwających&nbsp;umów
+nl: Migratie van je vloot, historie en lopende&nbsp;contracten
+
+# li
+en: <span class="nowrap">On-site</span> training for your team
+pl: Szkolenie zespołu w Twojej firmie
+nl: Training op locatie voor je team
+
+# h2.h2
+en: Compare all EQrento features
+pl: Porównaj wszystkie funkcje EQrento
+nl: Vergelijk alle functies van EQrento
+
+# button.compare__diff
+en: Show only differences
+pl: Pokaż tylko różnice
+nl: Toon alleen verschillen
+
+# caption.sr-only
+en: All features by plan
+pl: Wszystkie funkcje według planów
+nl: Alle functies per pakket
+
+# span[data-yearly]
+en: €199/mo
+pl: 199&nbsp;€/mies.
+nl: €199/mnd
+
+# span[data-monthly]
+en: €249/mo
+pl: 249&nbsp;€/mies.
+nl: €249/mnd
+
+# span[data-yearly]
+en: €399/mo
+pl: 399&nbsp;€/mies.
+nl: €399/mnd
+
+# span[data-monthly]
+en: €499/mo
+pl: 499&nbsp;€/mies.
+nl: €499/mnd
+
+# span[data-yearly]
+en: €799/mo
+pl: 799&nbsp;€/mies.
+nl: €799/mnd
+
+# span[data-monthly]
+en: €999/mo
+pl: 999&nbsp;€/mies.
+nl: €999/mnd
+
+# th
+en: Fleet, users and branches
+pl: Flota, użytkownicy i oddziały
+nl: Vloot, gebruikers en vestigingen
+
+# td.t
+en: Up to 50 units
+pl: Do 50<br class="br-phone"> maszyn
+nl: Tot 50<br class="br-phone"> machines
+
+# td.t
+en: Up to 200 units
+pl: Do 200<br class="br-phone"> maszyn
+nl: Tot 200<br class="br-phone"> machines
+
+# td.t
+en: Up to 500 units
+pl: Do 500<br class="br-phone"> maszyn
+nl: Tot 500<br class="br-phone"> machines
+
+# td.t
+en: Unlimited
+pl: Bez limitu
+nl: Onbe&shy;perkt
+
+# th
+en: Users
+pl: Użytkownicy
+nl: Gebruikers
+
+# th
+en: Branches
+pl: Oddziały
+nl: Vestigingen
+
+# th
+en: Offers, contracts and orders
+pl: Oferty, umowy i zamówienia
+nl: Offertes, contracten en orders
+
+# span.sr-only
+en: Included
+pl: Dostępne
+nl: Inbegrepen
+
+# th
+en: Contracts from approved offers in one click
+pl: Umowa z zaakceptowanej oferty jednym kliknięciem
+nl: Contract uit een geaccepteerde offerte met één klik
+
+# th
+en: Electronic signature on mobile
+pl: Podpis elektroniczny na telefonie
+nl: Elektronisch ondertekenen op mobiel
+
+# th
+en: Automatic equipment selection by category, with manual override
+pl: Automatyczny dobór sprzętu według kategorii, z możliwością ręcznej zmiany
+nl: Automatische materieelkeuze per categorie, handmatig aan te passen
+
+# th
+en: Equipment availability shown while you create an order
+pl: Podgląd dostępności sprzętu podczas tworzenia zamówienia
+nl: Beschikbaarheid van materieel zichtbaar terwijl je een order aanmaakt
+
+# th
+en: Automatic rental pricing, with manual override
+pl: Automatyczne wyliczanie ceny najmu, z możliwością ręcznej zmiany
+nl: Automatische huurprijsberekening, handmatig aan te passen
+
+# th
+en: Individual equipment discounts, percentage or fixed
+pl: Indywidualne rabaty na sprzęt, procentowe lub kwotowe
+nl: Individuele kortingen op materieel, in procenten of als vast bedrag
+
+# th
+en: Additional costs of any kind added to a contract
+pl: Dowolne koszty dodatkowe dodawane do umowy
+nl: Extra kosten van elke soort op een contract
+
+# th
+en: Custom fields builder for order forms
+pl: Kreator pól własnych w formularzach zamówień
+nl: Eigen velden samenstellen voor orderformulieren
+
+# th
+en: Advanced order filtering
+pl: Zaawansowane filtrowanie zamówień
+nl: Geavanceerd filteren van orders
+
+# th
+en: Easy order copy
+pl: Łatwe kopiowanie zamówień
+nl: Orders eenvoudig kopiëren
+
+# th
+en: Order export to CSV
+pl: Eksport zamówień do CSV
+nl: Orders exporteren naar CSV
+
+# th
+en: Customer database
+pl: Baza klientów
+nl: Klantenbestand
+
+# th
+en: Salesperson or sales agent assigned to an order
+pl: Przypisanie handlowca lub agenta sprzedaży do zamówienia
+nl: Verkoper of agent gekoppeld aan een order
+
+# th
+en: Price lists by day ranges (e.g. 1–3 or 4–7&nbsp;days) and monthly rates
+pl: Cenniki z przedziałami dni (np. 1–3 lub 4–7 dni) i stawki miesięczne
+nl: Prijslijsten met dagstaffels (bijv. 1–3 of 4–7 dagen) en maandtarieven
+
+# th
+en: Dynamic pricing rules, e.g. for weekends and specific dates
+pl: Dynamiczne reguły cen, np. na weekendy i wybrane daty
+nl: Dynamische prijsregels, bijv. voor weekenden en specifieke datums
+
+# th
+en: Multiple currencies
+pl: Wiele walut
+nl: Meerdere valuta’s
+
+# th
+en: Advanced equipment filtering and search
+pl: Zaawansowane filtrowanie i wyszukiwanie sprzętu
+nl: Geavanceerd filteren en zoeken in materieel
+
+# th
+en: Customizable equipment list (custom fields)
+pl: Konfigurowalna lista sprzętu (pola własne)
+nl: Aanpasbare materieellijst (eigen velden)
+
+# th
+en: Equipment duplication
+pl: Kopiowanie sprzętu
+nl: Materieel dupliceren
+
+# th
+en: Equipment status with client and location
+pl: Status sprzętu z klientem i lokalizacją
+nl: Materieelstatus met klant en locatie
+
+# th
+en: Flexible custom fields
+pl: Elastyczne pola własne
+nl: Flexibele eigen velden
+
+# th
+en: Order, quote and contract history per machine
+pl: Historia zamówień, ofert i umów każdej maszyny
+nl: Historie van orders, offertes en contracten per machine
+
+# th
+en: Repair history, service checklists and recurring service in one place for every machine
+pl: Historia napraw, checklisty serwisowe i serwisy okresowe każdej maszyny w jednym miejscu
+nl: Reparatiehistorie, servicechecklists en periodiek onderhoud per machine op één plek
+
+# td.t
+en: Without checklists
+pl: Bez checklist
+nl: Zonder checklists
+
+# th
+en: Equipment calendar with quick view and <span class="nowrap">drag-and-drop</span> editing
+pl: Kalendarz sprzętu z szybkim podglądem i edycją przez przeciąganie
+nl: Materieelkalender met snel overzicht en bewerken via <span class="nowrap">drag-and-drop</span>
+
+# th
+en: Equipment analytics and statistics
+pl: Analityka i statystyki sprzętu
+nl: Analyses en statistieken van materieel
+
+# th
+en: Custom product hierarchies
+pl: Własne hierarchie asortymentu
+nl: Eigen producthiërarchieën
+
+# th
+en: Automatic QR codes, with client access to machine files
+pl: Automatyczne kody QR z dostępem klienta do dokumentów maszyny
+nl: Automatische QR-codes, met toegang voor de klant tot machinedocumenten
+
+# th
+en: Every machine can be connected to a telemetry device with GPS
+pl: Każdą maszynę można wyposażyć w urządzenie telemetryczne z GPS
+nl: Elke machine kan een telemetrieapparaat met GPS krijgen
+
+# th
+en: Transport fleet management
+pl: Zarządzanie flotą transportową
+nl: Wagenparkbeheer voor transport
+
+# th
+en: Deliveries created automatically on payment or contract signing
+pl: Dostawy tworzone automatycznie po opłaceniu lub podpisaniu umowy
+nl: Leveringen automatisch aangemaakt na betaling of ondertekening van het contract
+
+# th
+en: Transport calendar with driver assignment
+pl: Kalendarz transportów z przypisaniem kierowców
+nl: Transportkalender met toewijzing van chauffeurs
+
+# th
+en: Delivery and pickup protocols with custom fields, photos and signatures
+pl: Protokoły dostawy i odbioru z polami własnymi, zdjęciami i podpisami
+nl: Leverings- en ophaalrapporten met eigen velden, foto’s en handtekeningen
+
+# th
+en: Driver app: transport tickets sent straight to drivers’ phones
+pl: Aplikacja kierowcy: zlecenia transportowe prosto na telefony kierowców
+nl: Chauffeursapp: transportopdrachten direct op de telefoon van de chauffeur
+
+# th
+en: Automatic extra charges for fuel and cleaning
+pl: Automatyczne dopłaty za paliwo i mycie
+nl: Automatische toeslagen voor brandstof en reiniging
+
+# th
+en: Recurring service scheduling with reminders
+pl: Planowanie serwisów okresowych z przypomnieniami
+nl: Planning van periodiek onderhoud met herinneringen
+
+# th
+en: Fault reporting and repair management
+pl: Zgłaszanie awarii i zarządzanie naprawami
+nl: Storingsmeldingen en reparatiebeheer
+
+# th
+en: Full service and maintenance history
+pl: Pełna historia serwisu i konserwacji
+nl: Volledige service- en onderhoudshistorie
+
+# th
+en: Checklists for handover and the next rental
+pl: Checklisty przed wydaniem i kolejnym wynajmem
+nl: Checklists voor overdracht en de volgende verhuur
+
+# th
+en: Checklist created automatically after each return
+pl: Checklista tworzona automatycznie po każdym zwrocie
+nl: Checklist automatisch aangemaakt na elke retour
+
+# th
+en: Service scheduler and technician tasks
+pl: Harmonogram serwisu i zadania mechaników
+nl: Serviceplanner en taken voor monteurs
+
+# th
+en: Repair protocols with photos and client signatures
+pl: Protokoły napraw ze zdjęciami i podpisem klienta
+nl: Reparatierapporten met foto’s en handtekening van de klant
+
+# th
+en: Customizable repair reports (custom fields)
+pl: Konfigurowalne raporty napraw (pola własne)
+nl: Aanpasbare reparatierapporten (eigen velden)
+
+# th
+en: Mechanic app: service work, photos and signatures on mobile
+pl: Aplikacja mechanika: prace serwisowe, zdjęcia i podpisy w telefonie
+nl: Monteursapp: servicewerk, foto’s en handtekeningen op mobiel
+
+# th
+en: Service and repair approval by a supervisor
+pl: Akceptacja serwisu i napraw przez przełożonego
+nl: Goedkeuring van service en reparaties door een leidinggevende
+
+# th
+en: Stock levels and stock value of parts and products, across multiple warehouses
+pl: Stany i wartość magazynowa części i towarów w wielu magazynach
+nl: Voorraadniveaus en voorraadwaarde van onderdelen en producten, over meerdere magazijnen
+
+# th
+en: Goods receipts, goods issues and transfers between warehouses
+pl: Przyjęcia, wydania i przesunięcia między magazynami
+nl: Ontvangsten, uitgiftes en verplaatsingen tussen magazijnen
+
+# th
+en: Full control of parts and products moving in and out of the warehouse
+pl: Pełna kontrola ruchu części i towarów w magazynie
+nl: Volledige controle over in- en uitgaande onderdelen en producten
+
+# th
+en: Minimum stock alerts
+pl: Alerty o minimalnym stanie magazynowym
+nl: Meldingen bij minimumvoorraad
+
+# th
+en: Parts taken from the warehouse for service orders
+pl: Wydawanie części z magazynu na zlecenia serwisowe
+nl: Onderdelen uit het magazijn voor serviceorders
+
+# th
+en: Opening and closing stock balances
+pl: Bilans otwarcia i zamknięcia
+nl: Begin- en eindvoorraad
+
+# th
+en: Stocktaking (inventory counts)
+pl: Inwentaryzacja (spis z natury)
+nl: Inventarisatie (voorraadtelling)
+
+# th
+en: Equipment and parts sales
+pl: Sprzedaż maszyn i części
+nl: Verkoop van materieel en onderdelen
+
+# th
+en: Sales offers and sales contracts for machines
+pl: Oferty i umowy sprzedaży maszyn
+nl: Verkoopoffertes en koopcontracten voor machines
+
+# th
+en: Selling a rented machine to its renter
+pl: Sprzedaż wynajmowanej maszyny jej najemcy
+nl: Een gehuurde machine verkopen aan de huurder
+
+# th
+en: Sale of spare parts and products
+pl: Sprzedaż części zamiennych i towarów
+nl: Verkoop van onderdelen en producten
+
+# th
+en: Sales invoices for machines and parts
+pl: Faktury sprzedaży maszyn i części
+nl: Verkoopfacturen voor machines en onderdelen
+
+# th
+en: Register of sold machines: buyer, serial number and documents
+pl: Rejestr sprzedanych maszyn: nabywca, numer seryjny i dokumenty
+nl: Register van verkochte machines: koper, serienummer en documenten
+
+# th
+en: Warranty and after-sales service details kept for every sold machine
+pl: Dane o gwarancji i serwisie posprzedażowym każdej sprzedanej maszyny
+nl: Garantie- en servicegegevens bewaard bij elke verkochte machine
+
+# th
+en: Telematics and GPS
+pl: Telematyka i GPS
+nl: Telematica en GPS
+
+# th
+en: GPS system integration
+pl: Integracja z systemem GPS
+nl: Koppeling met een GPS-systeem
+
+# th
+en: Live map of the whole fleet
+pl: Mapa całej floty na żywo
+nl: Live kaart van de hele vloot
+
+# th
+en: Detection of work outside agreed hours, on weekends and on holidays
+pl: Wykrywanie pracy poza uzgodnionymi godzinami, w weekendy i święta
+nl: Detectie van werk buiten de afgesproken uren, in het weekend en op feestdagen
+
+# th
+en: Overtime and penalties added to the invoice after your approval
+pl: Nadgodziny i kary umowne doliczane do faktury po Twojej akceptacji
+nl: Overuren en boetes op de factuur na jouw goedkeuring
+
+# th
+en: Report on overtime and unusual usage (PDF)
+pl: Raport nadgodzin i nietypowego użytkowania (PDF)
+nl: Rapport over overuren en afwijkend gebruik (pdf)
+
+# th
+en: Connection to the telematics you already use (any system with an API)
+pl: Połączenie z telematyką, z której już korzystasz (każdy system z API)
+nl: Koppeling met de telematica die je al gebruikt (elk systeem met een API)
+
+# th
+en: Telemetry device with GPS for machines without telematics
+pl: Urządzenie telemetryczne z GPS dla maszyn bez telematyki
+nl: Telemetrieapparaat met GPS voor machines zonder telematica
+
+# td.t
+en: <span data-price-quote="gps-device">€69</span> per device, <span class="nowrap">one-time</span>
+pl: <span data-price-quote="gps-device">69 €</span> za sztukę, jedno&shy;razowo
+nl: <span data-price-quote="gps-device">€69</span> per apparaat, eenmalig
+
+# th
+en: Invoicing and integrations
+pl: Fakturowanie i integracje
+nl: Facturatie en koppelingen
+
+# th
+en: Invoices calculated fully automatically from contract terms, with manual override
+pl: Faktury wyliczane w pełni automatycznie z warunków umowy, z możliwością ręcznej zmiany
+nl: Facturen volledig automatisch berekend uit de contractvoorwaarden, handmatig aan te passen
+
+# th
+en: Purchase invoices (supplier bills) recorded in the system
+pl: Faktury kosztowe (od dostawców) rejestrowane w systemie
+nl: Inkoopfacturen (van leveranciers) vastgelegd in het systeem
+
+# th
+en: Bank statements imported to match payments
+pl: Import wyciągów bankowych do rozliczania płatności
+nl: Bankafschriften importeren om betalingen af te letteren
+
+# th
+en: Automatic payment reminders: reminder emails with invoice PDFs
+pl: Automatyczne przypomnienia o płatnościach: e-maile z fakturą w PDF
+nl: Automatische betalingsherinneringen: herinneringsmails met de factuur als pdf
+
+# th
+en: Integration with ERP and accounting systems: invoices and customer data sent automatically (any system with an API)
+pl: Integracja z systemami księgowymi i ERP: faktury i dane klientów przesyłane automatycznie (każdy system z API)
+nl: Koppeling met boekhoud- en ERP-systemen: facturen en klantgegevens automatisch doorgestuurd (elk systeem met een API)
+
+# th
+en: Questions in plain language about all your data: equipment, orders, transport, service, telematics and invoices
+pl: Pytania zwykłym językiem o wszystkie Twoje dane: sprzęt, zamówienia, transport, serwis, telematykę i faktury
+nl: Vragen in gewone taal over al je gegevens: materieel, orders, transport, service, telematica en facturen
+
+# td.t
+en: Paid<br class="br-phone"> <span class="nowrap">add-on</span>
+pl: Płatny<br class="br-phone"> dodatek
+nl: Betaalde<br class="br-phone"> <span class="nowrap">add-on</span>
+
+# th
+en: Answers in seconds as text, a table or a chart, showing where the data came from
+pl: Odpowiedzi w kilka sekund jako tekst, tabela lub wykres, ze wskazaniem źródła danych
+nl: Antwoord binnen enkele seconden als tekst, tabel of grafiek, met de bron van de gegevens
+
+# th
+en: Multiple mailboxes connected
+pl: Wiele podłączonych skrzynek pocztowych
+nl: Meerdere mailboxen gekoppeld
+
+# th
+en: Customizable email templates for orders, payments, reminders and more
+pl: Konfigurowalne szablony e-maili do zamówień, płatności, przypomnień i nie tylko
+nl: Aanpasbare e-mailsjablonen voor orders, betalingen, herinneringen en meer
+
+# th
+en: Automated emails per order, switched on or off
+pl: Automatyczne e-maile włączane lub wyłączane dla każdego zamówienia
+nl: Automatische e-mails per order, aan of uit te zetten
+
+# th
+en: Customer email history in every order
+pl: Historia e-maili z klientem w każdym zamówieniu
+nl: E-mailgeschiedenis met de klant in elke order
+
+# th
+en: Settings and administration
+pl: Ustawienia i administracja
+nl: Instellingen en beheer
+
+# th
+en: Dashboard
+pl: Pulpit
+nl: Dashboard
+
+# th
+en: Settings per branch: transport rates, VAT, opening hours, extra costs
+pl: Ustawienia dla każdego oddziału: stawki za transport, VAT, godziny otwarcia, koszty dodatkowe
+nl: Instellingen per vestiging: transporttarieven, btw, openingstijden, extra kosten
+
+# th
+en: Flexible custom fields for equipment, orders, transport and service
+pl: Elastyczne pola własne dla sprzętu, zamówień, transportu i serwisu
+nl: Flexibele eigen velden voor materieel, orders, transport en service
+
+# th
+en: Customizable date, time and currency formats
+pl: Konfigurowalne formaty daty, godziny i waluty
+nl: Aanpasbare datum-, tijd- en valutanotatie
+
+# th
+en: Multiple languages
+pl: Wiele języków
+nl: Meerdere talen
+
+# th
+en: User management with granular permissions
+pl: Zarządzanie użytkownikami ze szczegółowymi uprawnieniami
+nl: Gebruikersbeheer met gedetailleerde rechten
+
+# th
+en: System activity logs
+pl: Logi aktywności w systemie
+nl: Activiteitenlogboek van het systeem
+
+# th
+en: Support
+pl: Wsparcie
+nl: Support
+
+# th
+en: Direct line to the people who build EQrento
+pl: Bezpośredni kontakt z twórcami EQrento
+nl: Direct contact met de makers van EQrento
+
+# th
+en: Migration of your fleet, history and open contracts from your current system
+pl: Migracja floty, historii i trwających umów z Twojego obecnego systemu
+nl: Migratie van je vloot, historie en lopende contracten uit je huidige systeem
+
+# th
+en: <span class="nowrap">On-site</span> training
+pl: Szkolenie w Twojej firmie
+nl: Training op locatie
+
+# p.pricing__tracker-title
+en: Machines without telematics?
+pl: Maszyny bez telematyki?
+nl: Machines zonder telematica?
+
+# p.pricing__tracker-text
+en: Add our telemetry device with GPS for <span data-price-quote="gps-device">€69</span> per machine, <span class="nowrap">one-time</span>, in the Connected and Enterprise&nbsp;plans.<br>Already have devices installed? We connect to any telematics system with an&nbsp;API.
+pl: W planach Connected i Enterprise dodasz nasze urządzenie telemetryczne z GPS: <span data-price-quote="gps-device">69 €</span> jednorazowo za maszynę.<br>Masz już zamontowane urządzenia? Połączymy się z każdym systemem telematycznym, który ma&nbsp;API.
+nl: Voeg ons telemetrieapparaat met GPS toe voor <span data-price-quote="gps-device">€69</span> per machine, eenmalig, in de pakketten Connected en&nbsp;Enterprise.<br>Al apparaten geïnstalleerd? We koppelen met elk telematicasysteem met een&nbsp;API.
+
+# p.pricing__tracker-title
+en: Only need GPS?
+pl: Potrzebujesz tylko GPS?
+nl: Alleen GPS nodig?
+
+# p.pricing__tracker-text
+en: Get the GPS module on its own: <span data-price-quote="gps-month">€4</span> per machine a month (minimum <span data-price-quote="gps-minimum">€100</span>) and <span data-price-quote="gps-device">€69</span> per device, <span class="nowrap">one-time</span>&nbsp;– no full plan needed. <a class="nowrap" href="gps-telematics">See GPS &amp; Telematics</a>
+pl: Moduł GPS kupisz też osobno: <span data-price-quote="gps-month">4 €</span> za maszynę miesięcznie (minimum <span data-price-quote="gps-minimum">100 €</span>) i <span data-price-quote="gps-device">69 €</span> jednorazowo za urządzenie – bez pełnego planu. <a class="nowrap" href="gps-telematics">Więcej o GPS i telematyce</a>
+nl: Neem de GPS-module los af: <span data-price-quote="gps-month">€4</span> per machine per maand (minimaal <span data-price-quote="gps-minimum">€100</span>) en <span data-price-quote="gps-device">€69</span> per apparaat, eenmalig – zonder volledig pakket. <a class="nowrap" href="gps-telematics">Bekijk GPS &amp; telematica</a>
+
+# p.pricing__tracker-title
+en: AI Assistant&nbsp;– a paid add-on, available in every plan.
+pl: Asystent AI – płatny dodatek dostępny w każdym planie.
+nl: AI-assistent – een betaalde add-on, beschikbaar in elk pakket.
+
+# p.pricing__tracker-text
+en: Ask about your data in plain language and get a clear answer in seconds&nbsp;– no reports to build or&nbsp;browse.
+pl: Zadaj pytanie o swoje dane zwykłym językiem, a w kilka sekund dostaniesz jasną odpowiedź – bez budowania i przeglądania&nbsp;raportów.
+nl: Stel in gewone taal een vraag over je gegevens en krijg binnen enkele seconden een helder antwoord – zonder rapporten te bouwen of te&nbsp;doorzoeken.
+
+# p.pricing__note
+en: Plan prices in EUR, excluding VAT. A unit is a machine or device tracked individually&nbsp;– accessories and bulk items don’t count toward the&nbsp;limit.
+pl: Ceny planów w EUR, bez VAT. Maszyna to sprzęt lub urządzenie ewidencjonowane pojedynczo – akcesoria i sprzęt masowy nie wliczają się do&nbsp;limitu.
+nl: Pakketprijzen in EUR, exclusief btw. Een machine is materieel of een apparaat dat je afzonderlijk registreert – accessoires en bulkartikelen tellen niet mee voor de&nbsp;limiet.
+
+# h2.h2
+en: Pricing FAQ
+pl: Pytania o cennik
+nl: Vragen over de prijzen
+
+# span
+en: What counts as a unit?
+pl: Co liczy się jako maszyna?
+nl: Wat telt als machine?
+
+# p
+en: A unit is a machine or device tracked individually&nbsp;– accessories and bulk items don’t count toward the&nbsp;limit.
+pl: Maszyna to sprzęt lub urządzenie ewidencjonowane pojedynczo – akcesoria i sprzęt masowy nie wliczają się do&nbsp;limitu.
+nl: Een machine is materieel of een apparaat dat je afzonderlijk registreert – accessoires en bulkartikelen tellen niet mee voor de&nbsp;limiet.
+
+# span
+en: Do all plans include unlimited users and branches?
+pl: Czy wszystkie plany są bez limitu użytkowników i oddziałów?
+nl: Hebben alle pakketten onbeperkt gebruikers en vestigingen?
+
+# p
+en: Yes. Every plan includes unlimited users and&nbsp;branches.
+pl: Tak. Każdy plan jest bez limitu użytkowników i&nbsp;oddziałów.
+nl: Ja. Elk pakket heeft onbeperkt gebruikers en&nbsp;vestigingen.
+
+# span
+en: Can I use the telematics I already have?
+pl: Czy mogę korzystać z telematyki, którą już mam?
+nl: Kan ik mijn huidige telematica blijven gebruiken?
+
+# p
+en: Yes. We connect to any telematics system with an API, in the Connected and Enterprise&nbsp;plans.
+pl: Tak. W planach Connected i Enterprise łączymy się z każdym systemem telematycznym, który ma&nbsp;API.
+nl: Ja. In de pakketten Connected en Enterprise koppelen we met elk telematicasysteem met een&nbsp;API.
+
+# span
+en: Are prices including VAT?
+pl: Czy ceny zawierają VAT?
+nl: Zijn de prijzen inclusief btw?
+
+# p
+en: No. Plan prices are in EUR, excluding&nbsp;VAT.
+pl: Nie. Ceny planów podajemy w EUR, bez&nbsp;VAT.
+nl: Nee. De pakketprijzen zijn in EUR, exclusief&nbsp;btw.
+

@@ -1,0 +1,188 @@
+# EQrento translations – service.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Service – Checklists, Repairs and a Mechanic App | EQrento
+pl: Serwis – checklisty, naprawy i aplikacja mechanika | EQrento
+nl: Service – checklists, reparaties en een monteursapp | EQrento
+
+# meta[content=description]
+en: A checklist after every return, recurring service by engine hours or days, and repairs logged in the mechanic app with photos and a signature. From the EQrento Complete plan.
+pl: Checklista po każdym zwrocie, serwisy okresowe według motogodzin lub dni i naprawy zapisywane w aplikacji mechanika ze zdjęciami i podpisem. Od planu EQrento Complete.
+nl: Een checklist na elke retour, periodiek onderhoud op basis van draaiuren of dagen, en reparaties vastgelegd in de monteursapp met foto’s en een handtekening. Vanaf het Complete-pakket van EQrento.
+
+# p.kicker
+en: Key features · Service
+pl: Funkcje · Serwis
+nl: Functies · Service
+
+# h1.h2
+en: No machine goes out unchecked. <br>Every repair has its protocol.
+pl: Żadna maszyna nie wyjedzie bez sprawdzenia. <br>Każda naprawa ma swój protokół.
+nl: Geen machine ongecontroleerd de deur uit. <br>Elke reparatie op een werkbon.
+
+# p.lead
+en: Every return creates a checklist, recurring service is scheduled for you, and mechanics log repairs in the app with photos and a signature. Downtime shows before it blocks a&nbsp;booking.
+pl: Każdy zwrot tworzy checklistę, serwisy okresowe planują się same, a mechanicy zapisują naprawy w aplikacji ze zdjęciami i podpisem. Przestój widać, zanim zablokuje&nbsp;rezerwację.
+nl: Elke retour maakt een checklist aan, periodiek onderhoud wordt voor je ingepland en monteurs leggen reparaties vast in de app, met foto’s en een handtekening. Stilstand zie je voordat die een reservering&nbsp;blokkeert.
+
+# img[alt]
+en: The service calendar in EQrento: checklists and repairs for two mechanics across a week, with the repair and checklist statuses below
+pl: Kalendarz serwisu w EQrento: checklisty i naprawy dwóch mechaników w ciągu tygodnia, a pod spodem statusy napraw i checklist
+nl: De servicekalender in EQrento: checklists en reparaties van twee monteurs over een week, met daaronder de statussen van reparaties en checklists
+
+# h3
+en: A checklist after every return
+pl: Checklista po każdym zwrocie
+nl: Een checklist na elke retour
+
+# p
+en: A returned machine is checked before it goes out again and marked as ready to rent, small repair or major repair&nbsp;– so nothing leaves the yard&nbsp;unchecked.
+pl: Zwrócona maszyna przechodzi kontrolę, zanim znów wyjedzie, i dostaje status: sprawna, drobna naprawa albo duża naprawa – więc nic nie opuszcza placu bez&nbsp;sprawdzenia.
+nl: Een geretourneerde machine wordt eerst gecontroleerd en krijgt de status verhuurklaar, kleine reparatie of grote reparatie – zo gaat er niets ongecontroleerd het terrein&nbsp;af.
+
+# h3
+en: Recurring service that schedules itself
+pl: Serwisy okresowe, które planują się same
+nl: Periodiek onderhoud dat zichzelf inplant
+
+# p
+en: Set one rule per product group&nbsp;– every so many engine hours or days&nbsp;– and service tasks are created automatically, with reminders before the due&nbsp;date.
+pl: Ustaw jedną regułę dla grupy asortymentowej – co określoną liczbę motogodzin lub dni – a zadania serwisowe utworzą się automatycznie, z przypomnieniem przed&nbsp;terminem.
+nl: Stel één regel in per productgroep – elke zoveel draaiuren of dagen – en servicetaken worden automatisch aangemaakt, met herinneringen vóór de geplande&nbsp;datum.
+
+# h3
+en: Repairs logged next to the machine
+pl: Naprawy dokumentowane przy maszynie
+nl: Reparaties vastgelegd bij de machine
+
+# p
+en: Mechanics get their tasks in the mobile app and close them with a protocol: photos, the parts and services used, and a&nbsp;signature.
+pl: Mechanicy dostają zadania w aplikacji mobilnej i zamykają je protokołem: zdjęcia, użyte części i usługi oraz&nbsp;podpis.
+nl: Monteurs krijgen hun taken in de mobiele app en sluiten ze af met een werkbon: foto’s, gebruikte onderdelen en uitgevoerde werkzaamheden, en een&nbsp;handtekening.
+
+# h3
+en: From protocol to service invoice
+pl: Od protokołu do faktury serwisowej
+nl: Van werkbon naar servicefactuur
+
+# p
+en: An approved protocol becomes a service invoice, with several protocols on one invoice when you need it. Service costs land in the machine’s history and&nbsp;profitability.
+pl: Zatwierdzony protokół staje się fakturą serwisową, a gdy trzeba, kilka protokołów połączysz na jednej fakturze. Koszty serwisu trafiają do historii i rentowności&nbsp;maszyny.
+nl: Een goedgekeurde werkbon wordt een servicefactuur, en waar nodig zet je meerdere werkbonnen op één factuur. Servicekosten tellen mee in de historie en het rendement van de&nbsp;machine.
+
+# p.lead
+en: Everything in Service, from the Complete plan. A tag marks a feature that starts with a higher&nbsp;plan.
+pl: Wszystko w module Serwis, od planu Complete. Funkcje z wyższych planów mają etykietę z nazwą&nbsp;planu.
+nl: Alles in de module Service, vanaf het Complete-pakket. Een label markeert functies die pas in een hoger pakket&nbsp;zitten.
+
+# h3
+en: Checks and recurring service
+pl: Kontrole i serwisy okresowe
+nl: Controles en periodiek onderhoud
+
+# li
+en: Checklists after a machine’s return, with statuses: to check, ready to rent, small repair, major repair
+pl: Checklisty po zwrocie maszyny ze statusami: do sprawdzenia, sprawna, drobna naprawa, duża naprawa
+nl: Checklists na de retour van een machine, met de statussen: te controleren, verhuurklaar, kleine reparatie, grote reparatie
+
+# li
+en: Recurring service: one rule per product group (every X engine hours or every X days) creates service tasks automatically
+pl: Serwisy okresowe: jedna reguła dla grupy asortymentowej (co X motogodzin lub co X dni) automatycznie tworzy zadania serwisowe
+nl: Periodiek onderhoud: één regel per productgroep (elke X draaiuren of elke X dagen) maakt automatisch servicetaken aan
+
+# li
+en: Reminders about inspections and due dates
+pl: Przypomnienia o przeglądach i terminach
+nl: Herinneringen aan keuringen en vervaldatums
+
+# li
+en: The upcoming service shown on the equipment list
+pl: Nadchodzący serwis widoczny na liście sprzętu
+nl: De eerstvolgende servicebeurt zichtbaar in de materieellijst
+
+# li
+en: Maintenance log available under the machine’s QR code
+pl: Dziennik konserwacji dostępny pod kodem QR maszyny
+nl: Onderhoudslogboek beschikbaar via de QR-code van de machine
+
+# li
+en: Downtime visible before a booking is accepted
+pl: Przestoje widoczne przed przyjęciem rezerwacji
+nl: Stilstand zichtbaar vóór je een reservering accepteert
+
+# h3
+en: Repairs and the mechanic app
+pl: Naprawy i aplikacja mechanika
+nl: Reparaties en de monteursapp
+
+# li
+en: Repairs with statuses: new, pending, in progress, to be approved, done, incomplete service
+pl: Naprawy ze statusami: nowa, oczekująca, w toku, do akceptacji, zakończona, serwis niekompletny
+nl: Reparaties met statussen: nieuw, in afwachting, in behandeling, ter goedkeuring, afgerond, service onvolledig
+
+# li
+en: Fault reports from the contract and from the app, with a notification for the service team
+pl: Zgłoszenia awarii z umowy i z aplikacji, z powiadomieniem dla serwisu
+nl: Storingsmeldingen vanuit het contract en de app, met een notificatie voor het serviceteam
+
+# li
+en: Service calendar split by mechanic
+pl: Kalendarz serwisu z podziałem na mechaników
+nl: Servicekalender per monteur
+
+# li
+en: Mobile app for mechanics (Android and iOS): tasks and protocols with photos and a signature
+pl: Aplikacja mobilna dla mechaników (Android i iOS): zadania i protokoły ze zdjęciami i podpisem
+nl: Mobiele app voor monteurs (Android en iOS): taken en werkbonnen met foto’s en een handtekening
+
+# li
+en: Several protocols for one repair, with parts and services listed on each
+pl: Kilka protokołów do jednej naprawy, z częściami i usługami na każdym z nich
+nl: Meerdere werkbonnen voor één reparatie, elk met de gebruikte onderdelen en werkzaamheden
+
+# li
+en: Protocol approval by a coordinator or supervisor <span class="mod-tag">Connected</span>
+pl: Akceptacja protokołu przez koordynatora lub przełożonego <span class="mod-tag">Connected</span>
+nl: Werkbon goedgekeurd door een coördinator of leidinggevende <span class="mod-tag">Connected</span>
+
+# li
+en: Service of external equipment (your customers’ machines)
+pl: Serwis sprzętu zewnętrznego (maszyn Twoich klientów)
+nl: Service aan extern materieel (machines van je klanten)
+
+# h3
+en: Costs and invoices
+pl: Koszty i faktury
+nl: Kosten en facturen
+
+# li
+en: Service invoice created from an approved protocol
+pl: Faktura serwisowa z zatwierdzonego protokołu
+nl: Servicefactuur op basis van een goedgekeurde werkbon
+
+# li
+en: Several protocols on one invoice
+pl: Kilka protokołów na jednej fakturze
+nl: Meerdere werkbonnen op één factuur
+
+# li
+en: Service costs in the machine’s history and profitability
+pl: Koszty serwisu w historii i rentowności maszyny
+nl: Servicekosten in de historie en het rendement van de machine
+
+# span.mod-link__text
+en: Every check, repair and cost is kept in the machine’s history.
+pl: Wszystkie kontrole, naprawy i koszty zostają w historii maszyny.
+nl: Elke controle, reparatie en kostenpost komt in de machinehistorie.
+
+# span.mod-link__text
+en: Engine hours from GPS keep recurring service on schedule.
+pl: Motogodziny z GPS pilnują terminów serwisów okresowych.
+nl: Draaiuren via GPS houden het periodiek onderhoud op schema.
+
+# p
+en: Checklists, the service calendar, repair protocols and the mechanic app come with Complete. Service reminders, fault reporting and the repair history are already in Essential, and supervisor approval starts with&nbsp;Connected.
+pl: Checklisty, kalendarz serwisu, protokoły napraw i aplikacja mechanika są w planie Complete. Przypomnienia serwisowe, zgłaszanie awarii i historia napraw są już w Essential, a akceptacja przełożonego – od&nbsp;Connected.
+nl: Checklists, de servicekalender, werkbonnen en de monteursapp zitten in Complete. Serviceherinneringen, storingsmeldingen en de reparatiehistorie zitten al in Essential, en goedkeuring door een leidinggevende komt erbij vanaf&nbsp;Connected.
+
