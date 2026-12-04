@@ -274,7 +274,8 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 ## Client offers (offer/, since 23 Nov 2026)
 
 - **What:** one page per client offer, `offer/<slug>/index.html` → `https://eqrento.com/offer/<slug>/` (first one:
-  `offer/bilift-7k2m9/`; Toolmex Truck `offer/toolmex-eheq6/` since 2 Dec 2026). One HTML file with its own script and the screenshots inside it, **in the site's look**
+  `offer/bilift-7k2m9/`; Toolmex Truck `offer/toolmex-eheq6/` since 2 Dec 2026; Podesty Rentals `offer/podesty-oinfj/`,
+  in Polish, English and Latvian, since 4 Dec 2026). One HTML file with its own script and the screenshots inside it, **in the site's look**
   (Łukasz, 23 Nov 2026): it loads the site's `assets/css/style.css` (`../../assets/…`, so an offer must sit exactly two
   folders deep) and uses its classes – `.btn`, `.kicker`, `.section-head`, `.h2`, `.lead`, `.icon-box`, `.billing`,
   `.faq__grid` with `.qa__icon`, `.footer` with `.glow--footer`, `.footer__brand`, `.footer__col`, `.footer__bottom`,
@@ -285,7 +286,13 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Published offers do not change by themselves:** a new look of an offer that is already on eqrento.com goes live
   only with Łukasz's OK, like any page (the BiLift offer in the site's look has been live since 23 Nov 2026). A new
   offer is the same: on main it is only in the github.io preview until he says „publikuj” (Toolmex Truck: preview
-  2 Dec, live since 3 Dec 2026).
+  2 Dec, live since 3 Dec 2026; Podesty Rentals: preview since 4 Dec 2026).
+- **Offers in several languages** (first: Podesty Rentals, PL/EN/LV): `<html lang="pl" data-langs="pl en lv">`, the
+  first language is the default. A short script in `<head>` picks the language before the page shows: `?lang=en` in
+  the link, else the browser's language, else the default. The password screen and the offer's top bar have a PL/EN/LV
+  switch; a switch keeps the reader's place, calculator values, open question and price option, and writes `?lang=…`
+  into the address (nothing is stored in the browser). Each language is a `<template id="of-tpl-…">` inside the
+  ciphertext. Single-language offers work as before.
 - **This repository is public, so an offer goes in encrypted only.** Everything but the password screen is AES-256
   ciphertext; the browser decrypts it with the password the client got by e-mail (PBKDF2-SHA256, 600,000 iterations).
   The plain source and the tool that encrypts it are kept outside the repository (`../oferty/`, with a README).
@@ -297,7 +304,10 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   the same `VERSION` as main.js (3). Its events (`offer_opened`, `offer_return`, `offer_view_pricing`, …) wait until
   the container loads and go to `dataLayer` as `{event, offer, offer_id, offer_detail}` (`offer_id` = `offer`, added
   2 Dec 2026; offers built before that send only `offer`); the container needs a GA4 event tag for them. The offer is readable without consent: the notice appears only after the offer opens, and “Ustawienia cookies”
-  in its footer reopens it.
+  in its footer reopens it. In an offer with several languages the notice and that button follow the chosen language,
+  `offer_opened` / `offer_return` carry the language in `offer_detail`, a switch sends `offer_lang_<language>`, and the
+  buttons of the closing card send the same names in every language (`offer_cta_umówmy_spotkanie`, `offer_cta_zapytaj`,
+  `offer_cta_zadzwoń`, from their `data-cta`).
 
 ## Things worth knowing
 
