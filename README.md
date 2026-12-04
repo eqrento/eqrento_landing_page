@@ -290,7 +290,8 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   flag and two-letter code of the current language (`assets/icons/flags/`; until the second round three buttons side
   by side, as in the Podesty Rentals offer). A browser set to Polish opens the Polish site, Dutch → the Dutch site, any
   other language → English.
-- **Second round (4 Dec 2026, preview first, live after his „publikuj”):** no „WMS” on any page in any language
+- **Second round (4 Dec 2026; main 64fc1ca, live the same day after his „Tak, publikuj”: publish 847a2da = the live
+  0de5ca1 + 64fc1ca without the case study, main merge 14e5550; all 39 live pages checked byte for byte):** no „WMS” on any page in any language
   (“Warehouse” / „Magazyn” / „Magazijn”), “Request a pilot” (was “Order a pilot”), the footer line “Crafted with grit
   in Poland …” stays English in every language, the FAQ tiles have an 8px gap as in the offers, the language drop-down,
   “Compare plans and features” fits 360px phones, and the pictures of the home page's feature tabs show in Polish and
