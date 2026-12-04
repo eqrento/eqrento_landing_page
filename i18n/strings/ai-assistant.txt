@@ -1,0 +1,188 @@
+# EQrento translations – ai-assistant.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: AI Assistant – Ask Your Rental Data in Plain Language | EQrento
+pl: Asystent AI – pytaj o dane wypożyczalni zwykłym językiem | EQrento
+nl: AI-assistent – bevraag je verhuurgegevens in gewone taal | EQrento
+
+# meta[content=description]
+en: Ask about your fleet, customers, invoices and service in plain language and get a table or a chart in seconds, with the source shown. A paid add-on in every EQrento plan.
+pl: Pytaj zwykłym językiem o flotę, klientów, faktury i serwis, a w kilka sekund dostaniesz tabelę lub wykres ze wskazaniem źródła. Płatny dodatek w każdym planie EQrento.
+nl: Stel in gewone taal vragen over je vloot, klanten, facturen en service en krijg binnen enkele seconden een tabel of grafiek, met de bron erbij. Een betaalde add-on in elk EQrento-pakket.
+
+# p.kicker
+en: Key features · AI Assistant
+pl: Funkcje · Asystent AI
+nl: Functies · AI-assistent
+
+# h1.h2
+en: Ask in plain language. <br>Get a table or a chart in&nbsp;seconds.
+pl: Zapytaj zwykłym językiem. <br>Tabela lub wykres w kilka&nbsp;sekund.
+nl: Vraag het in gewone taal. <br>Binnen seconden een tabel of&nbsp;grafiek.
+
+# p.lead
+en: Which machines sat idle? Who owes you money? How much did each branch earn? The AI Assistant answers from your current EQrento data and shows where the numbers came&nbsp;from.
+pl: Które maszyny stały bez wynajmu? Kto jest Ci winien pieniądze? Ile zarobił każdy oddział? Asystent AI odpowiada na podstawie aktualnych danych z Twojego EQrento i pokazuje, skąd pochodzą&nbsp;liczby.
+nl: Welke machines stonden stil? Wie is je nog geld schuldig? Hoeveel heeft elke vestiging verdiend? De AI-assistent antwoordt op basis van je actuele EQrento-gegevens en laat zien waar de cijfers vandaan&nbsp;komen.
+
+# p.mod-hero__plan
+en: A paid add-on in every plan
+pl: Płatny dodatek w każdym planie
+nl: Betaalde add-on in elk pakket
+
+# img[alt]
+en: The AI Assistant in EQrento: a question box under “What would you like to ask?” and suggested questions about the fleet and finance
+pl: Asystent AI w EQrento: pole na pytanie pod nagłówkiem „O co chcesz zapytać?” i podpowiedzi pytań o flotę i finanse
+nl: De AI-assistent in EQrento: een vraagveld onder “Wat wil je vragen?” en voorgestelde vragen over de vloot en financiën
+
+# h3
+en: Ask the way you talk
+pl: Pytaj tak, jak mówisz
+nl: Vraag het zoals je praat
+
+# p
+en: Type a question as you would ask a colleague&nbsp;– about your fleet, customers, contracts, invoices, service or sales. No reports to build or&nbsp;browse.
+pl: Wpisz pytanie tak, jak pytasz kolegę z pracy&nbsp;– o flotę, klientów, umowy, faktury, serwis czy sprzedaż. Żadnych raportów do budowania ani&nbsp;przeglądania.
+nl: Typ een vraag zoals je die aan een collega zou stellen&nbsp;– over je vloot, klanten, contracten, facturen, service of verkoop. Geen rapporten bouwen of&nbsp;doorzoeken.
+
+# h3
+en: Answers as a table or a chart
+pl: Odpowiedzi w tabeli lub na wykresie
+nl: Antwoorden als tabel of grafiek
+
+# p
+en: You get a table or an area, bar, line or pie chart&nbsp;– in seconds, from the data your company has in EQrento right&nbsp;now.
+pl: Dostajesz tabelę albo wykres obszarowy, słupkowy, liniowy lub kołowy&nbsp;– w kilka sekund, z danych, które Twoja firma ma w EQrento w tej&nbsp;chwili.
+nl: Je krijgt een tabel of een vlak-, staaf-, lijn- of cirkeldiagram&nbsp;– binnen seconden, op basis van de gegevens die je bedrijf nu in EQrento&nbsp;heeft.
+
+# h3
+en: Numbers you can check
+pl: Liczby, które możesz sprawdzić
+nl: Cijfers die je kunt controleren
+
+# p
+en: Every answer describes the assumptions it made and the data it used, so you know exactly what you are looking&nbsp;at.
+pl: Każda odpowiedź opisuje przyjęte założenia i użyte dane, więc dokładnie wiesz, na co&nbsp;patrzysz.
+nl: Bij elk antwoord staan de aannames en de gebruikte gegevens, zodat je precies weet waar je naar&nbsp;kijkt.
+
+# h3
+en: Keep it, print it, share it
+pl: Zapisz, wydrukuj, udostępnij
+nl: Bewaar, print en deel
+
+# p
+en: Download any answer as CSV or PDF, print it, or save it as a report. The chat history stays, so you can pick up where you left&nbsp;off.
+pl: Pobierz dowolną odpowiedź jako CSV lub PDF, wydrukuj ją albo zapisz jako raport. Historia rozmów zostaje, więc zawsze możesz wrócić do przerwanego&nbsp;wątku.
+nl: Download elk antwoord als CSV of PDF, print het of sla het op als rapport. De chatgeschiedenis blijft bewaard, dus je gaat verder waar je gebleven&nbsp;was.
+
+# p.lead
+en: Everything the AI Assistant does. It is a paid <span class="nowrap">add-on</span>, available in every&nbsp;plan.
+pl: Wszystko, co potrafi Asystent AI. To płatny dodatek, dostępny w każdym&nbsp;planie.
+nl: Alles wat de AI-assistent kan. Het is een betaalde <span class="nowrap">add-on</span>, beschikbaar in elk&nbsp;pakket.
+
+# h3
+en: Questions
+pl: Pytania
+nl: Vragen
+
+# li
+en: Questions in plain language about your fleet, customers, contracts, invoices, service and sales
+pl: Pytania zwykłym językiem o flotę, klientów, umowy, faktury, serwis i sprzedaż
+nl: Vragen in gewone taal over je vloot, klanten, contracten, facturen, service en verkoop
+
+# li
+en: <span class="nowrap">Ready-made</span> question suggestions by area: fleet, finance, receivables, service and sales
+pl: Gotowe podpowiedzi pytań według obszarów: flota, finanse, należności, serwis i sprzedaż
+nl: <span class="nowrap">Kant-en-klare</span> vraagsuggesties per thema: vloot, financiën, debiteuren, service en verkoop
+
+# li
+en: Answers based on your company’s current data in EQrento
+pl: Odpowiedzi na podstawie aktualnych danych Twojej firmy w EQrento
+nl: Antwoorden op basis van de actuele gegevens van je bedrijf in EQrento
+
+# h3
+en: Answers
+pl: Odpowiedzi
+nl: Antwoorden
+
+# li
+en: A table or a chart: area, bar, line or pie
+pl: Tabela lub wykres: obszarowy, słupkowy, liniowy lub kołowy
+nl: Een tabel of grafiek: vlak-, staaf-, lijn- of cirkeldiagram
+
+# li
+en: A description of the assumptions made and the source of the data
+pl: Opis przyjętych założeń i źródła danych
+nl: Een toelichting op de aannames en de bron van de gegevens
+
+# li
+en: CSV download, print and PDF for every answer
+pl: Pobranie CSV, wydruk i PDF każdej odpowiedzi
+nl: CSV-download, afdrukken en PDF voor elk antwoord
+
+# li
+en: Answers saved as reports (the Reports tab)
+pl: Odpowiedzi zapisywane jako raporty (zakładka Raporty)
+nl: Antwoorden opgeslagen als rapport (tabblad Rapporten)
+
+# li
+en: Chat history
+pl: Historia rozmów
+nl: Chatgeschiedenis
+
+# h3
+en: Questions you can ask
+pl: Przykładowe pytania
+nl: Vragen die je kunt stellen
+
+# li
+en: “How much have we earned this month, including rentals not yet invoiced?”
+pl: „Ile zarobiliśmy w tym miesiącu, licząc też wynajmy jeszcze bez faktury?”
+nl: “Hoeveel hebben we deze maand verdiend, inclusief verhuur die nog niet gefactureerd is?”
+
+# li
+en: “Which machines sat idle the longest in Q3?”
+pl: „Które maszyny w Q3 najdłużej stały bez wynajmu?”
+nl: “Welke machines stonden in Q3 het langst stil?”
+
+# li
+en: “Rental revenue by branch this year”
+pl: „Przychody z wynajmu w tym roku według oddziałów”
+nl: “Verhuuromzet per vestiging dit jaar”
+
+# li
+en: “Which customers have invoices more than 30 days overdue?”
+pl: „Którzy klienci mają faktury zaległe ponad 30 dni?”
+nl: “Welke klanten zijn meer dan 30 dagen te laat met betalen?”
+
+# li
+en: “Which driver completed the most deliveries last month?”
+pl: „Który kierowca wykonał najwięcej dostaw w zeszłym miesiącu?”
+nl: “Welke chauffeur heeft vorige maand de meeste leveringen gedaan?”
+
+# span.mod-link__text
+en: Availability, idle time and what each machine earns.
+pl: Dostępność, czas bez wynajmu i przychód z każdej maszyny.
+nl: Beschikbaarheid, benutting en wat elke machine opbrengt.
+
+# span.mod-link__text
+en: Revenue, receivables and overdue invoices.
+pl: Przychody, należności i zaległe faktury.
+nl: Omzet, debiteuren en achterstallige facturen.
+
+# span.mod-link__text
+en: Repairs, downtime and service costs.
+pl: Naprawy, przestoje i koszty serwisu.
+nl: Reparaties, stilstand en servicekosten.
+
+# h2.h2
+en: A paid <span class="nowrap">add-on</span> in every plan
+pl: Płatny dodatek w każdym planie
+nl: Een betaalde <span class="nowrap">add-on</span> in elk pakket
+
+# p
+en: The AI Assistant can be added to Essential, Complete, Connected and Enterprise. Book a demo to see it answer questions about a fleet like yours and to get the price of the&nbsp;<span class="nowrap">add-on</span>.
+pl: Asystenta AI możesz dodać do planów Essential, Complete, Connected i Enterprise. Umów demo, aby zobaczyć, jak odpowiada na pytania o flotę podobną do Twojej, i poznać cenę&nbsp;dodatku.
+nl: De AI-assistent kun je toevoegen aan Essential, Complete, Connected en Enterprise. Plan een demo: je ziet hoe hij vragen beantwoordt over een vloot zoals de jouwe, en je hoort de prijs van de&nbsp;<span class="nowrap">add-on</span>.
+

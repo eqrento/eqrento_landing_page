@@ -156,11 +156,37 @@ else
   fi
 fi
 
+# ---------- The language versions ----------
+# pl/ and nl/ (Łukasz, 4 Dec 2026) are generated from the English pages by i18n/build.pl (i18n/README.md): every marked
+# price there (data-price, data-price-quote, and the data-yearly / data-monthly amounts pricing.js shows) must be the
+# same amount as in the English page, only written the local way (199 € in Polish, €199 in Dutch): the digits are compared.
+for f in pl/*.html nl/*.html; do
+  [ -f "$f" ] || continue
+  en=${f#*/}
+  [ -f "$en" ] || continue
+  differ=$(perl -e '
+    sub prices {
+      open my $h, "<:raw", $_[0] or return "";
+      local $/; my $s = <$h>; $s =~ s/<!--.*?-->//gs;
+      my @p;
+      while ($s =~ /<[^>]*?\sdata-price(?:-quote)?="([^"]+)"([^>]*)>([^<]*)/g) {
+        my ($k, $at, $t) = ($1, $2, $3);
+        $t =~ s/\D//g; push @p, "$k:$t";
+        while ($at =~ /data-(yearly|monthly)="([^"]*)"/g) { my ($w, $v) = ($1, $2); $v =~ s/\D//g; push @p, "$k.$w:$v" }
+      }
+      return join " ", @p;
+    }
+    my ($a, $b) = map { prices($_) } @ARGV;
+    print "$b (English page: $a)" if $a ne $b;' "$en" "$f")
+  [ -z "$differ" ] || bad "$f: its prices differ from $en – run perl i18n/build.pl: $differ"
+done
+
 # ---------- The currency ----------
 # The site's prices are in euros (Łukasz, 24 Nov 2026: „zmień walutę z dolarów na euro”). A dollar amount ($199, $ 199,
-# US$) or "USD" left in a page of the site stops the check; HTML comments are left out (they may tell the history).
-# Client offers (offer/<slug>/index.html) are not checked: each offer's currency is agreed with the client.
-for f in *.html; do
+# US$) or "USD" left in a page of the site (also pl/ and nl/) stops the check; HTML comments are left out (they may tell
+# the history). Client offers (offer/<slug>/index.html) are not checked: each offer's currency is agreed with the client.
+for f in *.html pl/*.html nl/*.html; do
+  [ -f "$f" ] || continue
   left=$(perl -0ne 's/<!--.*?-->//gs; my @m = /US\$|\$\s?\d[\d,.]*|\bUSD\b/g; print join(" ", @m)' "$f")
   [ -z "$left" ] || bad "$f: dollar amounts or USD left ($left) – the site's prices are in euros (€)"
 done

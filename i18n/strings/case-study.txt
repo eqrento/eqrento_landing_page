@@ -1,0 +1,659 @@
+# EQrento translations – case-study.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Case Study: BAC Polska – GPS Hours Checked Against Every Rental Contract | EQrento
+pl: Case study: BAC Polska – godziny pracy z GPS porównywane z każdą umową najmu | EQrento
+nl: Klantcase: BAC Polska – GPS-uren getoetst aan elk huurcontract | EQrento
+
+# meta[content=description]
+en: How BAC Polska uses EQrento to compare GPS engine hours with every rental contract – and decides what to bill.
+pl: Jak BAC Polska porównuje w EQrento motogodziny zarejestrowane przez GPS z każdą umową najmu – i decyduje, co zafakturować.
+nl: Hoe BAC Polska in EQrento de draaiuren uit de GPS vergelijkt met elk huurcontract – en beslist wat er gefactureerd wordt.
+
+# p.kicker
+en: Case study · GPS vs&nbsp;contract
+pl: Case study · GPS kontra&nbsp;umowa
+nl: Klantcase · GPS vs&nbsp;contract
+
+# h1.case-hero__title
+en: Every hour on site, <em>seen.</em> Every invoice, their&nbsp;call.
+pl: Każda godzina na budowie – <em>widoczna.</em> Każda faktura – ich&nbsp;decyzja.
+nl: Elk uur op de bouw <em>in beeld.</em> Over elke factuur beslissen&nbsp;zij.
+
+# p.lead
+en: BAC Polska runs its entire rental business in EQrento, from offer and transport to service, warehouse and invoicing. GPS engine hours are checked against every contract; the office decides what to&nbsp;bill.
+pl: BAC Polska prowadzi w EQrento cały wynajem: od oferty i transportu po serwis, magazyn i fakturowanie. Motogodziny z GPS są porównywane z każdą umową, a o tym, co trafi na fakturę, decyduje&nbsp;biuro.
+nl: BAC Polska regelt de hele verhuur in EQrento, van offerte en transport tot service, magazijn en facturatie. De GPS-draaiuren worden aan elk contract getoetst; de binnendienst beslist wat er gefactureerd&nbsp;wordt.
+
+# span
+en: Get a free hours audit
+pl: Zamów bezpłatny audyt
+nl: Vraag gratis urenaudit aan
+
+# a.btn
+en: Read the story
+pl: Przeczytaj historię
+nl: Lees het verhaal
+
+# aside[aria-label]
+en: About BAC Polska
+pl: O firmie BAC Polska
+nl: Over BAC Polska
+
+# span
+en: Mobile work platforms rental · Poland
+pl: Wynajem podestów ruchomych · Polska
+nl: Hoogwerkerverhuur · Polen
+
+# dt
+en: On EQrento since
+pl: Z EQrento od
+nl: Klant sinds
+
+# dt
+en: Modules
+pl: Moduły
+nl: Modules
+
+# dd
+en: All of them
+pl: Wszystkie
+nl: Allemaal
+
+# dt
+en: Workflow
+pl: Proces
+nl: Workflow
+
+# dd
+en: Offer → Invoice
+pl: Oferta → Faktura
+nl: Offerte → Factuur
+
+# dd
+en: Teltonika · Zoomlion
+pl: =
+nl: =
+
+# img[alt]
+en: BAC Polska’s Zoomlion boom lift in the yard
+pl: Podnośnik koszowy Zoomlion na placu firmy BAC Polska
+nl: Zoomlion-hoogwerker op het bedrijfsterrein van BAC Polska
+
+# div[aria-label]
+en: Illustrative example: a boom lift on contract #2481 flagged for 5.4 hours of Saturday work, waiting for the office to decide
+pl: Przykład poglądowy: dla podnośnika koszowego z umowy #2481 wykryto 5,4 godziny pracy w sobotę; sprawa czeka na decyzję biura
+nl: Illustratief voorbeeld: bij een hoogwerker op contract #2481 is 5,4 uur werk op zaterdag gesignaleerd; de binnendienst moet nog beslissen
+
+# b
+en: Boom lift · contract #2481
+pl: Podnośnik · umowa #2481
+nl: Hoogwerker · contract #2481
+
+# span.case-tag
+en: Flagged
+pl: Alert
+nl: Let op
+
+# small
+en: Contract: <span class="nowrap">Mon-Fri</span>, 8&nbsp;hrs/day
+pl: Umowa: <span class="nowrap">pon.–pt.</span>, 8&nbsp;h dziennie
+nl: Contract: <span class="nowrap">ma–vr</span>, 8&nbsp;uur/dag
+
+# small.is-over
+en: Sat · 5.4&nbsp;hrs
+pl: Sob. · 5,4&nbsp;h
+nl: Za · 5,4&nbsp;uur
+
+# small
+en: Example&nbsp;– illustrative data
+pl: Przykład&nbsp;– dane poglądowe
+nl: Fictief voorbeeld
+
+# span.case-tag
+en: Office review
+pl: Do decyzji
+nl: Ter beoordeling
+
+# h2.sr-only
+en: Results at BAC Polska
+pl: Wyniki w firmie BAC Polska
+nl: Resultaten bij BAC Polska
+
+# b.case-stat__num
+en: 1 in&nbsp;5
+pl: 1 na&nbsp;5
+nl: 1 op&nbsp;5
+
+# span.case-stat__pct
+en: 19.1% of machines
+pl: 19,1% maszyn
+nl: 19,1% van de machines
+
+# span.case-stat__text
+en: worked on days outside the contract: weekends or public&nbsp;holidays
+pl: pracowało w dni nieobjęte umową: w weekendy lub&nbsp;święta
+nl: werkten op dagen buiten het contract: in het weekend of op&nbsp;feestdagen
+
+# b.case-stat__num
+en: 1 in&nbsp;9
+pl: 1 na&nbsp;9
+nl: 1 op&nbsp;9
+
+# span.case-stat__pct
+en: 11.2% of machines
+pl: 11,2% maszyn
+nl: 11,2% van de machines
+
+# span.case-stat__text
+en: worked beyond the agreed daily limit, e.g. more than 10&nbsp;hours a&nbsp;day
+pl: pracowało ponad uzgodniony limit dzienny, np. dłużej niż 10&nbsp;godzin na&nbsp;dobę
+nl: werkten langer dan de afgesproken daglimiet, bijv. meer dan 10&nbsp;uur per&nbsp;dag
+
+# b.case-stat__num
+en: 1 in&nbsp;23
+pl: 1 na&nbsp;23
+nl: 1 op&nbsp;23
+
+# span.case-stat__pct
+en: 4.3% of machines
+pl: 4,3% maszyn
+nl: 4,3% van de machines
+
+# span.case-stat__text
+en: kept working after the customer reported it ready for pickup. Reported on Friday, collected on Monday, busy all&nbsp;weekend.
+pl: pracowało dalej, choć klient zgłosił je już do odbioru. Zgłoszenie w piątek, odbiór w poniedziałek, a przez cały weekend maszyna w pracy.
+nl: bleven werken nadat de klant ze al had afgemeld. Vrijdag afgemeld, maandag opgehaald, het hele weekend in&nbsp;bedrijf.
+
+# span.case-stat__pct
+en: no manual checks
+pl: bez ręcznej kontroli
+nl: geen handmatige controle
+
+# span.case-stat__text
+en: of GPS-equipped rentals compared with the contract automatically, every billing&nbsp;period
+pl: wynajmów maszyn z GPS automatycznie porównywanych z umową w każdym okresie&nbsp;rozliczeniowym
+nl: van de verhuurde machines met GPS elke factuurperiode automatisch getoetst aan het&nbsp;contract
+
+# p.case-note
+en: BAC Polska, last 12 months. Measured per machine per invoice. Up to 30 minutes a day is ignored automatically, so loading and transport don’t count. These are flagged cases; BAC’s office decides case by case what is&nbsp;billed.
+pl: BAC Polska, ostatnie 12 miesięcy. Pomiar osobno dla każdej maszyny i każdej faktury. Do 30 minut dziennie system automatycznie pomija, więc załadunek i transport się nie liczą. To przypadki oznaczone przez system; biuro BAC każdorazowo decyduje, co&nbsp;zafakturować.
+nl: BAC Polska, afgelopen 12 maanden. Gemeten per machine per factuur. Tot 30 minuten per dag negeert het systeem automatisch, zodat laden en transport niet meetellen. Dit zijn gesignaleerde gevallen; de binnendienst van BAC beslist per geval wat er gefactureerd&nbsp;wordt.
+
+# section[aria-label]
+en: The story
+pl: Historia
+nl: Het verhaal
+
+# nav[aria-label]
+en: Chapters
+pl: Rozdziały
+nl: Hoofdstukken
+
+# a
+en: The challenge
+pl: Wyzwanie
+nl: De uitdaging
+
+# a
+en: Control, not autopilot
+pl: Kontrola, nie autopilot
+nl: Controle, geen automatische piloot
+
+# a
+en: One system, every stage
+pl: Jeden system, każdy etap
+nl: Eén systeem, elke stap
+
+# a
+en: What changed
+pl: Co się zmieniło
+nl: Wat er veranderd is
+
+# h2.case-chapter__title
+en: Machines don’t stop working at 5&nbsp;pm on&nbsp;Friday.
+note: numbers checked (5 pm = 17:00 / 5 uur)
+pl: Maszyny nie kończą pracy w piątek o 17:00.
+nl: Machines stoppen niet op vrijdag om 5&nbsp;uur.
+
+# p
+en: A rental contract says five days, eight hours a day. What actually happens on site is another story: a Saturday shift to catch up, a second crew in the evening, a machine kept running “just for an&nbsp;hour”.
+pl: Umowa najmu przewiduje pięć dni po osiem godzin. Na budowie bywa jednak różnie: sobotnia zmiana, żeby nadrobić zaległości, druga ekipa wieczorem, maszyna pracująca „jeszcze tylko&nbsp;godzinkę”.
+nl: In het huurcontract staat: vijf dagen, acht uur per dag. Wat er op de bouw echt gebeurt, is een ander verhaal: een zaterdagdienst om achterstand in te halen, een tweede ploeg ’s avonds, een machine die blijft draaien, “nog even een&nbsp;uurtje”.
+
+# p
+en: Before EQrento, BAC Polska worked across several separate systems. Telemetry data lived in one place, contracts in another, and someone had to compare them by hand. Extra hours were noticed by chance, if at&nbsp;all.
+pl: Przed EQrento BAC Polska korzystała z kilku osobnych systemów. Dane telemetryczne były w jednym miejscu, umowy w drugim, a ktoś musiał porównywać je ręcznie. Nadgodziny wychodziły na jaw przypadkiem – o ile w ogóle.
+nl: Vóór EQrento werkte BAC Polska met verschillende losse systemen. De telemetriegegevens stonden op de ene plek, de contracten op een andere, en iemand moest ze handmatig naast elkaar leggen. Overuren vielen bij toeval op – als ze al&nbsp;opvielen.
+
+# h2.case-chapter__title
+en: GPS hours checked against every contract, automatically.
+pl: Godziny pracy z GPS porównywane z każdą umową – automatycznie.
+nl: GPS-uren automatisch getoetst aan elk contract.
+
+# b
+en: GPS logs engine hours
+pl: GPS rejestruje motogodziny
+nl: GPS registreert draaiuren
+
+# span.case-flow__text
+en: Telematics on every machine reports when it actually&nbsp;works.
+pl: Telematyka pokazuje, kiedy każda maszyna faktycznie&nbsp;pracuje.
+nl: Telematica op elke machine meldt wanneer die echt&nbsp;draait.
+
+# b
+en: Compared with the contract
+pl: Porównanie z umową
+nl: Getoetst aan het contract
+
+# span.case-flow__text
+en: Agreed days, daily hour limit, rental&nbsp;period.
+pl: Uzgodnione dni, dzienny limit godzin, okres&nbsp;najmu.
+nl: Afgesproken dagen, urenlimiet per dag, huurperiode.
+
+# b
+en: Every overuse flagged
+pl: Każda nadgodzina wychwycona
+nl: Elke overschrijding gesignaleerd
+
+# span.case-flow__text
+en: Weekends, extra hours. Under 30&nbsp;min/day is&nbsp;ignored.
+pl: Weekendy, nadgodziny. Do 30&nbsp;min dziennie system&nbsp;pomija.
+nl: Weekenden, overuren. Minder dan 30&nbsp;min/dag telt niet&nbsp;mee.
+
+# b
+en: Office decides
+pl: Biuro decyduje
+nl: Binnendienst beslist
+
+# span.case-flow__text
+en: Bill it, waive it, or bring it up with the&nbsp;customer.
+pl: Doliczyć, odpuścić albo porozmawiać z klientem.
+nl: Factureren, kwijtschelden of met de klant&nbsp;bespreken.
+
+# div[aria-label]
+en: Illustrative EQrento screen: three rentals flagged for work outside the contract, two waiting for the office to bill or waive the hours, one already billed
+pl: Poglądowy ekran EQrento: trzy wynajmy z wykrytą pracą poza umową; dwa czekają na decyzję biura (doliczyć czy odpuścić godziny), jeden jest już zafakturowany
+nl: Illustratief EQrento-scherm: drie machines met gesignaleerd werk buiten het contract; bij twee moet de binnendienst nog beslissen of de uren gefactureerd of kwijtgescholden worden, één is al gefactureerd
+
+# p.case-ui__title
+en: EQrento · GPS vs contract · flagged for review
+pl: EQrento · GPS a umowa · do weryfikacji
+nl: EQrento · GPS vs contract · ter beoordeling
+
+# span
+en: Detected
+pl: Wykryto
+nl: Afwijking
+
+# span
+en: Over
+pl: Nadmiar
+nl: Extra
+
+# span
+en: Decision
+pl: Decyzja
+nl: Factureren?
+
+# span.case-ui__machine
+en: Boom lift 14&nbsp;m
+pl: Podnośnik koszowy 14&nbsp;m
+nl: Hoogwerker 14&nbsp;m
+
+# span.case-ui__detected
+en: Sat, weekend
+pl: Sob., weekend
+nl: Za, weekend
+
+# span.case-ui__over
+en: 5.4&nbsp;h
+pl: 5,4&nbsp;h
+nl: 5,4&nbsp;uur
+
+# span.case-ui__btn
+en: Bill
+pl: Dolicz
+nl: Ja
+
+# span.case-ui__btn
+en: Waive
+pl: Odpuść
+nl: Nee
+
+# span.case-ui__machine
+en: Telehandler 14&nbsp;m
+pl: Ładowarka teleskopowa 14&nbsp;m
+nl: Verreiker 14&nbsp;m
+
+# span.case-ui__detected
+en: Over daily limit
+pl: Ponad limit dzienny
+nl: Boven daglimiet
+
+# span.case-ui__over
+en: 2.1&nbsp;h
+pl: 2,1&nbsp;h
+nl: 2,1&nbsp;uur
+
+# span.case-ui__machine
+en: Boom lift 16&nbsp;m
+pl: Podnośnik koszowy 16&nbsp;m
+nl: Hoogwerker 16&nbsp;m
+
+# span.case-ui__detected
+en: Sun, weekend
+pl: Niedz., weekend
+nl: Zo, weekend
+
+# span.case-ui__over
+en: 3.0&nbsp;h
+pl: 3,0&nbsp;h
+nl: 3,0&nbsp;uur
+
+# span.case-tag
+en: Billed
+pl: Doliczono
+nl: Gefactureerd
+
+# p.case-ui__note
+en: Illustrative example&nbsp;– not BAC customer data.
+pl: Przykład poglądowy&nbsp;– to nie są dane klientów BAC.
+nl: Illustratief voorbeeld&nbsp;– geen klantgegevens van BAC.
+
+# h2.case-chapter__title
+en: Nothing lands on an invoice without a human decision.
+pl: Nic nie trafia na fakturę bez decyzji człowieka.
+nl: Niets komt op de factuur zonder dat een mens erover&nbsp;beslist.
+
+# p
+en: EQrento doesn’t add charges by itself. BAC’s office sees every flagged case and decides. A loyal customer running two hours over? Maybe let it go. A machine working every Saturday on a weekday contract? That’s a conversation, and now there’s data behind&nbsp;it.
+pl: EQrento nie dolicza opłat na własną rękę. Biuro BAC widzi każdy oznaczony przypadek i decyduje. Stały klient przekroczył limit o dwie godziny? Może warto odpuścić. Maszyna pracuje w każdą sobotę, choć umowa obejmuje tylko dni robocze? To temat do rozmowy, którą teraz można prowadzić z danymi w ręku.
+nl: EQrento brengt niets uit zichzelf in rekening. De binnendienst van BAC ziet elk gesignaleerd geval en beslist. Een trouwe klant die twee uur over de limiet gaat? Misschien door de vingers zien. Een machine die elke zaterdag draait, terwijl het contract alleen doordeweeks is? Dat is een gesprek waard, en nu liggen de cijfers op&nbsp;tafel.
+
+# li
+en: Full visibility of work outside the contract, per machine and per customer
+pl: Pełny wgląd w pracę poza umową, w podziale na maszyny i klientów
+nl: Volledig zicht op werk buiten het contract, per machine en per klant
+
+# li
+en: <span class="nowrap">Built-in</span> <span class="nowrap">30-minute</span> daily tolerance, so loading and transport never trigger a&nbsp;flag
+pl: Wbudowana tolerancja 30 minut dziennie, więc załadunek i transport nigdy nie wywołują&nbsp;alertu
+nl: Ingebouwde tolerantie van 30 minuten per dag, zodat laden en transport nooit tot een melding&nbsp;leiden
+
+# li
+en: Hard numbers for customer conversations, even when the hours aren’t billed
+pl: Twarde dane do rozmów z klientami, nawet gdy godziny nie trafiają na fakturę
+nl: Harde cijfers voor gesprekken met klanten, ook als de uren niet gefactureerd worden
+
+# img[alt]
+en: A BAC Polska scissor lift loaded on a trailer for transport
+pl: Podnośnik nożycowy BAC Polska załadowany na przyczepę do transportu
+nl: Schaarhoogwerker van BAC Polska op een aanhanger, klaar voor transport
+
+# figcaption
+en: On the way to the next job: transport is planned and tracked in&nbsp;EQrento.
+pl: W drodze na kolejne zlecenie: transport jest planowany i śledzony w EQrento.
+nl: Onderweg naar de volgende klus: het transport wordt gepland en gevolgd in&nbsp;EQrento.
+
+# h2.case-chapter__title
+en: No paper, no retyping, no “who has the latest&nbsp;version?”
+pl: Bez papierów, bez przepisywania, bez „kto ma aktualną&nbsp;wersję?”
+nl: Geen papier, geen overtypen, geen “wie heeft de laatste&nbsp;versie?”
+
+# p
+en: BAC Polska uses every EQrento module. Each step hands its data to the next, so nothing is typed twice and nothing gets lost between&nbsp;departments.
+pl: BAC Polska korzysta ze wszystkich modułów EQrento. Każdy etap przekazuje dane do następnego, więc nic nie jest wpisywane dwa razy i nic nie ginie między&nbsp;działami.
+nl: BAC Polska gebruikt alle modules van EQrento. Elke stap geeft zijn gegevens door aan de volgende, dus niets wordt twee keer ingevoerd en niets raakt zoek tussen&nbsp;afdelingen.
+
+# ol[aria-label]
+en: The rental, step by step
+pl: Wynajem krok po kroku
+nl: De verhuur, stap voor stap
+
+# span
+en: GPS &amp; hours
+pl: GPS i godziny
+nl: GPS &amp; uren
+
+# span
+en: Return
+pl: Zwrot
+nl: Retour
+
+# ul[aria-label]
+en: Also in use
+pl: Także w użyciu
+nl: Ook in gebruik
+
+# span
+en: Service &amp; inspections
+pl: Serwis i przeglądy
+nl: Service &amp; keuringen
+
+# h2.case-chapter__title
+en: From paper and WhatsApp to one source of&nbsp;truth.
+pl: Od papieru i WhatsAppa do jednego źródła&nbsp;prawdy.
+nl: Van papier en WhatsApp naar één plek waar alles&nbsp;klopt.
+
+# h3
+en: Before
+pl: Wcześniej
+nl: Voorheen
+
+# li
+en: Everything on paper: contracts, notes, checklists
+pl: Wszystko na papierze: umowy, notatki, checklisty
+nl: Alles op papier: contracten, notities, checklists
+
+# li
+en: Handover and return photos scattered across WhatsApp
+pl: Zdjęcia z przekazań i zwrotów porozrzucane po WhatsAppie
+nl: Foto’s van overdrachten en retouren verspreid over WhatsApp
+
+# li
+en: Paper handover protocols
+pl: Papierowe protokoły przekazania
+nl: Papieren overdrachtsrapporten
+
+# li
+en: GPS hours compared with contracts by hand
+pl: Godziny z GPS ręcznie porównywane z umowami
+nl: GPS-uren handmatig vergeleken met contracten
+
+# li
+en: No automation between departments
+pl: Brak automatyzacji między działami
+nl: Geen automatisering tussen afdelingen
+
+# h3
+en: With EQrento
+pl: Z EQrento
+nl: Met EQrento
+
+# li
+en: Every rental in one system, from offer to invoice
+pl: Każdy wynajem w jednym systemie, od oferty po fakturę
+nl: Elke verhuur in één systeem, van offerte tot factuur
+
+# li
+en: Photos attached to each handover and return
+pl: Zdjęcia dołączone do każdego przekazania i zwrotu
+nl: Foto’s gekoppeld aan elke overdracht en retour
+
+# li
+en: Digital handover protocols
+pl: Cyfrowe protokoły przekazania
+nl: Digitale overdrachtsrapporten
+
+# li
+en: GPS hours checked against every contract automatically
+pl: Godziny z GPS automatycznie porównywane z każdą umową
+nl: GPS-uren automatisch getoetst aan elk contract
+
+# li
+en: Invoices calculated automatically and sent to the ERP on set&nbsp;days
+pl: Faktury wyliczane automatycznie i wysyłane do systemu ERP w ustalone&nbsp;dni
+nl: Facturen automatisch berekend en op vaste dagen naar het ERP-systeem gestuurd
+
+# p
+en: A typical case: the customer reports a machine ready for pickup on Friday. Logistics collects it on Monday. In between, GPS shows it working all weekend. Before, nobody would have known. Now the office sees it on the next invoice run and decides what to&nbsp;do.
+pl: Typowa sytuacja: klient w piątek zgłasza maszynę do odbioru. Logistyka odbiera ją w poniedziałek. W międzyczasie GPS pokazuje, że pracowała przez cały weekend. Wcześniej nikt by o tym nie wiedział. Teraz biuro widzi to przy najbliższym fakturowaniu i decyduje, co&nbsp;dalej.
+nl: Een typisch geval: de klant meldt een machine op vrijdag af. Logistiek haalt hem maandag op. Ondertussen laat de GPS zien dat hij het hele weekend heeft gedraaid. Vroeger had niemand dat geweten. Nu ziet de binnendienst het bij de volgende factuurronde en beslist wat er&nbsp;gebeurt.
+
+# section[aria-label]
+en: What the owner of BAC Polska says
+pl: Co mówi właściciel BAC Polska
+nl: Wat de eigenaar van BAC Polska zegt
+
+# img[alt]
+en: Gerben Slooijer, owner of BAC Polska, on a boom lift platform
+pl: Gerben Slooijer, właściciel BAC Polska, w koszu podnośnika
+nl: Gerben Slooijer, eigenaar van BAC Polska, in de werkbak van een hoogwerker
+
+# p
+en: “From the first offer to the final invoice, everything runs in one system. Fewer mistakes, no paperwork on the desks, and I can see what every machine is&nbsp;doing.”
+pl: „Od pierwszej oferty po ostatnią fakturę wszystko mamy w jednym systemie. Mniej pomyłek, zero papierów na biurkach, a do tego widzę, co robi każda&nbsp;maszyna.”
+nl: “Van de eerste offerte tot de laatste factuur draait alles in één systeem. Minder fouten, geen stapels papier op de bureaus, en ik zie precies wat elke machine&nbsp;doet.”
+
+# b
+en: Gerben Slooijer
+pl: =
+nl: =
+
+# span
+en: Owner, BAC Polska
+pl: Właściciel, BAC Polska
+nl: Eigenaar, BAC Polska
+
+# p.case-quote__note
+en: BAC Polska has been EQrento’s launch partner since day one and helped shape the&nbsp;product.
+pl: BAC Polska jest partnerem EQrento od pierwszego dnia i pomogła ukształtować&nbsp;produkt.
+nl: BAC Polska is sinds dag één partner van EQrento en heeft het product mee&nbsp;vormgegeven.
+
+# p.kicker
+en: From the rental desk
+pl: Z działu wynajmu
+nl: Van de verhuurbalie
+
+# h2.h2
+en: Beyond GPS: what the people using it every day&nbsp;say.
+pl: Nie tylko GPS: co mówią ci, którzy pracują w EQrento na co&nbsp;dzień.
+nl: Meer dan GPS: wat de mensen die er dagelijks mee werken&nbsp;zeggen.
+
+# p
+en: “The interface is simple and the whole workflow runs automatically, from contract to invoice. I move through every stage without thinking about where to click, and when we need help, support reacts&nbsp;fast.”
+pl: „System jest prosty w obsłudze, a cały proces, od umowy do faktury, działa automatycznie. Przechodzę przez kolejne etapy bez zastanawiania się, gdzie kliknąć, a kiedy potrzebujemy pomocy, wsparcie szybko&nbsp;reaguje.”
+nl: “Het systeem is eenvoudig en de hele workflow loopt automatisch, van contract tot factuur. Ik doorloop elke stap zonder na te hoeven denken waar ik moet klikken, en als we hulp nodig hebben, reageert de support&nbsp;snel.”
+
+# b
+en: Rafał Lenartowicz
+pl: =
+nl: =
+
+# small
+en: Rental Manager, BAC Polska
+pl: Kierownik wynajmu, BAC Polska
+nl: Verhuurmanager, BAC Polska
+
+# h3.case-card__title
+en: What the rental team values most
+pl: Co dział wynajmu ceni najbardziej
+nl: Wat het verhuurteam het meest waardeert
+
+# b
+en: Simple interface
+pl: Prosty interfejs
+nl: Eenvoudige interface
+
+# small
+en: Clear screens, easy to pick up
+pl: Przejrzyste ekrany, łatwe do opanowania
+nl: Overzichtelijke schermen, snel onder de knie
+
+# b
+en: Automated workflow
+pl: Automatyczny proces
+nl: Automatische workflow
+
+# small
+en: Offer → contract → handover → invoice
+pl: Oferta → umowa → przekazanie → faktura
+nl: Offerte → contract → overdracht → factuur
+
+# b
+en: Clear invoicing
+pl: Przejrzyste fakturowanie
+nl: Overzichtelijke facturatie
+
+# small
+en: Calculated automatically, sent to the ERP on set&nbsp;days
+pl: Wyliczane automatycznie, wysyłane do ERP w ustalone&nbsp;dni
+nl: Automatisch berekend, op vaste dagen naar het&nbsp;ERP
+
+# b
+en: Intuitive at every stage
+pl: Intuicyjny na każdym etapie
+nl: Intuïtief bij elke stap
+
+# small
+en: From booking to return
+pl: Od rezerwacji po zwrot
+nl: Van reservering tot retour
+
+# b
+en: Personal user profiles
+pl: Własne profile użytkowników
+nl: Profiel per gebruiker
+
+# small
+en: Each user tailors their own profile
+pl: Każdy użytkownik dostosowuje swój profil
+nl: Iedere gebruiker stelt het eigen profiel in
+
+# b
+en: Responsive support
+pl: Szybkie wsparcie
+nl: Snelle ondersteuning
+
+# small
+en: Critical issues within 2&nbsp;hours, smaller changes within&nbsp;days
+pl: Krytyczne zgłoszenia w ciągu 2&nbsp;godzin, mniejsze zmiany w ciągu kilku&nbsp;dni
+nl: Kritieke problemen binnen 2&nbsp;uur, kleinere wijzigingen binnen enkele&nbsp;dagen
+
+# p.kicker
+en: Free hours audit
+pl: Bezpłatny audyt godzin
+nl: Gratis urenaudit
+
+# h2.h2
+en: How many hours does your fleet work <span class="nowrap">off-contract?</span>
+pl: Ile godzin Twoja flota pracuje <span class="nowrap">poza umową?</span>
+nl: Hoeveel uur draait jouw vloot buiten het&nbsp;contract?
+
+# p.lead
+en: Send us telemetry data from a few machines and the matching contracts. We’ll show you what EQrento would have flagged. No&nbsp;commitment.
+pl: Wyślij nam dane telemetryczne z kilku maszyn i odpowiadające im umowy. Pokażemy Ci, co wychwyciłoby EQrento. Bez&nbsp;zobowiązań.
+nl: Stuur ons telemetriegegevens van een paar machines en de bijbehorende contracten. We laten je zien wat EQrento zou hebben gesignaleerd. Geheel&nbsp;vrijblijvend.
+
+# span
+en: Request a free audit
+pl: Zamów audyt
+nl: Vraag je audit aan
+
+# span
+en: You share GPS data for <span class="nowrap">5-10</span> machines and their&nbsp;contracts
+pl: Przekazujesz nam dane GPS z <span class="nowrap">5–10</span> maszyn i ich&nbsp;umowy
+nl: Je deelt de GPS-gegevens van <span class="nowrap">5–10</span> machines en hun&nbsp;contracten
+
+# span
+en: We run them through EQrento’s contract&nbsp;check
+pl: Porównujemy je w EQrento z warunkami&nbsp;umów
+nl: Wij halen ze door de contractcontrole van&nbsp;EQrento
+
+# span
+en: You get a short report: flagged days, hours and their&nbsp;value
+pl: Dostajesz krótki raport: wykryte dni, godziny i ich&nbsp;wartość
+nl: Je krijgt een kort rapport: gesignaleerde dagen, uren en hun&nbsp;waarde
+

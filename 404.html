@@ -11,11 +11,17 @@
   <script>
     document.write('<base href="' + (location.hostname.slice(-10) === 'github.io' ? '/eqrento_landing_page/' : '/') + '">');
   </script>
-  <!-- old pages under /en/, /pl/, /de/ … go to the home page (an external file: the inline script above has its own CSP hash) -->
-  <script src="assets/js/old-address.js?v=20261109a"></script>
+  <!-- old pages under /en/, /de/ … go to the home page, unknown ones under /pl/ and /nl/ to the Polish or Dutch home page;
+       the text below in Polish or Dutch for a browser set to it (an external file: the inline script above has its own CSP hash) -->
+  <script src="assets/js/old-address.js?v=20261204b"></script>
   <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
   <style>
+    @font-face {   /* Polish letters (ą, ę, ł, ś, ż …) for the Polish text (assets/js/old-address.js) */
+      font-family: "Sora"; font-style: normal; font-display: swap; font-weight: 100 800;
+      src: url("assets/fonts/sora-latin-ext-wght-normal.woff2") format("woff2-variations");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
     @font-face {
       font-family: "Sora"; font-style: normal; font-display: swap; font-weight: 100 800;
       src: url("assets/fonts/sora-latin-wght-normal.woff2") format("woff2-variations");

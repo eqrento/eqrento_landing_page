@@ -1,0 +1,153 @@
+# EQrento translations – equipment-sales.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Equipment Sales – Sell Machines and Parts in Your Rental System | EQrento
+pl: Sprzedaż maszyn – sprzedawaj maszyny i części w systemie do wynajmu | EQrento
+nl: Materieelverkoop – verkoop machines en onderdelen in je verhuursysteem | EQrento
+
+# meta[content=description]
+en: Sell machines from your fleet and spare parts in the system you rent with: sales offers, contracts and invoices, a register of sold machines and after-sales service.
+pl: Sprzedawaj maszyny z floty i części zamienne w systemie, w którym prowadzisz wynajem: oferty, umowy i faktury sprzedaży, rejestr sprzedanych maszyn i serwis posprzedażowy.
+nl: Verkoop machines uit je vloot en onderdelen in hetzelfde systeem als je verhuur: verkoopoffertes, -contracten en -facturen, een register van verkochte machines en aftersalesservice.
+
+# p.kicker
+en: Key features · Equipment sales
+pl: Funkcje · Sprzedaż maszyn
+nl: Functies · Materieelverkoop
+
+# h1.h2
+en: Sell where you&nbsp;rent. <br>Keep serving after the&nbsp;sale.
+pl: Sprzedawaj tam, gdzie wynajmujesz. <br>Serwisuj także po&nbsp;sprzedaży.
+nl: Verkoop waar je&nbsp;verhuurt. <br>Blijf service bieden na de&nbsp;verkoop.
+
+# p.lead
+en: Sell machines from your fleet and spare parts in the same system you rent with. Every sold machine keeps its buyer, documents and warranty, and <span class="nowrap">after-sales</span> service carries&nbsp;on.
+pl: Sprzedawaj maszyny z floty i części zamienne w tym samym systemie, w którym prowadzisz wynajem. Każda sprzedana maszyna ma zapisanego nabywcę, dokumenty i gwarancję, a Ty możesz ją dalej&nbsp;serwisować.
+nl: Verkoop machines uit je vloot en onderdelen in hetzelfde systeem waarmee je verhuurt. Bij elke verkochte machine blijven koper, documenten en garantie bewaard, en de service na de verkoop loopt gewoon&nbsp;door.
+
+# img[alt]
+en: The equipment list in EQrento, with the Equipment for Sale and Sold Equipment views in the menu on the left
+pl: Lista sprzętu w EQrento, w menu po lewej widoki sprzętu na sprzedaż i sprzętu sprzedanego
+nl: De materieellijst in EQrento, met in het menu links de weergaven voor materieel te koop en verkocht materieel
+
+# h3
+en: A clear path from “for sale” to “sold”
+pl: Krok po kroku od „na sprzedaż” do „sprzedany”
+nl: Stap voor stap van “te koop” naar “verkocht”
+
+# p
+en: Machines for sale have their own database, apart from the rental fleet. Each one moves through clear steps: available, reservation, pro&nbsp;forma, VAT invoice,&nbsp;sold.
+pl: Maszyny na sprzedaż mają własną bazę, oddzielną od floty do wynajmu. Każda przechodzi przez jasne statusy: dostępny, rezerwacja, proforma, faktura VAT,&nbsp;sprzedany.
+nl: Machines die te koop staan, hebben een eigen database, los van de verhuurvloot. Elke machine doorloopt duidelijke stappen: beschikbaar, reservering, proformafactuur, btw-factuur,&nbsp;verkocht.
+
+# h3
+en: Offers, contracts and invoices for sales
+pl: Oferty, umowy i faktury sprzedaży
+nl: Verkoopoffertes, -contracten en -facturen
+
+# p
+en: Sales offers, sales contracts and sales invoices are handled in the same system. A machine out on rent can be sold straight to its&nbsp;renter.
+pl: Oferty, umowy i faktury sprzedaży obsługujesz w tym samym systemie. Wynajętą maszynę możesz sprzedać bezpośrednio jej&nbsp;najemcy.
+nl: Offertes, contracten en facturen voor de verkoop beheer je in hetzelfde systeem. Een verhuurde machine verkoop je rechtstreeks aan de&nbsp;huurder.
+
+# h3
+en: A register of every machine you sold
+pl: Rejestr wszystkich sprzedanych maszyn
+nl: Register van alle verkochte machines
+
+# p
+en: Buyer, serial number, documents and warranty are kept for every sold machine&nbsp;– ready when the customer comes back with a&nbsp;question.
+pl: Nabywca, numer seryjny, dokumenty i gwarancja zapisane przy każdej sprzedanej maszynie&nbsp;– pod ręką, gdy klient wróci z pytaniem.
+nl: Koper, serienummer, documenten en garantie worden bij elke verkochte machine bewaard&nbsp;– bij de hand als de klant later met een vraag&nbsp;komt.
+
+# h3
+en: Service that continues after the sale
+pl: Serwis, który trwa po sprzedaży
+nl: Service die doorloopt na de verkoop
+
+# p
+en: Service orders and inspection reminders work for sold machines just like for your own&nbsp;fleet.
+pl: Zlecenia serwisowe i przypomnienia o przeglądach działają dla sprzedanych maszyn tak samo jak dla Twojej&nbsp;floty.
+nl: Serviceorders en keuringsherinneringen werken voor verkochte machines net zoals voor je eigen&nbsp;vloot.
+
+# p.lead
+en: Everything in Equipment sales, part of the Enterprise&nbsp;plan.
+pl: Wszystkie funkcje modułu Sprzedaż maszyn w planie&nbsp;Enterprise.
+nl: Alle functies van Materieelverkoop, onderdeel van het Enterprise-pakket.
+
+# h3
+en: Machines for sale
+pl: Maszyny na sprzedaż
+nl: Machines te koop
+
+# li
+en: Database of equipment for sale, separate from the rental fleet
+pl: Baza sprzętu na sprzedaż, oddzielna od floty do wynajmu
+nl: Database van materieel te koop, los van de verhuurvloot
+
+# li
+en: Sale status: available → reservation → pro&nbsp;forma → VAT invoice → sold
+pl: Status sprzedaży: dostępny → rezerwacja → proforma → faktura VAT → sprzedany
+nl: Verkoopstatus: beschikbaar → reservering → proformafactuur → btw-factuur → verkocht
+
+# li
+en: Status of preparing a machine for sale
+pl: Status przygotowania maszyny do sprzedaży
+nl: Status van de verkoopvoorbereiding
+
+# li
+en: One switch between the rental view and the sales view
+pl: Przełącznik między widokiem wynajmu a widokiem sprzedaży
+nl: Eén schakelaar tussen de verhuur- en de verkoopweergave
+
+# h3
+en: Sales documents
+pl: Dokumenty sprzedaży
+nl: Verkoopdocumenten
+
+# li
+en: Sales offers, sales contracts and sales invoices
+pl: Oferty, umowy i faktury sprzedaży
+nl: Verkoopoffertes, verkoopcontracten en verkoopfacturen
+
+# li
+en: A machine out on rent can be sold to its renter
+pl: Sprzedaż wynajętej maszyny jej najemcy
+nl: Verkoop van een verhuurde machine aan de huurder
+
+# li
+en: Spare parts and products sold from the warehouse
+pl: Sprzedaż części zamiennych i produktów z magazynu
+nl: Verkoop van onderdelen en producten uit het magazijn
+
+# h3
+en: After the sale
+pl: Po sprzedaży
+nl: Na de verkoop
+
+# li
+en: Register of sold equipment: buyer, serial number, documents and warranty
+pl: Rejestr sprzedanego sprzętu: nabywca, numer seryjny, dokumenty i gwarancja
+nl: Register van verkocht materieel: koper, serienummer, documenten en garantie
+
+# li
+en: <span class="nowrap">After-sales</span> service of sold machines
+pl: Serwis posprzedażowy sprzedanych maszyn
+nl: Aftersalesservice voor verkochte machines
+
+# span.mod-link__text
+en: Sales offers and sales contracts sit next to the rental ones.
+pl: Oferty i umowy sprzedaży masz tuż obok ofert i umów najmu.
+nl: Verkoopoffertes en -contracten staan naast die voor verhuur.
+
+# span.mod-link__text
+en: Service orders and reminders for the machines you sold.
+pl: Zlecenia serwisowe i przypomnienia dla sprzedanych maszyn.
+nl: Serviceorders en herinneringen voor je verkochte machines.
+
+# p
+en: Equipment and parts sales come with Enterprise, together with Warehouse (WMS), custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
+pl: Sprzedaż maszyn i części wchodzi w skład planu Enterprise, razem z Magazynem (WMS), integracjami na zamówienie i osobistym opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+nl: Materieel- en onderdelenverkoop zit in Enterprise, samen met Magazijn (WMS), koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
+

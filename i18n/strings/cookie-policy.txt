@@ -1,0 +1,448 @@
+# EQrento translations – cookie-policy.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Cookie Policy – EQrento
+pl: Polityka cookies – EQrento
+nl: Cookiebeleid – EQrento
+
+# meta[content=description]
+en: What the EQrento website stores on your device (no cookies at present, only your cookie-banner choice), the legal basis, and how to manage your choices.
+pl: Co serwis EQrento zapisuje na Twoim urządzeniu (obecnie nie są to pliki cookies, tylko Twój wybór z banera cookies), na jakiej podstawie prawnej i jak zarządzać swoimi wyborami.
+nl: Wat de EQrento-website op je apparaat opslaat (momenteel geen cookies, alleen je keuze uit de cookiebanner), de rechtsgrond en hoe je je keuzes beheert.
+
+# meta[content=og:description]
+en: What the EQrento website stores on your device and how to manage your choices.
+pl: Co serwis EQrento zapisuje na Twoim urządzeniu i jak zarządzać swoimi wyborami.
+nl: Wat de EQrento-website op je apparaat opslaat en hoe je je keuzes beheert.
+
+# p.legal__lead
+en: The EQrento website uses analytics tools&nbsp;– Google Analytics&nbsp;4, Hotjar and Microsoft Clarity&nbsp;– and, for marketing, the Google Ads conversion linker, but only if you agree to the relevant category. Hotjar and Microsoft Clarity record how you use the pages. Without your consent, the Website stores only your choice from the cookie banner in your browser’s local storage, which is strictly necessary and needs no consent. You can view every page of the Website, including offers prepared for our clients, without agreeing to analytics or marketing.
+pl: Serwis EQrento korzysta z narzędzi analitycznych – Google Analytics&nbsp;4, Hotjar i Microsoft Clarity – oraz, do celów marketingowych, z tagu łączącego konwersje Google Ads, ale tylko wtedy, gdy zgodzisz się na odpowiednią kategorię. Hotjar i Microsoft Clarity nagrywają, jak korzystasz ze stron. Bez Twojej zgody Serwis zapisuje w pamięci lokalnej Twojej przeglądarki wyłącznie Twój wybór z banera cookies – jest to bezwzględnie niezbędne i nie wymaga zgody. Możesz oglądać każdą stronę Serwisu, w tym oferty przygotowane dla naszych klientów, bez zgody na analitykę czy marketing.
+nl: De EQrento-website gebruikt analysetools – Google Analytics&nbsp;4, Hotjar en Microsoft Clarity – en, voor marketing, de Conversion Linker van Google Ads, maar alleen als je toestemming geeft voor de betreffende categorie. Hotjar en Microsoft Clarity nemen op hoe je de pagina’s gebruikt. Zonder je toestemming slaat de Website alleen je keuze uit de cookiebanner op in de lokale opslag van je browser; dat is strikt noodzakelijk en vereist geen toestemming. Je kunt elke pagina van de Website bekijken, ook offertes die we voor onze klanten hebben opgesteld, zonder in te stemmen met analyse of marketing.
+
+# p
+en: This Cookie Policy applies to eqrento.com (the “Website”), operated by SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. (“we”, “us”). How we process personal data is explained in our <a href="privacy-policy.html">Privacy Policy</a>.
+pl: Ta Polityka cookies dotyczy serwisu eqrento.com („Serwis”), prowadzonego przez SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. („my”, „nas”). Jak przetwarzamy dane osobowe, wyjaśniamy w naszej <a href="privacy-policy.html">Polityce prywatności</a>.
+nl: Dit Cookiebeleid geldt voor eqrento.com (de “Website”), die wordt beheerd door SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. (“wij”, “ons”). Hoe we persoonsgegevens verwerken, leggen we uit in ons <a href="privacy-policy.html">Privacybeleid</a>.
+
+# h2
+en: 1. What cookies and similar technologies are
+pl: 1. Czym są pliki cookies i podobne technologie
+nl: 1. Wat cookies en vergelijkbare technieken zijn
+
+# p
+en: Cookies are small text files that a website saves on your device (computer, tablet or phone) and reads on later visits. Similar technologies work in a comparable way: local storage keeps data in your browser, and pixels or tags are small pieces of code that send information about your visit to a server.
+pl: Pliki cookies to małe pliki tekstowe, które strona internetowa zapisuje na Twoim urządzeniu (komputerze, tablecie lub telefonie) i odczytuje podczas kolejnych wizyt. Podobne technologie działają w porównywalny sposób: pamięć lokalna przechowuje dane w Twojej przeglądarce, a piksele lub tagi to małe fragmenty kodu, które wysyłają na serwer informacje o Twojej wizycie.
+nl: Cookies zijn kleine tekstbestanden die een website op je apparaat (computer, tablet of telefoon) opslaat en bij latere bezoeken uitleest. Vergelijkbare technieken werken op een soortgelijke manier: lokale opslag bewaart gegevens in je browser, en pixels of tags zijn kleine stukjes code die informatie over je bezoek naar een server sturen.
+
+# p
+en: These technologies may be first-party (used by the website you visit) or third-party (used by another company whose service the website relies on). Session items disappear when you close the browser; persistent ones stay until they expire or you delete them.
+pl: Te technologie mogą być własne (używa ich odwiedzana strona) lub należeć do podmiotów trzecich (używa ich inna firma, z której usług korzysta strona). Elementy sesyjne znikają po zamknięciu przeglądarki; stałe pozostają do czasu, aż wygasną lub je usuniesz.
+nl: Deze technieken kunnen eigen zijn (gebruikt door de website die je bezoekt) of van derden (gebruikt door een ander bedrijf van wiens dienst de website gebruikmaakt). Sessie-items verdwijnen wanneer je de browser sluit; permanente items blijven bewaard tot ze verlopen of tot je ze verwijdert.
+
+# p
+en: In this Policy, “cookies” covers all of these technologies.
+pl: W tej Polityce określenie „cookies” obejmuje wszystkie te technologie.
+nl: In dit Cookiebeleid vallen al deze technieken onder de term “cookies”.
+
+# h2
+en: 2. What the Website stores on your device
+pl: 2. Co Serwis zapisuje na Twoim urządzeniu
+nl: 2. Wat de Website op je apparaat opslaat
+
+# p
+en: The Website uses one necessary item in your browser’s local storage. Only with your consent, it also uses the items of the tools described in <a href="#analytics-marketing">section&nbsp;5</a>, which we load through Google Tag Manager:
+pl: Serwis używa jednego niezbędnego elementu w pamięci lokalnej Twojej przeglądarki. Tylko za Twoją zgodą używa także elementów narzędzi opisanych w <a href="#analytics-marketing">punkcie&nbsp;5</a>, które wczytujemy za pomocą Google Tag Manager:
+nl: De Website gebruikt één noodzakelijk item in de lokale opslag van je browser. Alleen met je toestemming gebruikt de Website ook de items van de tools die in <a href="#analytics-marketing">punt&nbsp;5</a> worden beschreven en die we via Google Tag Manager laden:
+
+# th
+en: Name
+pl: Nazwa
+nl: Naam
+
+# th
+en: Type and provider
+pl: Rodzaj i dostawca
+nl: Type en aanbieder
+
+# th
+en: Category
+pl: Kategoria
+nl: Categorie
+
+# th
+en: How long it is kept
+pl: Okres przechowywania
+nl: Bewaartermijn
+
+# th
+en: eq-cookie-consent
+pl: =
+nl: =
+
+# td
+en: Local storage, first-party:<br>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. (eqrento.com)
+pl: Wpis w pamięci lokalnej, własny:<br>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. (eqrento.com)
+nl: Lokale opslag, eigen:<br>SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o. (eqrento.com)
+
+# td
+en: Remembers your choice in the cookie banner&nbsp;– the categories you accepted, the date of your choice and the version of this Policy&nbsp;– so that we do not ask you again on every visit
+pl: Zapamiętuje Twój wybór w banerze cookies – zaakceptowane kategorie, datę wyboru i wersję tej Polityki – abyśmy nie pytali Cię ponownie przy każdej wizycie
+nl: Onthoudt je keuze in de cookiebanner – de categorieën die je hebt geaccepteerd, de datum van je keuze en de versie van dit Cookiebeleid – zodat we het je niet bij elk bezoek opnieuw vragen
+
+# td
+en: Until you change your choice or clear your browser data; we ask again when this Policy changes
+pl: Do czasu zmiany wyboru lub wyczyszczenia danych przeglądarki; pytamy ponownie, gdy ta Polityka się zmienia
+nl: Tot je je keuze wijzigt of je browsergegevens wist; als dit Cookiebeleid verandert, vragen we het opnieuw
+
+# th
+en: _ga
+pl: =
+nl: =
+
+# td
+en: Cookie, first-party, set by Google Analytics&nbsp;4:<br>Google Ireland Limited
+pl: Plik cookie własny, zapisywany przez Google Analytics&nbsp;4:<br>Google Ireland Limited
+nl: Cookie, eigen, geplaatst door Google Analytics&nbsp;4:<br>Google Ireland Limited
+
+# td
+en: Tells visits from different browsers apart with a random number, so that visits and returning visitors can be counted
+pl: Rozróżnia wizyty z różnych przeglądarek za pomocą losowego numeru, aby można było policzyć wizyty i powracających odwiedzających
+nl: Onderscheidt bezoeken vanuit verschillende browsers met een willekeurig nummer, zodat bezoeken en terugkerende bezoekers kunnen worden geteld
+
+# td
+en: 2&nbsp;years from your last visit, or until you withdraw consent or clear your browser data
+pl: 2 lata od Twojej ostatniej wizyty albo do wycofania zgody lub wyczyszczenia danych przeglądarki
+nl: 2 jaar na je laatste bezoek, of tot je je toestemming intrekt of je browsergegevens wist
+
+# th
+en: _ga_&lt;ID&gt;
+pl: =
+nl: =
+
+# td
+en: Keeps the state of your current visit, for example when it started and how many pages you have viewed (&lt;ID&gt; is the identifier of our Google Analytics property)
+pl: Przechowuje stan Twojej bieżącej wizyty, np. kiedy się zaczęła i ile stron już wyświetlono (&lt;ID&gt; to identyfikator naszej usługi w Google Analytics)
+nl: Bewaart de status van je huidige bezoek, bijvoorbeeld wanneer het begon en hoeveel pagina’s je hebt bekeken (&lt;ID&gt; is de ID van onze Google Analytics-property)
+
+# th
+en: _hjSessionUser_&lt;ID&gt;
+pl: =
+nl: =
+
+# td
+en: Cookie, first-party, set by Hotjar:<br>Hotjar Limited
+pl: Plik cookie własny, zapisywany przez Hotjar:<br>Hotjar Limited
+nl: Cookie, eigen, geplaatst door Hotjar:<br>Hotjar Limited
+
+# td
+en: Keeps a random Hotjar user ID for this Website, so that later visits are attributed to the same user; Hotjar does not track users across different websites (&lt;ID&gt; is the identifier of our Hotjar site)
+pl: Przechowuje losowy identyfikator użytkownika Hotjar dla tego Serwisu, aby kolejne wizyty były przypisywane temu samemu użytkownikowi; Hotjar nie śledzi użytkowników między różnymi stronami internetowymi (&lt;ID&gt; to identyfikator naszej witryny w Hotjar)
+nl: Bewaart een willekeurige Hotjar-gebruikers-ID voor deze Website, zodat latere bezoeken aan dezelfde gebruiker worden toegeschreven; Hotjar volgt gebruikers niet over verschillende websites heen (&lt;ID&gt; is de ID van onze Hotjar-site)
+
+# td
+en: 365&nbsp;days
+pl: 365 dni
+nl: 365 dagen
+
+# th
+en: _hjSession_&lt;ID&gt;
+pl: =
+nl: =
+
+# td
+en: Holds the data of your current visit, so that its pages are attributed to the same session
+pl: Przechowuje dane Twojej bieżącej wizyty, aby strony oglądane w jej trakcie były przypisywane do tej samej sesji
+nl: Bewaart de gegevens van je huidige bezoek, zodat de pagina’s ervan aan dezelfde sessie worden toegeschreven
+
+# td
+en: 30&nbsp;minutes, extended while you are active
+pl: 30 minut, przedłużane w trakcie Twojej aktywności
+nl: 30 minuten, verlengd zolang je actief bent
+
+# th
+en: Other Hotjar items
+pl: Inne elementy Hotjar
+nl: Andere Hotjar-items
+
+# td
+en: Cookies, session and local storage, first-party, set by Hotjar:<br>Hotjar Limited
+pl: Pliki cookies oraz wpisy w pamięci sesji i pamięci lokalnej, własne, zapisywane przez Hotjar:<br>Hotjar Limited
+nl: Cookies, sessie- en lokale opslag, eigen, geplaatst door Hotjar:<br>Hotjar Limited
+
+# td
+en: Let the Hotjar code work: _hjHasCachedUserAttributes and _hjUserAttributesHash check whether user data needs updating, hjViewportId and hjActiveViewportIds keep the size of your browser window, _hjCookieTest, _hjLocalStorageTest, _hjSessionStorageTest and _hjTLDTest test what your browser allows; _hjClosedSurveyInvites, _hjDonePolls and _hjMinimizedPolls are used only if we show you a Hotjar survey
+pl: Umożliwiają działanie kodu Hotjar: _hjHasCachedUserAttributes i _hjUserAttributesHash sprawdzają, czy dane użytkownika wymagają aktualizacji, hjViewportId i hjActiveViewportIds przechowują rozmiar okna Twojej przeglądarki, _hjCookieTest, _hjLocalStorageTest, _hjSessionStorageTest i _hjTLDTest sprawdzają, na co pozwala Twoja przeglądarka; _hjClosedSurveyInvites, _hjDonePolls i _hjMinimizedPolls są używane tylko wtedy, gdy wyświetlimy Ci ankietę Hotjar
+nl: Zorgen ervoor dat de Hotjar-code werkt: _hjHasCachedUserAttributes en _hjUserAttributesHash controleren of gebruikersgegevens moeten worden bijgewerkt, hjViewportId en hjActiveViewportIds bewaren de grootte van je browservenster, _hjCookieTest, _hjLocalStorageTest, _hjSessionStorageTest en _hjTLDTest testen wat je browser toestaat; _hjClosedSurveyInvites, _hjDonePolls en _hjMinimizedPolls worden alleen gebruikt als we je een Hotjar-enquête tonen
+
+# td
+en: The tests: under a second; _hjUserAttributesHash: 2&nbsp;minutes, extended while you are active; the survey items: 365&nbsp;days; the others: until the end of your visit
+pl: Testy: poniżej sekundy; _hjUserAttributesHash: 2 minuty, przedłużane w trakcie Twojej aktywności; elementy ankiet: 365 dni; pozostałe: do końca wizyty
+nl: De tests: minder dan een seconde; _hjUserAttributesHash: 2 minuten, verlengd zolang je actief bent; de enquête-items: 365 dagen; de overige: tot het einde van je bezoek
+
+# th
+en: _clck
+pl: =
+nl: =
+
+# td
+en: Cookie, first-party, set by Microsoft Clarity:<br>Microsoft Ireland Operations Limited
+pl: Plik cookie własny, zapisywany przez Microsoft Clarity:<br>Microsoft Ireland Operations Limited
+nl: Cookie, eigen, geplaatst door Microsoft Clarity:<br>Microsoft Ireland Operations Limited
+
+# td
+en: Keeps a random Clarity user ID and your preferences for this Website
+pl: Przechowuje losowy identyfikator użytkownika Clarity i Twoje preferencje dla tego Serwisu
+nl: Bewaart een willekeurige Clarity-gebruikers-ID en je voorkeuren voor deze Website
+
+# td
+en: 1&nbsp;year
+pl: 1 rok
+nl: 1 jaar
+
+# th
+en: _clsk
+pl: =
+nl: =
+
+# td
+en: Connects the pages you view into one recording of your visit
+pl: Łączy oglądane przez Ciebie strony w jedno nagranie Twojej wizyty
+nl: Voegt de pagina’s die je bekijkt samen tot één opname van je bezoek
+
+# td
+en: 1&nbsp;day
+pl: 1 dzień
+nl: 1 dag
+
+# th
+en: CLID, MUID, MR, SM, ANONCHK
+pl: =
+nl: =
+
+# td
+en: Cookies, third-party, set on Microsoft’s domains (such as clarity.ms):<br>Microsoft
+pl: Pliki cookies podmiotu trzeciego, zapisywane w domenach Microsoft (np. clarity.ms):<br>Microsoft
+nl: Cookies, van derden, geplaatst op domeinen van Microsoft (zoals clarity.ms):<br>Microsoft
+
+# td
+en: CLID records the first time Clarity saw your browser on any website using Clarity; MUID identifies browsers visiting Microsoft websites and is used for advertising, site analytics and other operational purposes; MR and SM refresh and synchronize MUID; ANONCHK is always set to 0
+pl: CLID zapisuje, kiedy Twoja przeglądarka została po raz pierwszy wykryta przez Clarity na dowolnej stronie korzystającej z Clarity; MUID identyfikuje przeglądarki odwiedzające strony internetowe Microsoft i jest używany do celów reklamowych, analityki stron i innych celów operacyjnych; MR i SM odświeżają i synchronizują MUID; ANONCHK ma zawsze wartość 0
+nl: CLID legt vast wanneer Clarity je browser voor het eerst zag op een willekeurige website die Clarity gebruikt; MUID identificeert browsers die websites van Microsoft bezoeken en wordt gebruikt voor advertenties, siteanalyse en andere operationele doeleinden; MR en SM vernieuwen en synchroniseren MUID; ANONCHK staat altijd op 0
+
+# td
+en: Analytics; MUID and the related items also Marketing
+pl: Analityczne; MUID i powiązane elementy także Marketingowe
+nl: Analytisch; MUID en de bijbehorende items ook Marketing
+
+# td
+en: Determined by Microsoft; you can delete them in your browser settings
+pl: Ustala Microsoft; możesz je usunąć w ustawieniach przeglądarki
+nl: Bepaald door Microsoft; je kunt ze verwijderen in je browserinstellingen
+
+# th
+en: _gcl_au, _gcl_aw (also _gcl_gs, _gcl_gb, _gcl_ag, _gcl_dc)
+pl: _gcl_au, _gcl_aw (także _gcl_gs, _gcl_gb, _gcl_ag, _gcl_dc)
+nl: _gcl_au, _gcl_aw (ook _gcl_gs, _gcl_gb, _gcl_ag, _gcl_dc)
+
+# td
+en: Cookies, first-party, set by the Google Ads conversion linker:<br>Google Ireland Limited
+pl: Pliki cookies własne, zapisywane przez tag łączący konwersje Google Ads:<br>Google Ireland Limited
+nl: Cookies, eigen, geplaatst door de Conversion Linker van Google Ads:<br>Google Ireland Limited
+
+# td
+en: Store information about the Google ad you clicked to reach the Website, if any, so that we can see whether our ads lead to visits and demo requests
+pl: Jeśli wchodzisz do Serwisu po kliknięciu reklamy Google, przechowują informację o tej reklamie, abyśmy mogli sprawdzić, czy nasze reklamy prowadzą do wizyt i zgłoszeń na demo
+nl: Als je via een Google-advertentie op de Website bent gekomen, bewaren ze informatie over die advertentie, zodat we kunnen zien of onze advertenties tot bezoeken en demo-aanvragen leiden
+
+# td
+en: 90&nbsp;days
+pl: 90 dni
+nl: 90 dagen
+
+# th
+en: _gcl_ls
+pl: =
+nl: =
+
+# td
+en: Local storage, first-party, set by the Google Ads conversion linker:<br>Google Ireland Limited
+pl: Wpis w pamięci lokalnej, własny, zapisywany przez tag łączący konwersje Google Ads:<br>Google Ireland Limited
+nl: Lokale opslag, eigen, geplaatst door de Conversion Linker van Google Ads:<br>Google Ireland Limited
+
+# td
+en: Keeps the same ad click information in your browser’s local storage
+pl: Przechowuje te same informacje o kliknięciu reklamy w pamięci lokalnej Twojej przeglądarki
+nl: Bewaart dezelfde informatie over de klik op de advertentie in de lokale opslag van je browser
+
+# td
+en: Until you withdraw consent or clear your browser data
+pl: Do wycofania zgody lub wyczyszczenia danych przeglądarki
+nl: Tot je je toestemming intrekt of je browsergegevens wist
+
+# p
+en: The eq-cookie-consent item stays in your browser and is not sent to us. The other items are read by the tools that set them and sent to their providers together with information about your visit (see <a href="#analytics-marketing">section&nbsp;5</a>). Fonts, images and videos on the Website are served from our own server, and the Website does not embed content from other companies, such as YouTube videos, maps or social media plugins.
+pl: Element eq-cookie-consent pozostaje w Twojej przeglądarce i nie jest do nas wysyłany. Pozostałe elementy są odczytywane przez narzędzia, które je zapisały, i wysyłane do ich dostawców wraz z informacjami o Twojej wizycie (zob. <a href="#analytics-marketing">punkt&nbsp;5</a>). Czcionki, obrazy i filmy w Serwisie są udostępniane z naszego własnego serwera, a Serwis nie osadza treści innych firm, takich jak filmy z YouTube, mapy czy wtyczki mediów społecznościowych.
+nl: Het item eq-cookie-consent blijft in je browser en wordt niet naar ons verstuurd. De andere items worden uitgelezen door de tools die ze hebben geplaatst en samen met informatie over je bezoek naar hun aanbieders verstuurd (zie <a href="#analytics-marketing">punt&nbsp;5</a>). Lettertypen, afbeeldingen en video’s op de Website komen van onze eigen server, en de Website sluit geen content van andere bedrijven in, zoals YouTube-video’s, kaarten of plug-ins van sociale media.
+
+# h2
+en: 3. Legal basis
+pl: 3. Podstawa prawna
+nl: 3. Rechtsgrond
+
+# p
+en: Storing information on your device, or reading information already stored there, is governed by Article&nbsp;399 of the Polish Electronic Communications Law of 12&nbsp;July 2024 (Prawo komunikacji elektronicznej), which implements Article&nbsp;5(3) of the ePrivacy Directive 2002/58/EC.
+pl: Przechowywanie informacji na Twoim urządzeniu lub odczytywanie informacji, które są już na nim przechowywane, reguluje art.&nbsp;399 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej, który wdraża art.&nbsp;5 ust.&nbsp;3 dyrektywy ePrivacy 2002/58/WE.
+nl: Het opslaan van informatie op je apparaat, of het uitlezen van informatie die daar al is opgeslagen, valt onder artikel&nbsp;399 van de Poolse Wet elektronische communicatie van 12 juli 2024 (Prawo komunikacji elektronicznej), waarmee artikel&nbsp;5, lid&nbsp;3, van de ePrivacy-richtlijn 2002/58/EG wordt omgezet.
+
+# li
+en: <strong>Necessary items</strong> need no consent, because they are required to provide the Website you are using (Article&nbsp;399(3) of that law). The eq-cookie-consent item falls into this category.
+pl: <strong>Elementy niezbędne</strong> nie wymagają zgody, ponieważ są konieczne do udostępnienia Serwisu, z którego korzystasz (art.&nbsp;399 ust.&nbsp;3 tej ustawy). Do tej kategorii należy element eq-cookie-consent.
+nl: <strong>Noodzakelijke items</strong> vereisen geen toestemming, omdat ze nodig zijn om de Website te leveren die je gebruikt (artikel&nbsp;399, lid&nbsp;3, van die wet). Het item eq-cookie-consent valt in deze categorie.
+
+# li
+en: <strong>Analytics and marketing items</strong> may be used only after we have informed you and you have given your consent (Article&nbsp;399(1)). Where they involve personal data, we process it on the basis of your consent (Article&nbsp;6(1)(a) GDPR).
+pl: <strong>Elementy analityczne i marketingowe</strong> mogą być używane dopiero po tym, jak Cię poinformujemy, a Ty wyrazisz zgodę (art.&nbsp;399 ust.&nbsp;1). Jeśli wiążą się z danymi osobowymi, przetwarzamy te dane na podstawie Twojej zgody (art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO).
+nl: <strong>Analytische en marketingitems</strong> mogen pas worden gebruikt nadat we je hebben geïnformeerd en je toestemming hebt gegeven (artikel&nbsp;399, lid&nbsp;1). Als daarbij persoonsgegevens betrokken zijn, verwerken we die op basis van je toestemming (artikel&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG).
+
+# p
+en: You can refuse or withdraw consent at any time. Refusing does not limit your access to any part of the Website, including offer pages prepared for our clients.
+pl: Możesz w każdej chwili odmówić zgody lub ją wycofać. Odmowa nie ogranicza Twojego dostępu do żadnej części Serwisu, w tym do stron ofert przygotowanych dla naszych klientów.
+nl: Je kunt toestemming op elk moment weigeren of intrekken. Weigeren beperkt je toegang tot geen enkel deel van de Website, ook niet tot offertepagina’s die we voor onze klanten hebben opgesteld.
+
+# h2
+en: 4. Managing your choices
+pl: 4. Zarządzanie Twoimi wyborami
+nl: 4. Je keuzes beheren
+
+# p
+en: When you first visit the Website, a banner lets you choose:
+pl: Przy pierwszej wizycie w Serwisie baner pozwala Ci wybrać:
+nl: Bij je eerste bezoek aan de Website kun je in een banner kiezen:
+
+# li
+en: <strong>Accept all</strong>&nbsp;– allows the Analytics and Marketing categories;
+pl: <strong>Akceptuj wszystkie</strong> – zezwala na kategorie „Analityczne” i „Marketingowe”;
+nl: <strong>Alles accepteren</strong> – staat de categorieën Analytisch en Marketing toe;
+
+# li
+en: <strong>Reject all</strong>&nbsp;– keeps only the Necessary category;
+pl: <strong>Odrzuć wszystkie</strong> – pozostawia tylko kategorię „Niezbędne”;
+nl: <strong>Alles weigeren</strong> – behoudt alleen de categorie Noodzakelijk;
+
+# li
+en: <strong>Customize</strong>&nbsp;– lets you switch individual categories on or off and confirm with <strong>Save my choices</strong>.
+pl: <strong>Dostosuj</strong> – pozwala włączyć lub wyłączyć poszczególne kategorie i potwierdzić wybór przyciskiem <strong>Zapisz mój wybór</strong>.
+nl: <strong>Aanpassen</strong> – hiermee zet je afzonderlijke categorieën aan of uit en bevestig je met <strong>Mijn keuze opslaan</strong>.
+
+# p
+en: <strong>Analytics</strong> covers Google Analytics&nbsp;4, Hotjar and Microsoft Clarity. <strong>Marketing</strong> covers the Google Ads conversion linker and the advertising-related Microsoft cookies used by Clarity. Google Tag Manager loads these tools only after you agree to Analytics; if you agree to Analytics but not to Marketing, the marketing items are not stored.
+pl: Kategoria <strong>Analityczne</strong> obejmuje Google Analytics&nbsp;4, Hotjar i Microsoft Clarity. Kategoria <strong>Marketingowe</strong> obejmuje tag łączący konwersje Google Ads oraz pliki cookies Microsoft związane z reklamą, używane przez Clarity. Google Tag Manager wczytuje te narzędzia dopiero po Twojej zgodzie na kategorię „Analityczne”; jeśli zgodzisz się na „Analityczne”, ale nie na „Marketingowe”, elementy marketingowe nie są zapisywane.
+nl: De categorie <strong>Analytisch</strong> omvat Google Analytics&nbsp;4, Hotjar en Microsoft Clarity. De categorie <strong>Marketing</strong> omvat de Conversion Linker van Google Ads en de advertentiegerelateerde cookies van Microsoft die Clarity gebruikt. Google Tag Manager laadt deze tools pas nadat je toestemming hebt gegeven voor de categorie Analytisch; als je wel toestemming geeft voor Analytisch maar niet voor Marketing, worden de marketingitems niet opgeslagen.
+
+# p
+en: Until you make a choice, only necessary items are used, and we do not treat continued browsing as consent. You can change or withdraw your consent at any time via
+pl: Dopóki nie dokonasz wyboru, używane są tylko elementy niezbędne, a dalszego przeglądania Serwisu nie traktujemy jako zgody. Możesz w każdej chwili zmienić lub wycofać zgodę przez
+nl: Zolang je geen keuze hebt gemaakt, worden alleen noodzakelijke items gebruikt, en we beschouwen verder surfen niet als toestemming. Je kunt je toestemming op elk moment wijzigen of intrekken via
+
+# p
+en: in the Website footer. When you withdraw consent, we delete the first-party items of these tools from your browser and reload the page, so that they stop working; cookies set on Microsoft’s domains can be deleted in your browser settings. Withdrawal does not affect the lawfulness of processing carried out before it.
+pl: w stopce Serwisu. Gdy wycofujesz zgodę, usuwamy z Twojej przeglądarki własne elementy tych narzędzi i odświeżamy stronę, aby przestały działać; pliki cookies zapisane w domenach Microsoft możesz usunąć w ustawieniach przeglądarki. Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania, którego dokonano przed jej wycofaniem.
+nl: in de footer van de Website. Als je je toestemming intrekt, verwijderen we de eigen items van deze tools uit je browser en laden we de pagina opnieuw, zodat ze niet meer werken; cookies die op domeinen van Microsoft zijn geplaatst, kun je verwijderen in je browserinstellingen. Het intrekken van toestemming heeft geen invloed op de rechtmatigheid van de verwerking vóór de intrekking.
+
+# p
+en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page. It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
+pl: Strony ofert, które przygotowujemy dla poszczególnych klientów, pytają wyłącznie o zgodę na analitykę (Google Analytics, Hotjar i Microsoft Clarity) – w krótkim komunikacie wyświetlanym po otwarciu oferty; odpowiedź możesz zmienić przez „Ustawienia cookies” na dole strony oferty. Chodzi o to samo ustawienie co kategoria „Analityczne” w banerze, więc Twój wybór obowiązuje w całym Serwisie; Twój wybór dotyczący kategorii „Marketingowe” pozostaje taki, jaki ustawiono w banerze.
+nl: Offertepagina’s die we voor individuele klanten opstellen, vragen alleen om toestemming voor analyse (Google Analytics, Hotjar en Microsoft Clarity), in een korte melding die verschijnt nadat je de offerte hebt geopend; je kunt je antwoord wijzigen via “Ustawienia cookies” onderaan de offertepagina. Het is dezelfde instelling als de categorie Analytisch in de banner, dus je keuze geldt voor de hele Website; je keuze voor Marketing blijft zoals je die in de banner hebt ingesteld.
+
+# p
+en: You can also decide in your browser settings whether websites may store and read information on your device, and delete what is already stored:
+pl: W ustawieniach przeglądarki możesz też zdecydować, czy strony internetowe mogą zapisywać i odczytywać informacje na Twoim urządzeniu, a także usunąć to, co zostało już zapisane:
+nl: Je kunt ook in je browserinstellingen bepalen of websites informatie op je apparaat mogen opslaan en uitlezen, en verwijderen wat al is opgeslagen:
+
+# a
+en: Google Chrome
+pl: =
+nl: =
+
+# a
+en: Mozilla Firefox
+pl: =
+nl: =
+
+# li
+en: <a href="https://support.apple.com/guide/safari/manage-cookies-sfri11471/mac">Safari on Mac</a>; on iPhone and iPad, in the device Settings under Safari
+pl: <a href="https://support.apple.com/guide/safari/manage-cookies-sfri11471/mac">Safari na Macu</a>; na iPhonie i iPadzie – w Ustawieniach urządzenia, w sekcji Safari
+nl: <a href="https://support.apple.com/guide/safari/manage-cookies-sfri11471/mac">Safari op de Mac</a>; op iPhone en iPad in de Instellingen van het apparaat, onder Safari
+
+# a
+en: Microsoft Edge
+pl: =
+nl: =
+
+# p
+en: If you block or clear local storage, the Website cannot remember your choice and will show the banner again.
+pl: Jeśli zablokujesz lub wyczyścisz pamięć lokalną, Serwis nie zapamięta Twojego wyboru i ponownie wyświetli baner.
+nl: Als je de lokale opslag blokkeert of wist, kan de Website je keuze niet onthouden en wordt de banner opnieuw getoond.
+
+# h2
+en: 5. Analytics and marketing tools
+pl: 5. Narzędzia analityczne i marketingowe
+nl: 5. Analyse- en marketingtools
+
+# p
+en: <strong>Google Tag Manager.</strong> We load the tools below with Google Tag Manager, a service of Google Ireland Limited, and only after you agree to Analytics.
+pl: <strong>Google Tag Manager.</strong> Opisane niżej narzędzia wczytujemy za pomocą Google Tag Manager – usługi Google Ireland Limited – i dopiero po Twojej zgodzie na kategorię „Analityczne”.
+nl: <strong>Google Tag Manager.</strong> We laden de onderstaande tools met Google Tag Manager, een dienst van Google Ireland Limited, en pas nadat je toestemming hebt gegeven voor de categorie Analytisch.
+
+# p
+en: <strong>Google Analytics&nbsp;4.</strong> We use Google Analytics&nbsp;4, provided by Google Ireland Limited, Gordon House, Barrow Street, Dublin&nbsp;4, Ireland, to count visits and see how the Website is used: which pages are viewed and for how long, on what kind of device and browser, from which country or city, and from which page or campaign visitors arrive. On offer pages prepared for individual clients, it also records whether the offer has been opened and which of its parts were viewed, for example the price, so that we know whether our offer has been read. Google Analytics&nbsp;4 does not store IP addresses; it uses them only to determine the approximate location.
+pl: <strong>Google Analytics&nbsp;4.</strong> Używamy Google Analytics&nbsp;4, dostarczanego przez Google Ireland Limited, Gordon House, Barrow Street, Dublin&nbsp;4, Irlandia, aby liczyć wizyty i sprawdzać, jak korzysta się z Serwisu: które strony są oglądane i jak długo, na jakim urządzeniu i w jakiej przeglądarce, z jakiego kraju lub miasta oraz z jakiej strony lub kampanii przychodzą odwiedzający. Na stronach ofert przygotowanych dla poszczególnych klientów rejestruje też, czy oferta została otwarta i które jej części zostały obejrzane, np. cena, abyśmy wiedzieli, czy nasza oferta została przeczytana. Google Analytics&nbsp;4 nie przechowuje adresów IP; używa ich wyłącznie do ustalenia przybliżonej lokalizacji.
+nl: <strong>Google Analytics&nbsp;4.</strong> We gebruiken Google Analytics&nbsp;4, geleverd door Google Ireland Limited, Gordon House, Barrow Street, Dublin&nbsp;4, Ierland, om bezoeken te tellen en te zien hoe de Website wordt gebruikt: welke pagina’s worden bekeken en hoe lang, op wat voor apparaat en in welke browser, vanuit welk land of welke stad, en via welke pagina of campagne bezoekers binnenkomen. Op offertepagina’s die voor individuele klanten zijn opgesteld, legt het ook vast of de offerte is geopend en welke onderdelen ervan zijn bekeken, bijvoorbeeld de prijs, zodat we weten of onze offerte is gelezen. Google Analytics&nbsp;4 slaat geen IP-adressen op; het gebruikt ze alleen om de geschatte locatie te bepalen.
+
+# p
+en: Google Analytics runs only if you agree to the Analytics category: it is loaded, and its cookies are set, only after your consent. We use the results as statistics, to improve the Website and our offers.
+pl: Google Analytics działa tylko wtedy, gdy zgodzisz się na kategorię „Analityczne”: jest wczytywany, a jego pliki cookies zapisywane, dopiero po wyrażeniu przez Ciebie zgody. Wyniki wykorzystujemy jako statystyki, aby ulepszać Serwis i nasze oferty.
+nl: Google Analytics werkt alleen als je toestemming geeft voor de categorie Analytisch: het wordt pas geladen, en de cookies ervan worden pas geplaatst, nadat je toestemming hebt gegeven. We gebruiken de resultaten als statistieken, om de Website en ons aanbod te verbeteren.
+
+# p
+en: Google processes this data for us under its data processing terms. Data about individual visits is kept in Google Analytics for no longer than 14&nbsp;months; after that, only aggregated statistics remain. Google may process the data outside the European Economic Area, including in the United States, on the basis of the <span class="nowrap">EU–U.S.</span> Data Privacy Framework (see section&nbsp;6 of our <a href="privacy-policy.html#transfers-outside-eea">Privacy Policy</a>). Google explains <a href="https://policies.google.com/technologies/partner-sites">how it uses information from websites that use its services</a>. You can also block Google Analytics on all websites with Google’s <a href="https://tools.google.com/dlpage/gaoptout">opt-out browser add-on</a>.
+pl: Google przetwarza te dane w naszym imieniu na podstawie swoich warunków przetwarzania danych. Dane o poszczególnych wizytach są przechowywane w Google Analytics nie dłużej niż 14 miesięcy; potem pozostają wyłącznie zbiorcze statystyki. Google może przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w Stanach Zjednoczonych, na podstawie ram ochrony danych <span class="nowrap">UE–USA</span> (zob. punkt&nbsp;6 naszej <a href="privacy-policy.html#transfers-outside-eea">Polityki prywatności</a>). Google wyjaśnia, <a href="https://policies.google.com/technologies/partner-sites">jak wykorzystuje informacje ze stron internetowych korzystających z jego usług</a>. Możesz też zablokować Google Analytics na wszystkich stronach internetowych za pomocą udostępnianego przez Google <a href="https://tools.google.com/dlpage/gaoptout">dodatku do przeglądarki blokującego Google Analytics</a>.
+nl: Google verwerkt deze gegevens voor ons op basis van zijn voorwaarden voor gegevensverwerking. Gegevens over afzonderlijke bezoeken worden niet langer dan 14 maanden in Google Analytics bewaard; daarna blijven alleen geaggregeerde statistieken over. Google kan de gegevens buiten de Europese Economische Ruimte verwerken, ook in de Verenigde Staten, op basis van het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming (zie punt&nbsp;6 van ons <a href="privacy-policy.html#transfers-outside-eea">Privacybeleid</a>). Google legt uit <a href="https://policies.google.com/technologies/partner-sites">hoe het informatie gebruikt van websites die zijn diensten gebruiken</a>. Je kunt Google Analytics ook op alle websites blokkeren met de <a href="https://tools.google.com/dlpage/gaoptout">opt-out-add-on van Google voor je browser</a>.
+
+# p
+en: <strong>Hotjar.</strong> Hotjar, provided by Hotjar Limited (Malta, company number C65490; part of the Contentsquare group), records how visitors use the pages&nbsp;– clicks, taps, mouse movements and scrolling, together with the page content as it is shown, including offer pages prepared for individual clients&nbsp;– and shows them to us as recordings and heatmaps. Text you type into form fields is not recorded. Hotjar also collects technical data (type of device, screen size, browser), the country and a random user ID; it does not store IP addresses. The data is stored in Ireland (EU) on Amazon Web Services; some of Hotjar’s sub-processors are outside the EU. Recordings and heatmaps are kept for 365&nbsp;days. According to Hotjar, it may also reuse this data to develop and improve its tools and services.
+pl: <strong>Hotjar.</strong> Hotjar, dostarczany przez Hotjar Limited (Malta, numer rejestrowy C65490; część grupy Contentsquare), nagrywa, jak odwiedzający korzystają ze stron – kliknięcia, dotknięcia, ruchy myszy i przewijanie wraz z treścią strony w postaci, w jakiej jest wyświetlana, także na stronach ofert przygotowanych dla poszczególnych klientów – i pokazuje nam je w formie nagrań i map cieplnych. Tekst wpisywany w pola formularzy nie jest rejestrowany. Hotjar zbiera też dane techniczne (rodzaj urządzenia, rozmiar ekranu, przeglądarka), kraj i losowy identyfikator użytkownika; nie przechowuje adresów IP. Dane są przechowywane w Irlandii (UE) w Amazon Web Services; niektóre podmioty podprzetwarzające Hotjar znajdują się poza UE. Nagrania i mapy cieplne są przechowywane przez 365 dni. Jak podaje Hotjar, może on także ponownie wykorzystywać te dane do rozwijania i ulepszania swoich narzędzi i usług.
+nl: <strong>Hotjar.</strong> Hotjar, geleverd door Hotjar Limited (Malta, ondernemingsnummer C65490; onderdeel van de Contentsquare-groep), neemt op hoe bezoekers de pagina’s gebruiken – klikken, tikken, muisbewegingen en scrollen, samen met de pagina-inhoud zoals die wordt weergegeven, ook op offertepagina’s die voor individuele klanten zijn opgesteld – en toont ons dat als opnames en heatmaps. Tekst die je in formuliervelden typt, wordt niet vastgelegd. Hotjar verzamelt ook technische gegevens (type apparaat, schermgrootte, browser), het land en een willekeurige gebruikers-ID; het slaat geen IP-adressen op. De gegevens worden opgeslagen in Ierland (EU) bij Amazon Web Services; sommige subverwerkers van Hotjar bevinden zich buiten de EU. Opnames en heatmaps worden 365 dagen bewaard. Volgens Hotjar kan het deze gegevens ook hergebruiken om zijn tools en diensten te ontwikkelen en te verbeteren.
+
+# p
+en: <strong>Microsoft Clarity.</strong> Microsoft Clarity, provided by Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland, records visits in the same way&nbsp;– mouse movements, clicks, scrolling and how the page is displayed, including offer pages&nbsp;– and creates heatmaps; content entered in form fields is masked and not sent. Microsoft acts as a controller of this data. It is stored in the Microsoft Azure cloud and may be transferred to Microsoft Corporation in the United States, which is certified under the <span class="nowrap">EU–U.S.</span> Data Privacy Framework; Microsoft Ireland also has standard contractual clauses with it. We can view recordings for up to 30&nbsp;days and heatmaps for up to 9&nbsp;months. We pass your choice on to Clarity: without your consent to Analytics it sets no cookies, and its advertising-related cookies are allowed only if you also agree to Marketing. More in the <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft Privacy Statement</a>.
+pl: <strong>Microsoft Clarity.</strong> Microsoft Clarity, dostarczany przez Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia, nagrywa wizyty w ten sam sposób – ruchy myszy, kliknięcia, przewijanie i to, jak wyświetla się strona, także na stronach ofert – i tworzy mapy cieplne; treść wpisywana w pola formularzy jest maskowana i nie jest wysyłana. Microsoft działa jako administrator tych danych. Są one przechowywane w chmurze Microsoft Azure i mogą być przekazywane do Microsoft Corporation w Stanach Zjednoczonych, która uzyskała certyfikację w ramach ochrony danych <span class="nowrap">UE–USA</span>; Microsoft Ireland ma z nią także zawarte standardowe klauzule umowne. Nagrania możemy oglądać przez maksymalnie 30 dni, a mapy cieplne – przez maksymalnie 9 miesięcy. Przekazujemy Twój wybór do Clarity: bez Twojej zgody na kategorię „Analityczne” Clarity nie zapisuje żadnych plików cookies, a jego pliki cookies związane z reklamą są dopuszczone tylko wtedy, gdy zgodzisz się także na kategorię „Marketingowe”. Więcej w <a href="https://www.microsoft.com/privacy/privacystatement">Oświadczeniu o ochronie prywatności firmy Microsoft</a>.
+nl: <strong>Microsoft Clarity.</strong> Microsoft Clarity, geleverd door Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland, neemt bezoeken op dezelfde manier op – muisbewegingen, klikken, scrollen en hoe de pagina wordt weergegeven, ook op offertepagina’s – en maakt heatmaps; inhoud die in formuliervelden wordt ingevoerd, wordt gemaskeerd en niet verstuurd. Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens. Ze worden opgeslagen in de Microsoft Azure-cloud en kunnen worden doorgegeven aan Microsoft Corporation in de Verenigde Staten, dat gecertificeerd is onder het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming; Microsoft Ireland heeft daarnaast standaardcontractbepalingen met dat bedrijf gesloten. We kunnen opnames maximaal 30 dagen en heatmaps maximaal 9 maanden bekijken. We geven je keuze door aan Clarity: zonder je toestemming voor de categorie Analytisch plaatst Clarity geen cookies, en de advertentiegerelateerde cookies ervan zijn alleen toegestaan als je ook toestemming geeft voor Marketing. Meer in de <a href="https://www.microsoft.com/privacy/privacystatement">Privacyverklaring van Microsoft</a>.
+
+# p
+en: <strong>Google Ads conversion linker (Marketing).</strong> If you agree to Marketing, this Google tool stores information about the Google ad you clicked to reach the Website, so that we can see whether our ads lead to visits and demo requests. Without your consent to Marketing, it stores nothing. It is provided by Google Ireland Limited, and the data may be processed in the United States on the basis of the <span class="nowrap">EU–U.S.</span> Data Privacy Framework.
+pl: <strong>Tag łączący konwersje Google Ads (kategoria „Marketingowe”).</strong> Jeśli zgodzisz się na kategorię „Marketingowe”, to narzędzie Google zapisuje informację o klikniętej reklamie Google, która doprowadziła Cię do Serwisu, abyśmy mogli sprawdzić, czy nasze reklamy prowadzą do wizyt i zgłoszeń na demo. Bez Twojej zgody na kategorię „Marketingowe” niczego nie zapisuje. Dostawcą tego narzędzia jest Google Ireland Limited, a dane mogą być przetwarzane w Stanach Zjednoczonych na podstawie ram ochrony danych <span class="nowrap">UE–USA</span>.
+nl: <strong>Conversion Linker van Google Ads (Marketing).</strong> Als je toestemming geeft voor Marketing, slaat deze tool van Google informatie op over de Google-advertentie waarop je hebt geklikt om op de Website te komen, zodat we kunnen zien of onze advertenties tot bezoeken en demo-aanvragen leiden. Zonder je toestemming voor Marketing slaat hij niets op. De tool wordt geleverd door Google Ireland Limited, en de gegevens kunnen in de Verenigde Staten worden verwerkt op basis van het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming.
+
+# p
+en: Before we start using any other analytics or marketing tool, we will list it in the table in <a href="#what-we-store">section&nbsp;2</a>, update the date of this Policy and ask for your choice again.
+pl: Zanim zaczniemy używać innego narzędzia analitycznego lub marketingowego, dodamy je do tabeli w <a href="#what-we-store">punkcie&nbsp;2</a>, zaktualizujemy datę tej Polityki i ponownie poprosimy Cię o wybór.
+nl: Voordat we een andere analyse- of marketingtool gaan gebruiken, nemen we die op in de tabel in <a href="#what-we-store">punt&nbsp;2</a>, passen we de datum van dit Cookiebeleid aan en vragen we je opnieuw om een keuze.
+
+# h2
+en: 6. Contact and changes to this Cookie Policy
+pl: 6. Kontakt i zmiany tej Polityki cookies
+nl: 6. Contact en wijzigingen in dit Cookiebeleid
+
+# p
+en: If you have questions about cookies on the Website, write to <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> or to SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Poland.
+pl: Jeśli masz pytania dotyczące plików cookies w Serwisie, napisz na adres <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> lub do SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polska.
+nl: Heb je vragen over cookies op de Website, schrijf dan naar <a href="mailto:contact@eqrento.com">contact@eqrento.com</a> of naar SOLTIX&nbsp;Sp.&nbsp;z&nbsp;o.o., ul.&nbsp;Gen.&nbsp;Władysława Sikorskiego&nbsp;19, 65-454&nbsp;Zielona&nbsp;Góra, Polen.
+
+# p
+en: We will update this Cookie Policy whenever the technologies used on the Website change. The current version is always available on the Website, with the date of the last update at the top.
+pl: Będziemy aktualizować tę Politykę cookies za każdym razem, gdy zmienią się technologie używane w Serwisie. Aktualna wersja jest zawsze dostępna w Serwisie, a na jej początku podajemy datę ostatniej aktualizacji.
+nl: We werken dit Cookiebeleid bij telkens wanneer de technieken die op de Website worden gebruikt veranderen. De actuele versie staat altijd op de Website, met bovenaan de datum van de laatste update.
+

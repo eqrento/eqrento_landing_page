@@ -1,0 +1,208 @@
+# EQrento translations – equipment.html. Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# title
+en: Equipment – Rental Fleet, Availability and Machine History | EQrento
+pl: Sprzęt – flota wypożyczalni, dostępność i historia maszyn | EQrento
+nl: Materieel – verhuurvloot, beschikbaarheid en machinehistorie | EQrento
+
+# meta[content=description]
+en: Your whole rental fleet in one place: live availability, a drag-and-drop calendar, documents, inspection dates and each machine’s history. In every EQrento plan.
+pl: Cała flota Twojej wypożyczalni w jednym miejscu: aktualna dostępność, kalendarz z przeciąganiem rezerwacji, dokumenty, terminy przeglądów i historia każdej maszyny. W każdym planie EQrento.
+nl: Je hele verhuurvloot op één plek: live beschikbaarheid, een kalender met drag-and-drop, documenten, keuringsdatums en de historie van elke machine. In elk EQrento-pakket.
+
+# p.kicker
+en: Key features · Equipment
+pl: Funkcje · Sprzęt
+nl: Functies · Materieel
+
+# h1.h2
+en: Your whole fleet in one place. <br>Every machine with its full story.
+pl: Cała flota w jednym miejscu. <br>Każda maszyna z pełną historią.
+nl: Je hele vloot op één plek. <br>Van elke machine het hele verhaal.
+
+# p.lead
+en: See what is out, what is back and what is ready for the next job. Every machine carries its documents, inspection dates and complete history&nbsp;– and reminds you before anything&nbsp;expires.
+pl: Zobacz, co jest wynajęte, co wróciło, a co jest gotowe na kolejny wynajem. Każda maszyna ma przy sobie dokumenty, terminy przeglądów i pełną historię – a system przypomni Ci, zanim cokolwiek&nbsp;wygaśnie.
+nl: In één oogopslag zie je wat er verhuurd is, wat er terug is en wat klaarstaat voor de volgende klus. Bij elke machine vind je de documenten, keuringsdatums en complete historie – en je krijgt een seintje voordat er iets&nbsp;verloopt.
+
+# img[alt]
+en: The equipment list in EQrento: aerial lifts with their rental status, the customer and the site, working height, load capacity, and insurance and inspection dates
+pl: Lista sprzętu w EQrento: podnośniki ze statusem wynajmu, klientem i lokalizacją, wysokością roboczą, udźwigiem oraz terminami ubezpieczenia i przeglądów
+nl: De materieellijst in EQrento: hoogwerkers met hun verhuurstatus, de klant en de locatie, werkhoogte, laadvermogen en de verzekerings- en keuringsdatums
+
+# h3
+en: Know what is free, right now
+pl: Od razu wiesz, co jest wolne
+nl: Direct zien wat er vrij is
+
+# p
+en: Live statuses show which machines are available, rented until a date, waiting for pickup, reserved or in service. Move a booking in the equipment calendar by dragging&nbsp;it.
+pl: Statusy na żywo pokazują, które maszyny są dostępne, wynajęte do konkretnego dnia, do odbioru, zarezerwowane albo w serwisie. Rezerwację w kalendarzu sprzętu przesuniesz jednym&nbsp;przeciągnięciem.
+nl: Live statussen tonen of een machine beschikbaar is, verhuurd tot een datum, klaar voor ophaling, gereserveerd of in onderhoud. Een reservering in de materieelkalender verplaats je door te&nbsp;slepen.
+
+# h3
+en: No expired inspection slips through
+pl: Żaden przegląd nie wygaśnie niezauważony
+nl: Geen verlopen keuring die erdoor glipt
+
+# p
+en: Inspection and insurance dates come with alerts and reminders, and a machine with an expired inspection can’t be rented&nbsp;out.
+pl: Terminów przeglądów i ubezpieczeń pilnują alerty i przypomnienia, a maszyny z nieważnym przeglądem nie da się&nbsp;wynająć.
+nl: Voor keurings- en verzekeringsdatums krijg je meldingen en herinneringen, en een machine met een verlopen keuring kun je niet&nbsp;verhuren.
+
+# h3
+en: Documents that travel with the machine
+pl: Dokumenty zawsze przy maszynie
+nl: Documenten die met de machine meereizen
+
+# p
+en: Keep documents for a whole model or for a single machine. From the Complete plan, a QR code on the machine opens its documents and maintenance log on&nbsp;site.
+pl: Przechowuj dokumenty dla całego modelu albo dla pojedynczej maszyny. Od planu Complete kod QR na maszynie otwiera jej dokumenty i dziennik konserwacji na&nbsp;miejscu.
+nl: Bewaar documenten voor een heel model of voor één machine. Vanaf het Complete-pakket opent een QR-code op de machine ter plekke de documenten en het&nbsp;onderhoudslogboek.
+
+# h3
+en: See what every machine earns
+pl: Zobacz, ile zarabia każda maszyna
+nl: Zien wat elke machine oplevert
+
+# p
+en: Contracts, services, repairs and costs build each machine’s history, with revenue and cost statistics from its first day in your&nbsp;fleet.
+pl: Umowy, serwisy, naprawy i koszty składają się na historię każdej maszyny, a statystyki przychodów i kosztów liczą się od jej pierwszego dnia w Twojej&nbsp;flocie.
+nl: Contracten, servicebeurten, reparaties en kosten vormen de historie van elke machine, met omzet- en kostenstatistieken vanaf de eerste dag in je&nbsp;vloot.
+
+# p.lead
+en: Everything in Equipment. A tag marks the plan where a feature starts above&nbsp;Essential.
+pl: Wszystko w module Sprzęt. Funkcje z planów wyższych niż Essential mają etykietę z nazwą&nbsp;planu.
+nl: Alles in de module Materieel. Een label toont het pakket waarin een functie zit, als dat hoger is dan&nbsp;Essential.
+
+# h3
+en: Fleet database
+pl: Baza floty
+nl: Vlootbestand
+
+# li
+en: Equipment database with categories and product groups, photos, parameters (working height, load capacity, year of manufacture, warranty) and your own custom fields
+pl: Baza sprzętu z kategoriami i grupami produktów, zdjęciami, parametrami (wysokość robocza, udźwig, rok produkcji, gwarancja) i własnymi polami
+nl: Materieelbestand met categorieën en productgroepen, foto’s, specificaties (werkhoogte, laadvermogen, bouwjaar, garantie) en je eigen velden
+
+# li
+en: Accessories and attachments assigned to a machine
+pl: Akcesoria i osprzęt przypisane do maszyny
+nl: Accessoires en aanbouwdelen gekoppeld aan een machine
+
+# li
+en: New equipment added with “Copy from…” an existing machine, and files copied between machines
+pl: Dodawanie sprzętu przez „Kopiuj z…” istniejącej maszyny i kopiowanie plików między maszynami
+nl: Nieuw materieel toevoegen door een bestaande machine te kopiëren (“Kopiëren van…”), en bestanden kopiëren tussen machines
+
+# li
+en: Search and filters by attributes, CSV export (also with customer data)
+pl: Wyszukiwanie i filtry według atrybutów, eksport do CSV (także z danymi klienta)
+nl: Zoeken en filteren op kenmerken, export naar CSV (ook met klantgegevens)
+
+# li
+en: Multiple branches and companies in one system
+pl: Wiele oddziałów i firm w jednym systemie
+nl: Meerdere vestigingen en bedrijven in één systeem
+
+# li
+en: Each user’s own menu: order, icons and colors
+pl: Własne menu każdego użytkownika: kolejność, ikony i kolory
+nl: Eigen menu per gebruiker: volgorde, iconen en kleuren
+
+# li
+en: Deleting equipment is protected by a verification code from management
+pl: Usuwanie sprzętu chronione kodem weryfikacyjnym od zarządu
+nl: Materieel verwijderen kan alleen met een verificatiecode van de directie
+
+# h3
+en: Availability
+pl: Dostępność
+nl: Beschikbaarheid
+
+# li
+en: Live statuses: available, rented until…, pickup from…, reserved from…, in service
+pl: Statusy na żywo: dostępny, wynajęty do…, odbiór od…, zarezerwowany od…, w serwisie
+nl: Live statussen: beschikbaar, verhuurd tot…, ophalen vanaf…, gereserveerd vanaf…, in onderhoud
+
+# li
+en: Equipment calendar with <span class="nowrap">drag-and-drop</span> bookings
+pl: Kalendarz sprzętu z przeciąganiem rezerwacji
+nl: Materieelkalender met reserveringen via <span class="nowrap">drag-and-drop</span>
+
+# li
+en: The customer and the site shown next to every rented machine
+pl: Klient i lokalizacja przy każdej wynajętej maszynie
+nl: Klant en locatie zichtbaar bij elke verhuurde machine
+
+# li
+en: Equipment map with live GPS positions <span class="mod-tag">Connected</span>
+pl: Mapa sprzętu z pozycjami GPS na żywo <span class="mod-tag">Connected</span>
+nl: Materieelkaart met live GPS-posities <span class="mod-tag">Connected</span>
+
+# li
+en: Every machine can be connected to a telemetry device with GPS <span class="mod-tag">Connected</span>
+pl: Do każdej maszyny możesz podłączyć urządzenie telemetryczne z GPS <span class="mod-tag">Connected</span>
+nl: Elke machine kan worden gekoppeld aan een telemetrieapparaat met GPS <span class="mod-tag">Connected</span>
+
+# h3
+en: Inspections, documents and history
+pl: Przeglądy, dokumenty i historia
+nl: Keuringen, documenten en historie
+
+# li
+en: Inspection and insurance dates with alerts and reminders
+pl: Terminy przeglądów i ubezpieczeń z alertami i przypomnieniami
+nl: Keurings- en verzekeringsdatums met meldingen en herinneringen
+
+# li
+en: A machine with an expired inspection is blocked from rental
+pl: Blokada wynajmu maszyny z nieważnym przeglądem
+nl: Een machine met een verlopen keuring is geblokkeerd voor verhuur
+
+# li
+en: Documents assigned to a model (copied when you duplicate a machine) or to a single machine, e.g. a CE certificate
+pl: Dokumenty przypisane do modelu (kopiowane przy duplikowaniu maszyny) lub do pojedynczej maszyny, np. certyfikat CE
+nl: Documenten gekoppeld aan een model (gekopieerd als je een machine dupliceert) of aan één machine, bijv. een CE-certificaat
+
+# li
+en: QR code on the machine that opens its documents and maintenance log <span class="mod-tag">Complete</span>
+pl: Kod QR na maszynie, który otwiera jej dokumenty i dziennik konserwacji <span class="mod-tag">Complete</span>
+nl: QR-code op de machine die de documenten en het onderhoudslogboek opent <span class="mod-tag">Complete</span>
+
+# li
+en: Current engine hours, and the hours or days left to the next service
+pl: Aktualne motogodziny oraz liczba godzin lub dni do następnego serwisu
+nl: Actuele draaiuren en het aantal uren of dagen tot de volgende servicebeurt
+
+# li
+en: Machine history: contracts, services, repairs and costs
+pl: Historia maszyny: umowy, serwisy, naprawy i koszty
+nl: Machinehistorie: contracten, servicebeurten, reparaties en kosten
+
+# li
+en: Revenue and cost statistics for every machine since day one (its profitability)
+pl: Statystyki przychodów i kosztów każdej maszyny od pierwszego dnia (jej rentowność)
+nl: Omzet- en kostenstatistieken per machine vanaf dag één (het rendement)
+
+# span.mod-link__text
+en: Offers show every machine’s availability for the dates your customer asks for.
+pl: Oferta pokazuje dostępność każdej maszyny w terminie, o który pyta klient.
+nl: Offertes tonen per machine de beschikbaarheid in de periode die je klant vraagt.
+
+# span.mod-link__text
+en: Checklists, repairs and recurring service land in the machine’s history.
+pl: Checklisty, naprawy i serwisy okresowe trafiają do historii maszyny.
+nl: Checklists, reparaties en periodiek onderhoud komen in de machinehistorie.
+
+# span.mod-link__text
+en: Live position and engine hours for every connected machine.
+pl: Pozycja na żywo i motogodziny każdej podłączonej maszyny.
+nl: Live locatie en draaiuren van elke gekoppelde machine.
+
+# p
+en: The equipment database, the calendar, documents and machine history are part of Essential. QR codes on machines start with Complete, and the live GPS map and telemetry devices with&nbsp;Connected.
+pl: Baza sprzętu, kalendarz, dokumenty i historia maszyn są w planie Essential. Kody QR na maszynach są dostępne od planu Complete, a mapa GPS na żywo i urządzenia telemetryczne – od&nbsp;Connected.
+nl: Het materieelbestand, de kalender, documenten en machinehistorie zitten in Essential. QR-codes op machines komen erbij vanaf Complete, de live GPS-kaart en telemetrieapparaten vanaf&nbsp;Connected.
+

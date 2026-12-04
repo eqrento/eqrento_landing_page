@@ -34,11 +34,16 @@ jobs:
       # the prices are written in index.html (teaser) and pricing.html: no preview while they differ
       - name: Check that the prices match on both pages
         run: bash .github/scripts/check-prices.sh
+      # pl/ and nl/ are generated from the English pages (i18n/README.md). On the preview only a warning when they are
+      # out of date or a translation is missing (the rest still shows); the publish to eqrento.com stops on it.
+      - name: Check the language versions (warning only)
+        run: perl i18n/build.pl check || echo "::warning::Language versions out of date or not fully translated – run perl i18n/build.pl (details in this step's log)"
       - name: Setup Pages
         uses: actions/configure-pages@v6
-      # server/ holds the form-to-e-mail service, which is not part of the website (see server/form-mail/README.md)
-      - name: Leave the server folder out of the preview
-        run: rm -rf server
+      # server/ holds the form-to-e-mail service, which is not part of the website (see server/form-mail/README.md);
+      # i18n/ holds the translation tables and the generator of pl/ and nl/
+      - name: Leave the server and i18n folders out of the preview
+        run: rm -rf server i18n
       - name: Upload artifact
         # v5 pairs with deploy-pages v5 (v3 from 2024 with deploy-pages v5: on 24 Nov 2026 the deploy step often found
         # no artifact right after a successful upload). Hidden files stay out (the site has none; .git/.github never go in)
