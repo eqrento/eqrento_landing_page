@@ -3,8 +3,8 @@
 
 # meta[content=og:image:alt] · 14 pages
 en: EQrento – your rental business, automated end to end
-pl: EQrento – Twoja wypożyczalnia na autopilocie
-nl: EQrento – jouw verhuurbedrijf op autopiloot
+pl: EQrento – Twoja wypożyczalnia w pełni zautomatyzowana
+nl: EQrento – jouw verhuurbedrijf, volledig geautomatiseerd
 
 # a.skip-link · 14 pages
 en: Skip to content
@@ -79,7 +79,7 @@ nl: Magazijn (WMS)
 # a.nav__sublink · 14 pages
 en: Equipment sales
 pl: Sprzedaż maszyn
-nl: Materieelverkoop
+nl: Materieel&shy;verkoop
 
 # a.nav__sublink · 14 pages
 en: Invoicing
@@ -600,7 +600,7 @@ nl: Meerdere btw-tarieven
 
 # th · 2 pages
 en: Purchase history and purchase values of parts and products
-pl: Historia i wartość zakupów części oraz produktów
+pl: Historia i wartość zakupów części oraz towarów
 nl: Inkoopgeschiedenis en inkoopwaarden van onderdelen en producten
 
 # th · 2 pages
@@ -685,7 +685,7 @@ nl: In het Enterprise-pakket
 
 # span.mod-link__text · 2 pages
 en: Spare parts and products are sold straight from stock.
-pl: Części zamienne i produkty sprzedajesz prosto z magazynu.
+pl: Części zamienne i towary sprzedajesz prosto z magazynu.
 nl: Onderdelen en producten verkoop je direct uit voorraad.
 
 # h2.h2 · 2 pages

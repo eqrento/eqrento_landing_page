@@ -24,7 +24,7 @@ nl: Vraag het in gewone taal. <br>Binnen seconden een tabel of&nbsp;grafiek.
 # p.lead
 en: Which machines sat idle? Who owes you money? How much did each branch earn? The AI Assistant answers from your current EQrento data and shows where the numbers came&nbsp;from.
 pl: Które maszyny stały bez wynajmu? Kto jest Ci winien pieniądze? Ile zarobił każdy oddział? Asystent AI odpowiada na podstawie aktualnych danych z Twojego EQrento i pokazuje, skąd pochodzą&nbsp;liczby.
-nl: Welke machines stonden stil? Wie is je nog geld schuldig? Hoeveel heeft elke vestiging verdiend? De AI-assistent antwoordt op basis van je actuele EQrento-gegevens en laat zien waar de cijfers vandaan&nbsp;komen.
+nl: Welke machines werden niet verhuurd? Wie is je nog geld schuldig? Hoeveel heeft elke vestiging verdiend? De AI-assistent antwoordt op basis van je actuele EQrento-gegevens en laat zien waar de cijfers vandaan&nbsp;komen.
 
 # p.mod-hero__plan
 en: A paid add-on in every plan
@@ -142,9 +142,9 @@ pl: „Ile zarobiliśmy w tym miesiącu, licząc też wynajmy jeszcze bez faktur
 nl: “Hoeveel hebben we deze maand verdiend, inclusief verhuur die nog niet gefactureerd is?”
 
 # li
-en: “Which machines sat idle the longest in Q3?”
-pl: „Które maszyny w Q3 najdłużej stały bez wynajmu?”
-nl: “Welke machines stonden in Q3 het langst stil?”
+en: “Which machines sat idle the longest in Q1 2026?”
+pl: „Które maszyny w Q1 2026 najdłużej stały bez wynajmu?”
+nl: “Welke machines stonden in Q1 2026 het langst onverhuurd?”
 
 # li
 en: “Rental revenue by branch this year”

@@ -178,7 +178,7 @@ nl: Alles van Connected, plus:
 
 # li
 en: Warehouse (WMS) for parts and products
-pl: Magazyn (WMS) części i produktów
+pl: Magazyn (WMS) części i towarów
 nl: Magazijn (WMS) voor onderdelen en producten
 
 # li
@@ -193,7 +193,7 @@ nl: API-koppelingen en ontwikkeling op maat
 
 # li
 en: Dedicated account manager
-pl: Osobisty opiekun klienta
+pl: Opiekun klienta
 nl: Eigen accountmanager
 
 # li
@@ -433,7 +433,7 @@ nl: Analyses en statistieken van materieel
 
 # th
 en: Custom product hierarchies
-pl: Własne hierarchie produktów
+pl: Własne hierarchie asortymentu
 nl: Eigen producthiërarchieën
 
 # th
@@ -528,7 +528,7 @@ nl: Goedkeuring van service en reparaties door een leidinggevende
 
 # th
 en: Stock levels and stock value of parts and products, across multiple warehouses
-pl: Stany i wartość magazynowa części i produktów w wielu magazynach
+pl: Stany i wartość magazynowa części i towarów w wielu magazynach
 nl: Voorraadniveaus en voorraadwaarde van onderdelen en producten, over meerdere magazijnen
 
 # th
@@ -538,7 +538,7 @@ nl: Ontvangsten, uitgiftes en verplaatsingen tussen magazijnen
 
 # th
 en: Full control of parts and products moving in and out of the warehouse
-pl: Pełna kontrola ruchu części i produktów w magazynie
+pl: Pełna kontrola ruchu części i towarów w magazynie
 nl: Volledige controle over in- en uitgaande onderdelen en producten
 
 # th
@@ -578,7 +578,7 @@ nl: Een gehuurde machine verkopen aan de huurder
 
 # th
 en: Sale of spare parts and products
-pl: Sprzedaż części zamiennych i produktów
+pl: Sprzedaż części zamiennych i towarów
 nl: Verkoop van onderdelen en producten
 
 # th

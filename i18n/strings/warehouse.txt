@@ -8,7 +8,7 @@ nl: Magazijn (WMS) – onderdelen en voorraad voor verhuurbedrijven | EQrento
 
 # meta[content=description]
 en: Spare parts and products across all your warehouses: stock levels and value, parts booked to service orders and low-stock alerts. Part of the EQrento Enterprise plan.
-pl: Części zamienne i produkty we wszystkich Twoich magazynach: stany i ich wartość, części rozchodowane na zlecenia serwisowe i alerty o niskim stanie. Moduł dostępny w planie EQrento Enterprise.
+pl: Części zamienne i towary we wszystkich Twoich magazynach: stany i ich wartość, części rozchodowane na zlecenia serwisowe i alerty o niskim stanie. Moduł dostępny w planie EQrento Enterprise.
 nl: Onderdelen en producten in al je magazijnen: voorraad en voorraadwaarde, onderdelen geboekt op serviceorders en meldingen bij lage voorraad. Inbegrepen in het Enterprise-pakket van EQrento.
 
 # p.kicker
@@ -18,7 +18,7 @@ nl: Functies · Magazijn (WMS)
 
 # h1.h2
 en: Parts and stock under control. <br>Tied to every service&nbsp;order.
-pl: Części i magazyn pod kontrolą. <br>Powiązane ze zleceniami&nbsp;serwisowymi.
+pl: Części i magazyn pod kontrolą. <br>Powiązane ze zleceniami serwisowymi.
 nl: Onderdelen en voorraad op orde. <br>Gekoppeld aan elke&nbsp;serviceorder.
 
 # p.lead
@@ -88,7 +88,7 @@ nl: Meerdere magazijnen, met voorraad en voorraadwaarde
 
 # li
 en: Inventory categories for parts and products
-pl: Kategorie magazynowe dla części i produktów
+pl: Kategorie magazynowe dla części i towarów
 nl: Voorraadcategorieën voor onderdelen en producten
 
 # li
@@ -103,7 +103,7 @@ nl: Voorraadmutaties
 
 # li
 en: Movement documents created automatically for receipts and issues
-pl: Automatyczne dokumenty magazynowe przy przyjęciach i wydaniach
+pl: Automatyczne dokumenty transportowe przy przyjęciach i wydaniach
 nl: Documenten voor ontvangst en uitgifte automatisch aangemaakt
 
 # li
@@ -118,7 +118,7 @@ nl: Onderdelen gereserveerd voor serviceorders en daarop uitgegeven
 
 # li
 en: External issues and the sale of products with an invoice (the issue is created automatically)
-pl: Wydania zewnętrzne i sprzedaż produktów z fakturą (wydanie tworzy się automatycznie)
+pl: Wydania zewnętrzne i sprzedaż towarów z fakturą (wydanie tworzy się automatycznie)
 nl: Externe uitgiftes en verkoop van producten met factuur (de uitgifte wordt automatisch aangemaakt)
 
 # h3
@@ -143,6 +143,6 @@ nl: Een verkoop uit voorraad maakt zelf factuur en uitgifte aan.
 
 # p
 en: Warehouse (WMS) comes with Enterprise, together with equipment and parts sales, custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
-pl: Magazyn (WMS) wchodzi w skład planu Enterprise, razem ze sprzedażą maszyn i części, integracjami na zamówienie i osobistym opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+pl: Magazyn (WMS) wchodzi w skład planu Enterprise, razem ze sprzedażą maszyn i części, integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
 nl: Magazijn (WMS) zit in Enterprise, samen met materieel- en onderdelenverkoop, koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
 

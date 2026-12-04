@@ -18,8 +18,8 @@ nl: <span>Materieelverhuur</span>software
 
 # h1.hero__title
 en: Your rental business,<br>automated end to end.
-pl: Twoja wypożyczalnia<br>na autopilocie.
-nl: Jouw verhuurbedrijf<br>op autopiloot.
+pl: Twoja wypożyczalnia<br>w pełni zautomatyzowana.
+nl: Jouw verhuurbedrijf<br>volledig geautomatiseerd.
 
 # p.hero__lead
 en: Offers, contracts, transport, service and invoicing in one connected system&nbsp;– plus telematics that bills every extra hour and an AI Assistant for your&nbsp;data.
@@ -37,9 +37,9 @@ pl: Telematyka nalicza nadgodziny
 nl: Telematica factureert overuren
 
 # li
-en: Driver &amp; mechanic apps
-pl: Aplikacje kierowcy i mechanika
-nl: Apps voor chauffeurs en monteurs
+en: Driver &amp; mechanic app
+pl: Aplikacja kierowcy i mechanika
+nl: App voor chauffeurs en monteurs
 
 # li
 en: Live in weeks, not&nbsp;months
@@ -177,9 +177,9 @@ pl: Telematyka, która nalicza każdą nadgodzinę – na Twoich urządzeniach l
 nl: Telematica die elk extra uur factureert – met je eigen GPS-trackers of de&nbsp;onze
 
 # li
-en: Driver and mechanic apps&nbsp;– photos and signatures captured in the&nbsp;field
-pl: Aplikacje kierowcy i mechanika – zdjęcia i podpisy zbierane w terenie
-nl: Apps voor chauffeurs en monteurs – foto’s en handtekeningen vastgelegd op&nbsp;locatie
+en: One app for drivers and mechanics&nbsp;– photos and signatures captured in the&nbsp;field
+pl: Jedna aplikacja dla kierowców i mechaników – zdjęcia i podpisy zbierane w terenie
+nl: Eén app voor chauffeurs en monteurs – foto’s en handtekeningen vastgelegd op&nbsp;locatie
 
 # li
 en: AI Assistant&nbsp;– ask about your data, get a clear answer in&nbsp;seconds
@@ -302,8 +302,8 @@ pl: Kluczowe funkcje <br>i to, co nas wyróżnia
 nl: Belangrijkste functies <br>en wat ons onderscheidt
 
 # p
-en: Build an offer in under a minute from live fleet availability&nbsp;– machines are picked and priced for you from day-range and monthly price lists, with discounts and any additional costs you need. One click turns it into a contract, signed electronically on&nbsp;mobile. <a class="feat__more" href="offers-contracts">More about offers and contracts</a>
-pl: Ofertę przygotujesz w niecałą minutę na podstawie aktualnej dostępności floty – system podpowiada maszyny i wylicza ceny z cennika dziennego (z przedziałami) albo miesięcznego, z rabatami i wszystkimi potrzebnymi kosztami dodatkowymi. Jednym kliknięciem zamienisz ją w umowę, którą klient podpisze elektronicznie na&nbsp;telefonie. <a class="feat__more" href="offers-contracts">Więcej o ofertach i umowach</a>
+en: Build an offer in under a minute from live fleet availability&nbsp;– machines are suggested and priced for you from day-range and monthly price lists, with discounts and any additional costs you need. One click turns it into a contract, signed electronically on&nbsp;mobile. <a class="feat__more" href="offers-contracts">More about offers and contracts</a>
+pl: Ofertę przygotujesz w niecałą minutę na podstawie aktualnej dostępności floty – system podpowiada maszyny i wylicza ceny z cennika z przedziałami albo z cennika miesięcznego, z rabatami i wszystkimi potrzebnymi kosztami dodatkowymi. Jednym kliknięciem zamienisz ją w umowę, którą klient podpisze elektronicznie na&nbsp;telefonie. <a class="feat__more" href="offers-contracts">Więcej o ofertach i umowach</a>
 nl: Maak in minder dan een minuut een offerte op basis van de actuele beschikbaarheid van je vloot – het systeem stelt machines voor en berekent de prijs volgens dagprijslijsten met staffels of maandprijslijsten, inclusief kortingen en alle extra kosten die je nodig hebt. Met één klik maak je er een contract van, dat de klant elektronisch ondertekent op de&nbsp;smartphone. <a class="feat__more" href="offers-contracts">Meer over offertes en contracten</a>
 
 # p
@@ -343,8 +343,8 @@ nl: Als een verhuur afloopt, staat de factuur klaar – automatisch berekend uit
 
 # p
 en: Ask about your business in plain language: which machines sat idle, who owes you money, how much each branch earned. The AI Assistant reads all your EQrento data&nbsp;– equipment, orders, transport, service, telematics and invoices&nbsp;– and answers in seconds with a table or a chart, showing where the numbers came from. No reports to build or&nbsp;browse. <a class="feat__more" href="ai-assistant">More about the AI Assistant</a>
-pl: Pytaj o swoją firmę zwykłym językiem: które maszyny stały bezczynnie, kto zalega z płatnościami, ile zarobił każdy oddział. Asystent AI sięga do wszystkich Twoich danych w EQrento – o sprzęcie, zamówieniach, transporcie, serwisie, telematyce i fakturach – i w kilka sekund odpowiada tabelą lub wykresem, pokazując, skąd pochodzą liczby. Bez budowania i przeglądania&nbsp;raportów. <a class="feat__more" href="ai-assistant">Więcej o Asystencie AI</a>
-nl: Stel vragen over je bedrijf in gewone taal: welke machines stilstonden, wie je nog geld schuldig is, hoeveel elke vestiging verdiende. De AI-assistent leest al je EQrento-data – materieel, orders, transport, service, telematica en facturen – en antwoordt binnen seconden met een tabel of grafiek, en laat zien waar de cijfers vandaan komen. Geen rapporten bouwen of&nbsp;doorzoeken. <a class="feat__more" href="ai-assistant">Meer over de AI-assistent</a>
+pl: Pytaj o swoją firmę zwykłym językiem: które maszyny stały bez wynajmu, kto zalega z płatnościami, ile zarobił każdy oddział. Asystent AI sięga do wszystkich Twoich danych w EQrento – o sprzęcie, zamówieniach, transporcie, serwisie, telematyce i fakturach – i w kilka sekund odpowiada tabelą lub wykresem, pokazując, skąd pochodzą liczby. Bez budowania i przeglądania&nbsp;raportów. <a class="feat__more" href="ai-assistant">Więcej o Asystencie AI</a>
+nl: Stel vragen over je bedrijf in gewone taal: welke machines niet verhuurd waren, wie je nog geld schuldig is, hoeveel elke vestiging verdiende. De AI-assistent leest al je EQrento-data – materieel, orders, transport, service, telematica en facturen – en antwoordt binnen seconden met een tabel of grafiek, en laat zien waar de cijfers vandaan komen. Geen rapporten bouwen of&nbsp;doorzoeken. <a class="feat__more" href="ai-assistant">Meer over de AI-assistent</a>
 
 # img[alt]
 en: EQrento app – Offers &amp; contracts
@@ -568,8 +568,8 @@ nl: Wat doet de AI-assistent?
 
 # p
 en: It answers questions about everything in EQrento, in plain language. Ask “Which machines earned the most last month?”, “Which customers have overdue invoices?”, “Which machines are idle this week?” or “How many hours did the JLG 600AJ work outside the contract?”&nbsp;– it looks across equipment, orders, transport, service, telematics and invoices and replies in seconds with a clear answer, a table or a chart, showing where the data came from. No reports to build or browse. The AI Assistant is a paid add-on, available in every&nbsp;plan.
-pl: Odpowiada zwykłym językiem na pytania o wszystko, co masz w EQrento. Zapytaj: „Które maszyny zarobiły najwięcej w zeszłym miesiącu?”, „Którzy klienci mają zaległe faktury?”, „Które maszyny stoją w tym tygodniu bezczynnie?” albo „Ile godzin JLG 600AJ przepracował ponad umowę?” – Asystent przejrzy sprzęt, zamówienia, transport, serwis, telematykę i faktury, a w kilka sekund poda jasną odpowiedź, tabelę lub wykres i pokaże, skąd pochodzą dane. Bez budowania i przeglądania raportów. Asystent AI to płatny dodatek, dostępny w każdym&nbsp;planie.
-nl: Hij beantwoordt vragen over alles in EQrento, in gewone taal. Vraag “Welke machines brachten vorige maand het meest op?”, “Welke klanten hebben achterstallige facturen?”, “Welke machines staan deze week stil?” of “Hoeveel uur draaide de JLG 600AJ buiten het contract?” – hij zoekt in materieel, orders, transport, service, telematica en facturen en geeft binnen seconden een helder antwoord, een tabel of een grafiek, inclusief waar de gegevens vandaan komen. Geen rapporten bouwen of doorzoeken. De AI-assistent is een betaalde add-on, beschikbaar in elk&nbsp;pakket.
+pl: Odpowiada zwykłym językiem na pytania o wszystko, co masz w EQrento. Zapytaj: „Które maszyny zarobiły najwięcej w zeszłym miesiącu?”, „Którzy klienci mają zaległe faktury?”, „Które maszyny stoją w tym tygodniu bez wynajmu?” albo „Ile godzin JLG 600AJ przepracował ponad umowę?” – Asystent przejrzy sprzęt, zamówienia, transport, serwis, telematykę i faktury, a w kilka sekund poda jasną odpowiedź, tabelę lub wykres i pokaże, skąd pochodzą dane. Bez budowania i przeglądania raportów. Asystent AI to płatny dodatek, dostępny w każdym&nbsp;planie.
+nl: Hij beantwoordt vragen over alles in EQrento, in gewone taal. Vraag “Welke machines brachten vorige maand het meest op?”, “Welke klanten hebben achterstallige facturen?”, “Welke machines zijn deze week niet verhuurd?” of “Hoeveel uur draaide de JLG 600AJ buiten het contract?” – hij zoekt in materieel, orders, transport, service, telematica en facturen en geeft binnen seconden een helder antwoord, een tabel of een grafiek, inclusief waar de gegevens vandaan komen. Geen rapporten bouwen of doorzoeken. De AI-assistent is een betaalde add-on, beschikbaar in elk&nbsp;pakket.
 
 # span
 en: What does it cost?

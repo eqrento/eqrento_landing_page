@@ -38,7 +38,7 @@ nl: Stap voor stap van “te koop” naar “verkocht”
 
 # p
 en: Machines for sale have their own database, apart from the rental fleet. Each one moves through clear steps: available, reservation, pro&nbsp;forma, VAT invoice,&nbsp;sold.
-pl: Maszyny na sprzedaż mają własną bazę, oddzielną od floty do wynajmu. Każda przechodzi przez jasne statusy: dostępny, rezerwacja, proforma, faktura VAT,&nbsp;sprzedany.
+pl: Maszyny na sprzedaż mają własną bazę, oddzielną od floty do wynajmu. Każda przechodzi przez jasne statusy: dostępny, zarezerwowany, proforma, faktura VAT,&nbsp;sprzedany.
 nl: Machines die te koop staan, hebben een eigen database, los van de verhuurvloot. Elke machine doorloopt duidelijke stappen: beschikbaar, reservering, proformafactuur, btw-factuur,&nbsp;verkocht.
 
 # h3
@@ -88,7 +88,7 @@ nl: Database van materieel te koop, los van de verhuurvloot
 
 # li
 en: Sale status: available → reservation → pro&nbsp;forma → VAT invoice → sold
-pl: Status sprzedaży: dostępny → rezerwacja → proforma → faktura VAT → sprzedany
+pl: Status sprzedaży: dostępny → zarezerwowany → proforma → faktura VAT → sprzedany
 nl: Verkoopstatus: beschikbaar → reservering → proformafactuur → btw-factuur → verkocht
 
 # li
@@ -118,7 +118,7 @@ nl: Verkoop van een verhuurde machine aan de huurder
 
 # li
 en: Spare parts and products sold from the warehouse
-pl: Sprzedaż części zamiennych i produktów z magazynu
+pl: Sprzedaż części zamiennych i towarów z magazynu
 nl: Verkoop van onderdelen en producten uit het magazijn
 
 # h3
@@ -148,6 +148,6 @@ nl: Serviceorders en herinneringen voor je verkochte machines.
 
 # p
 en: Equipment and parts sales come with Enterprise, together with Warehouse (WMS), custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
-pl: Sprzedaż maszyn i części wchodzi w skład planu Enterprise, razem z Magazynem (WMS), integracjami na zamówienie i osobistym opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+pl: Sprzedaż maszyn i części wchodzi w skład planu Enterprise, razem z Magazynem (WMS), integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
 nl: Materieel- en onderdelenverkoop zit in Enterprise, samen met Magazijn (WMS), koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
 

@@ -18,8 +18,8 @@ nl: Klantcase · GPS vs&nbsp;contract
 
 # h1.case-hero__title
 en: Every hour on site, <em>seen.</em> Every invoice, their&nbsp;call.
-pl: Każda godzina na budowie – <em>widoczna.</em> Każda faktura – ich&nbsp;decyzja.
-nl: Elk uur op de bouw <em>in beeld.</em> Over elke factuur beslissen&nbsp;zij.
+pl: Każda godzina pracy u klienta – <em>widoczna.</em> Każda faktura – ich&nbsp;decyzja.
+nl: Elk uur bij de klant <em>in beeld.</em> Over elke factuur beslissen&nbsp;zij.
 
 # p.lead
 en: BAC Polska runs its entire rental business in EQrento, from offer and transport to service, warehouse and invoicing. GPS engine hours are checked against every contract; the office decides what to&nbsp;bill.
@@ -42,9 +42,9 @@ pl: O firmie BAC Polska
 nl: Over BAC Polska
 
 # span
-en: Mobile work platforms rental · Poland
-pl: Wynajem podestów ruchomych · Polska
-nl: Hoogwerkerverhuur · Polen
+en: Rental and sale of mobile work platforms, boom lifts and telehandlers · Poland
+pl: Wynajem i sprzedaż podestów ruchomych, podnośników koszowych i ładowarek teleskopowych · Polska
+nl: Verhuur en verkoop van hoogwerkers en verreikers · Polen
 
 # dt
 en: On EQrento since
@@ -219,8 +219,8 @@ nl: Machines stoppen niet op vrijdag om 5&nbsp;uur.
 
 # p
 en: A rental contract says five days, eight hours a day. What actually happens on site is another story: a Saturday shift to catch up, a second crew in the evening, a machine kept running “just for an&nbsp;hour”.
-pl: Umowa najmu przewiduje pięć dni po osiem godzin. Na budowie bywa jednak różnie: sobotnia zmiana, żeby nadrobić zaległości, druga ekipa wieczorem, maszyna pracująca „jeszcze tylko&nbsp;godzinkę”.
-nl: In het huurcontract staat: vijf dagen, acht uur per dag. Wat er op de bouw echt gebeurt, is een ander verhaal: een zaterdagdienst om achterstand in te halen, een tweede ploeg ’s avonds, een machine die blijft draaien, “nog even een&nbsp;uurtje”.
+pl: Umowa najmu przewiduje pięć dni po osiem godzin. U klienta bywa jednak różnie: sobotnia zmiana, żeby nadrobić zaległości, druga ekipa wieczorem, maszyna pracująca „jeszcze tylko&nbsp;godzinkę”.
+nl: In het huurcontract staat: vijf dagen, acht uur per dag. Wat er bij de klant echt gebeurt, is een ander verhaal: een zaterdagdienst om achterstand in te halen, een tweede ploeg ’s avonds, een machine die blijft draaien, “nog even een&nbsp;uurtje”.
 
 # p
 en: Before EQrento, BAC Polska worked across several separate systems. Telemetry data lived in one place, contracts in another, and someone had to compare them by hand. Extra hours were noticed by chance, if at&nbsp;all.
@@ -553,9 +553,9 @@ pl: =
 nl: =
 
 # small
-en: Rental Manager, BAC Polska
-pl: Kierownik wynajmu, BAC Polska
-nl: Verhuurmanager, BAC Polska
+en: Sales and Logistics Specialist, BAC Polska
+pl: Specjalista ds. handlu i logistyki, BAC Polska
+nl: Specialist verkoop en logistiek, BAC Polska
 
 # h3.case-card__title
 en: What the rental team values most

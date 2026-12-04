@@ -53,7 +53,7 @@ nl: Bereken je besparing
 
 # a.btn
 en: Order a pilot
-pl: Zamów pilotaż
+pl: Poproś o pilotaż
 nl: Vraag een pilot aan
 
 # p.sr-only
@@ -158,8 +158,8 @@ nl: Je machines werken meer dan je factureert
 
 # p.lead
 en: Nobody is cheating. The customer has a deadline, the machine is on site, and nobody compares the hour meter with the&nbsp;contract.
-pl: Nikt nie oszukuje. Klient goni termin, maszyna jest na budowie, a licznika motogodzin nikt nie porównuje z umową.
-nl: Niemand speelt vals. De klant heeft een deadline, de machine staat op de bouwplaats en niemand vergelijkt de urenteller met het&nbsp;contract.
+pl: Nikt nie oszukuje. Klient goni termin, maszyna jest u klienta, a licznika motogodzin nikt nie porównuje z umową.
+nl: Niemand speelt vals. De klant heeft een deadline, de machine staat bij de klant en niemand vergelijkt de urenteller met het&nbsp;contract.
 
 # h3
 en: Weekends and holidays
@@ -463,8 +463,8 @@ nl: Accuspanning
 
 # p
 en: See the battery condition of every machine in the report, useful for electric scissor lifts and machines standing idle on&nbsp;site.
-pl: W raporcie widzisz stan akumulatora każdej maszyny. Przydaje się to przy elektrycznych podnośnikach nożycowych i maszynach, które stoją bezczynnie na&nbsp;budowie.
-nl: Je ziet in het rapport de accuconditie van elke machine: handig bij elektrische schaarhoogwerkers en machines die op de bouwplaats&nbsp;stilstaan.
+pl: W raporcie widzisz stan akumulatora każdej maszyny. Przydaje się to przy elektrycznych podnośnikach nożycowych i maszynach, które stoją bezczynnie u&nbsp;klienta.
+nl: Je ziet in het rapport de accuconditie van elke machine: handig bij elektrische schaarhoogwerkers en machines die bij de klant&nbsp;stilstaan.
 
 # h3
 en: GPS position

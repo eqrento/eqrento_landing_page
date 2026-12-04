@@ -83,7 +83,7 @@ nl: Vlootbestand
 
 # li
 en: Equipment database with categories and product groups, photos, parameters (working height, load capacity, year of manufacture, warranty) and your own custom fields
-pl: Baza sprzętu z kategoriami i grupami produktów, zdjęciami, parametrami (wysokość robocza, udźwig, rok produkcji, gwarancja) i własnymi polami
+pl: Baza sprzętu z kategoriami i grupami asortymentowymi, zdjęciami, parametrami (wysokość robocza, udźwig, rok produkcji, gwarancja) i własnymi polami
 nl: Materieelbestand met categorieën en productgroepen, foto’s, specificaties (werkhoogte, laadvermogen, bouwjaar, garantie) en je eigen velden
 
 # li

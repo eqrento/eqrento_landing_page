@@ -7,9 +7,9 @@ pl: Polityka cookies – EQrento
 nl: Cookiebeleid – EQrento
 
 # meta[content=description]
-en: What the EQrento website stores on your device (no cookies at present, only your cookie-banner choice), the legal basis, and how to manage your choices.
-pl: Co serwis EQrento zapisuje na Twoim urządzeniu (obecnie nie są to pliki cookies, tylko Twój wybór z banera cookies), na jakiej podstawie prawnej i jak zarządzać swoimi wyborami.
-nl: Wat de EQrento-website op je apparaat opslaat (momenteel geen cookies, alleen je keuze uit de cookiebanner), de rechtsgrond en hoe je je keuzes beheert.
+en: What the EQrento website stores on your device, the legal basis, and how to manage your choices.
+pl: Co serwis EQrento zapisuje na Twoim urządzeniu, na jakiej podstawie prawnej i jak zarządzać swoimi wyborami.
+nl: Wat de EQrento-website op je apparaat opslaat, de rechtsgrond en hoe je je keuzes beheert.
 
 # meta[content=og:description]
 en: What the EQrento website stores on your device and how to manage your choices.
@@ -352,9 +352,9 @@ pl: w stopce Serwisu. Gdy wycofujesz zgodę, usuwamy z Twojej przeglądarki wła
 nl: in de footer van de Website. Als je je toestemming intrekt, verwijderen we de eigen items van deze tools uit je browser en laden we de pagina opnieuw, zodat ze niet meer werken; cookies die op domeinen van Microsoft zijn geplaatst, kun je verwijderen in je browserinstellingen. Het intrekken van toestemming heeft geen invloed op de rechtmatigheid van de verwerking vóór de intrekking.
 
 # p
-en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page. It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
-pl: Strony ofert, które przygotowujemy dla poszczególnych klientów, pytają wyłącznie o zgodę na analitykę (Google Analytics, Hotjar i Microsoft Clarity) – w krótkim komunikacie wyświetlanym po otwarciu oferty; odpowiedź możesz zmienić przez „Ustawienia cookies” na dole strony oferty. Chodzi o to samo ustawienie co kategoria „Analityczne” w banerze, więc Twój wybór obowiązuje w całym Serwisie; Twój wybór dotyczący kategorii „Marketingowe” pozostaje taki, jaki ustawiono w banerze.
-nl: Offertepagina’s die we voor individuele klanten opstellen, vragen alleen om toestemming voor analyse (Google Analytics, Hotjar en Microsoft Clarity), in een korte melding die verschijnt nadat je de offerte hebt geopend; je kunt je antwoord wijzigen via “Ustawienia cookies” onderaan de offertepagina. Het is dezelfde instelling als de categorie Analytisch in de banner, dus je keuze geldt voor de hele Website; je keuze voor Marketing blijft zoals je die in de banner hebt ingesteld.
+en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page (“Cookie settings” in the English version of an offer, “Sīkdatņu iestatījumi” in the Latvian version). It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
+pl: Strony ofert, które przygotowujemy dla poszczególnych klientów, pytają wyłącznie o zgodę na analitykę (Google Analytics, Hotjar i Microsoft Clarity) – w krótkim komunikacie wyświetlanym po otwarciu oferty; odpowiedź możesz zmienić przez „Ustawienia cookies” na dole strony oferty (w angielskiej wersji oferty: „Cookie settings”, w łotewskiej: „Sīkdatņu iestatījumi”). Chodzi o to samo ustawienie co kategoria „Analityczne” w banerze, więc Twój wybór obowiązuje w całym Serwisie; Twój wybór dotyczący kategorii „Marketingowe” pozostaje taki, jaki ustawiono w banerze.
+nl: Offertepagina’s die we voor individuele klanten opstellen, vragen alleen om toestemming voor analyse (Google Analytics, Hotjar en Microsoft Clarity), in een korte melding die verschijnt nadat je de offerte hebt geopend; je kunt je antwoord wijzigen via “Ustawienia cookies” onderaan de offertepagina (“Cookie settings” in de Engelse versie van een offerte, “Sīkdatņu iestatījumi” in de Letse versie). Het is dezelfde instelling als de categorie Analytisch in de banner, dus je keuze geldt voor de hele Website; je keuze voor Marketing blijft zoals je die in de banner hebt ingesteld.
 
 # p
 en: You can also decide in your browser settings whether websites may store and read information on your device, and delete what is already stored:

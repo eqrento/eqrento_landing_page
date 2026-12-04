@@ -298,6 +298,15 @@ html:not(.js) .nav__item:hover .nav__menu, html:not(.js) .nav__item:focus-within
 .hero__lead { font-size: var(--lead); line-height: 1.5; color: var(--gray); }
 /* headline: two short sentences, each kept on its own line (the <br>) – sized so the longer one fits */
 .hero__title { font-size: clamp(34px, 2.95vw, 56px); max-width: none; white-space: nowrap; }
+/* Polish and Dutch headline (Łukasz, 4 Dec 2026: „Twoja wypożyczalnia w pełni zautomatyzowana”): the longer line is
+   13.2em („w pełni zautomatyzowana.”) and 13.3em (“volledig geautomatiseerd.”) against the English 11.5em, so at most
+   52px on wide screens (at 56px it ran into the screen picture at 1920px) and, on phones, sized to that line like the
+   English one below (11.9 there) */
+html[lang="pl"] .hero__title, html[lang="nl"] .hero__title { font-size: clamp(34px, 2.95vw, 52px); }
+@media (max-width: 640px) {
+  html[lang="pl"] .hero__title { font-size: min(34px, calc((100vw - 2 * var(--gutter)) / 13.7)); }
+  html[lang="nl"] .hero__title { font-size: min(34px, calc((100vw - 2 * var(--gutter)) / 13.8)); }
+}
 /* three short proof points under the lead */
 .hero__chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: -8px; }
 .hero__chips li {
@@ -1395,6 +1404,7 @@ a.int-tile--more:hover { background: transparent; border-color: #ffa41b; }
   font-size: 12px; font-weight: 600; color: var(--ink); box-shadow: inset 0 0 0 1px rgba(23, 15, 4, .14);
 }
 .case-ui__btn--bill { color: #170f04; background: var(--gradient); box-shadow: none; }
+html[lang="pl"] .case-ui__btn { padding-inline: 10px; }   /* „Dolicz” + „Odpuść” are 5px wider than the 136px column */
 .case-ui__note { padding: 10px 20px; font-size: 12px; color: #8a86a3; background: #fafafc; }
 
 .case-figure { margin-top: 6px; }

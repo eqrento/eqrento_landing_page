@@ -28,7 +28,7 @@ nl: Als een verhuur afloopt, staat de factuur klaar&nbsp;– berekend op basis v
 
 # img[alt]
 en: The list of income invoices in EQrento: each with its number, customer, net total, payment method and term, its rental and insurance lines, and a Send to KSeF button
-pl: Lista faktur przychodowych w EQrento: każda z numerem, klientem, kwotą netto, formą i terminem płatności, pozycjami za wynajem i ubezpieczenie oraz przyciskiem wysyłki do KSeF
+pl: Lista faktur sprzedaży w EQrento: każda z numerem, klientem, kwotą netto, formą i terminem płatności, pozycjami za wynajem i ubezpieczenie oraz przyciskiem wysyłki do KSeF
 nl: De lijst met verkoopfacturen in EQrento: elk met nummer, klant, nettobedrag, betaalwijze en betalingstermijn, de regels voor huur en verzekering, en een knop om naar KSeF te versturen
 
 # h3
@@ -48,7 +48,7 @@ nl: Elk document, met jouw nummering
 
 # p
 en: Invoices, pro&nbsp;forma and advance invoices, corrections and notes&nbsp;– with your own prefixes and numbering for rental, sales and&nbsp;service.
-pl: Faktury, proformy, faktury zaliczkowe, korekty i noty&nbsp;– z własnymi prefiksami i numeracją dla wynajmu, sprzedaży i&nbsp;serwisu.
+pl: Faktury, proformy, faktury zaliczkowe, korekty i noty obciążeniowe&nbsp;– z własnymi prefiksami i numeracją dla wynajmu, sprzedaży i&nbsp;serwisu.
 nl: Facturen, proforma- en voorschotfacturen, creditnota’s en debetnota’s&nbsp;– met je eigen prefixen en nummering voor verhuur, verkoop en&nbsp;service.
 
 # h3
@@ -123,7 +123,7 @@ nl: Documenten en betalingen
 
 # li
 en: Document types: invoices, pro&nbsp;forma invoices, advance invoices, corrections and notes
-pl: Rodzaje dokumentów: faktury, proformy, faktury zaliczkowe, korekty i noty
+pl: Rodzaje dokumentów: faktury, proformy, faktury zaliczkowe, korekty i noty obciążeniowe
 nl: Documentsoorten: facturen, proformafacturen, voorschotfacturen, creditnota’s en debetnota’s
 
 # li

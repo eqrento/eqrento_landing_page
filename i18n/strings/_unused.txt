@@ -1,0 +1,58 @@
+# EQrento translations – translations of texts no page uses any more (kept for reference). Written by perl i18n/build.pl from the English pages: edit only the pl:, nl: and
+# note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
+
+# no longer on any page
+en: A returned machine is checked before it goes out again and marked as efficient, small repair or major repair&nbsp;– so nothing leaves the yard&nbsp;unchecked.
+pl: Zwrócona maszyna przechodzi kontrolę, zanim znów wyjedzie, i dostaje status: sprawna, drobna naprawa albo duża naprawa – więc nic nie opuszcza placu bez&nbsp;sprawdzenia.
+nl: Een geretourneerde machine wordt eerst gecontroleerd en krijgt de status inzetbaar, kleine reparatie of grote reparatie – zo gaat er niets ongecontroleerd het terrein&nbsp;af.
+
+# no longer on any page
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings”
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies lub w komunikacie na stronie oferty; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner of in de melding op een offertepagina; je kunt die altijd intrekken via “Cookie-instellingen”
+
+# no longer on any page
+en: Build an offer in under a minute from live fleet availability&nbsp;– machines are picked and priced for you from day-range and monthly price lists, with discounts and any additional costs you need. One click turns it into a contract, signed electronically on&nbsp;mobile. <a class="feat__more" href="offers-contracts">More about offers and contracts</a>
+pl: Ofertę przygotujesz w niecałą minutę na podstawie aktualnej dostępności floty – system podpowiada maszyny i wylicza ceny z cennika dziennego (z przedziałami) albo miesięcznego, z rabatami i wszystkimi potrzebnymi kosztami dodatkowymi. Jednym kliknięciem zamienisz ją w umowę, którą klient podpisze elektronicznie na&nbsp;telefonie. <a class="feat__more" href="offers-contracts">Więcej o ofertach i umowach</a>
+nl: Maak in minder dan een minuut een offerte op basis van de actuele beschikbaarheid van je vloot – het systeem stelt machines voor en berekent de prijs volgens dagprijslijsten met staffels of maandprijslijsten, inclusief kortingen en alle extra kosten die je nodig hebt. Met één klik maak je er een contract van, dat de klant elektronisch ondertekent op de&nbsp;smartphone. <a class="feat__more" href="offers-contracts">Meer over offertes en contracten</a>
+
+# no longer on any page
+en: Checklists after a machine’s return, with statuses: to check, efficient, small repair, major repair
+pl: Checklisty po zwrocie maszyny ze statusami: do sprawdzenia, sprawna, drobna naprawa, duża naprawa
+nl: Checklists na de retour van een machine, met de statussen: te controleren, inzetbaar, kleine reparatie, grote reparatie
+
+# no longer on any page
+en: Driver &amp; mechanic apps
+pl: Aplikacje kierowcy i mechanika
+nl: Apps voor chauffeurs en monteurs
+
+# no longer on any page
+en: Driver and mechanic apps&nbsp;– photos and signatures captured in the&nbsp;field
+pl: Aplikacje kierowcy i mechanika – zdjęcia i podpisy zbierane w terenie
+nl: Apps voor chauffeurs en monteurs – foto’s en handtekeningen vastgelegd op&nbsp;locatie
+
+# no longer on any page
+en: Mobile work platforms rental · Poland
+pl: Wynajem podestów ruchomych · Polska
+nl: Hoogwerkerverhuur · Polen
+
+# no longer on any page
+en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page. It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
+pl: Strony ofert, które przygotowujemy dla poszczególnych klientów, pytają wyłącznie o zgodę na analitykę (Google Analytics, Hotjar i Microsoft Clarity) – w krótkim komunikacie wyświetlanym po otwarciu oferty; odpowiedź możesz zmienić przez „Ustawienia cookies” na dole strony oferty. Chodzi o to samo ustawienie co kategoria „Analityczne” w banerze, więc Twój wybór obowiązuje w całym Serwisie; Twój wybór dotyczący kategorii „Marketingowe” pozostaje taki, jaki ustawiono w banerze.
+nl: Offertepagina’s die we voor individuele klanten opstellen, vragen alleen om toestemming voor analyse (Google Analytics, Hotjar en Microsoft Clarity), in een korte melding die verschijnt nadat je de offerte hebt geopend; je kunt je antwoord wijzigen via “Ustawienia cookies” onderaan de offertepagina. Het is dezelfde instelling als de categorie Analytisch in de banner, dus je keuze geldt voor de hele Website; je keuze voor Marketing blijft zoals je die in de banner hebt ingesteld.
+
+# no longer on any page
+en: Rental Manager, BAC Polska
+pl: Kierownik wynajmu, BAC Polska
+nl: Verhuurmanager, BAC Polska
+
+# no longer on any page
+en: What the EQrento website stores on your device (no cookies at present, only your cookie-banner choice), the legal basis, and how to manage your choices.
+pl: Co serwis EQrento zapisuje na Twoim urządzeniu (obecnie nie są to pliki cookies, tylko Twój wybór z banera cookies), na jakiej podstawie prawnej i jak zarządzać swoimi wyborami.
+nl: Wat de EQrento-website op je apparaat opslaat (momenteel geen cookies, alleen je keuze uit de cookiebanner), de rechtsgrond en hoe je je keuzes beheert.
+
+# no longer on any page
+en: “Which machines sat idle the longest in Q3?”
+pl: „Które maszyny w Q3 najdłużej stały bez wynajmu?”
+nl: “Welke machines stonden in Q3 het langst stil?”
+

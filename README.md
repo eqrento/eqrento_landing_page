@@ -320,8 +320,9 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   Dutch from 1201px, and its label wraps at 1201–1279px in every language (the English arrow used to be cut off there);
   `gps.css`: less padding in the three problem cards at 768–849px. After a longer translation, check the page at
   these widths.
-- **Legal pages:** the Polish and Dutch Privacy Policy and Cookie Policy are translations for Łukasz to review (the
-  English text stays the reference until he approves them).
+- **Legal pages:** the Polish and Dutch Privacy Policy and Cookie Policy are translations that Łukasz
+  reviewed and approved on 4 Dec 2026 („Przejrzałem, publikuj w każdym języku”). A later change of the English text
+  needs the translations updated and shown to him.
 
 ## Client offers (offer/, since 23 Nov 2026)
 

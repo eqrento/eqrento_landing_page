@@ -55,6 +55,25 @@ next word (“30 dni”, “199 €”); in Polish also after one-letter words (
 - Prices in **euro** in all three languages (the same amounts).
 - „Book a demo” = **„Umów demo”**; „Book a 30-minute demo” = „Umów 30-minutowe demo”.
 
+His answers to the translation questions (4 Dec 2026), in the tables and the glossary below:
+
+- Home page heading: **„Twoja wypożyczalnia w pełni zautomatyzowana”** (not „na autopilocie”); Dutch follows it
+  („Jouw verhuurbedrijf volledig geautomatiseerd”).
+- The driver and mechanic app is **one app** with roles (whoever uses it every day picks theirs): „Aplikacja kierowcy i
+  mechanika”, never „aplikacje”. The English says “Driver & mechanic app”, “One app for drivers and mechanics”.
+- The offer: the system only **suggests** machines (English “suggested and priced for you”, Polish „podpowiada”).
+- „Order a pilot” (GPS) = **„Poproś o pilotaż”**.
+- “On site” (where the rented machine works) = **„u klienta”** / „bij de klant”, not „na budowie” (customers are not
+  only on building sites).
+- “Idle” (AI Assistant) = days without a contract: „bez wynajmu” / „niet verhuurd”; the example quarter is
+  „Q1 2026” in every language. “Idle” in the telematics sense (the engine not working) stays „bezczynnie” / „stilstaan”.
+- Case study: Rafał Lenartowicz is „Specjalista ds. handlu i logistyki” (English “Sales and Logistics Specialist”);
+  BAC Polska describes itself as one of the leaders in the rental and sale of mobile work platforms, boom lifts and
+  telehandlers in Poland („wynajem i sprzedaż podestów ruchomych, podnośników koszowych i ładowarek teleskopowych”).
+- Service status “ready to rent” (was “efficient”) = „sprawna” / „verhuurklaar”.
+- Legal pages: „Regulamin EQrento” and „Polityka prywatności aplikacji” are the official Polish names; “Website” =
+  „Serwis”. He reviewed the Polish and Dutch Privacy Policy and Cookie Policy and approved them for publishing.
+
 ## Style
 
 - Not word for word: natural copy for a rental company owner, benefit first, as short as the English. Buttons, menu
@@ -70,7 +89,8 @@ next word (“30 dni”, “199 €”); in Polish also after one-letter words (
 - Terminology (Łukasz's rule): **telematics** = the whole system (telematyka, telematica); **telemetry** = the data from the
   machine (telemetria, telemetrie) – never a feature name.
 - Legal pages (Privacy Policy, Cookie Policy): faithful and precise; GDPR = RODO (PL) / AVG (NL); EEA = EOG / EER;
-  “Article 6(1)(f) GDPR” = „art. 6 ust. 1 lit. f RODO” / „artikel 6, lid 1, onder f AVG”. Łukasz reviews them.
+  “Article 6(1)(f) GDPR” = „art. 6 ust. 1 lit. f RODO” / „artikel 6, lid 1, onder f AVG”. Łukasz reviewed and
+  approved them on 4 Dec 2026; a later change of the English text needs his review of the translation too.
 
 ## Glossary
 
@@ -105,7 +125,9 @@ Polish terms follow `../EQrento_moduly_funkcje_dla_strony.md` (Łukasz's Polish 
 | customer | klient | klant |
 | delivery / pickup | dostawa / odbiór | levering / ophaling |
 | handover protocol / return protocol | protokół przekazania / protokół zwrotu | overdrachtsrapport / retourrapport |
-| driver app / mechanic app | aplikacja kierowcy / aplikacja mechanika | chauffeursapp / monteursapp |
+| driver app / mechanic app (one app with roles) | aplikacja kierowcy / aplikacja mechanika; both: Aplikacja kierowcy i mechanika | chauffeursapp / monteursapp; both: app voor chauffeurs en monteurs |
+| on site (where the rented machine works) | u klienta | bij de klant |
+| idle (no contract) / idle (engine not working) | bez wynajmu / bezczynnie | niet verhuurd, onverhuurd / stilstaan |
 | engine hours | motogodziny | draaiuren |
 | overuse, extra hours | nadgodziny (praca ponad limit) | overuren, extra draaiuren |
 | telematics / telemetry | telematyka / telemetria | telematica / telemetrie |
@@ -123,7 +145,22 @@ Polish terms follow `../EQrento_moduly_funkcje_dla_strony.md` (Łukasz's Polish 
 | activity logs | logi aktywności | activiteitenlogboek |
 | accessories / bulk items | akcesoria / sprzęt masowy | accessoires / bulkartikelen |
 | spare parts / stock | części zamienne / stan magazynowy | onderdelen / voorraad |
+| products (goods sold from stock) / the range / product group | towary / asortyment / grupa asortymentowa | producten / assortiment / productgroep |
+| movement documents (warehouse) | dokumenty transportowe | documenten voor ontvangst en uitgifte |
 | invoice / pro forma / credit note | faktura / proforma / korekta | factuur / proformafactuur / creditnota |
+| notes (Invoicing: corrections and notes) | noty obciążeniowe | debetnota’s |
+| income invoices | faktury sprzedaży | verkoopfacturen |
+| sale statuses | dostępny → zarezerwowany → proforma → faktura VAT → sprzedany | beschikbaar → reservering → proformafactuur → btw-factuur → verkocht |
+| day-range rates / price lists | cennik z przedziałami, przedział cennika | gestaffelde dagtarieven, staffeltarief |
+| Customers (the app’s register; in prose: customers) | Kontrahenci, baza kontrahentów (in prose: klienci) | Klanten, klantenbestand |
+| your terms and conditions | ogólne warunki najmu | algemene voorwaarden |
+| accessories and attachments | akcesoria i osprzęt | accessoires en aanbouwdelen |
+| Reports (tab) / Dashboard | Raporty / Pulpit | Rapporten / Dashboard |
+| telemetry device with GPS | urządzenie telemetryczne z GPS | telemetrieapparaat met GPS |
+| mechanic’s service report | protokół serwisowy | werkbon |
+| ready to rent (service status) | sprawna | verhuurklaar |
+| contractors (privacy policy) | podwykonawcy | onderaannemers |
+| Order a pilot (GPS) | Poproś o pilotaż | Vraag een pilot aan |
 | accounting & ERP integrations | integracje z systemami księgowymi i ERP | koppelingen met boekhoud- en ERP-systemen |
 | open API | otwarte API | open API |
 | e-signature | podpis elektroniczny | elektronische handtekening |
@@ -133,6 +170,7 @@ Polish terms follow `../EQrento_moduly_funkcje_dla_strony.md` (Łukasz's Polish 
 | /month, billed yearly, billed monthly | /mies., przy płatności rocznej, przy płatności miesięcznej | /maand, bij jaarlijkse betaling, bij maandelijkse betaling |
 | Recommended (plan badge) | Polecany | Aanbevolen |
 | plan (Essential, Complete …) | plan | pakket |
-| Dedicated account manager | Osobisty opiekun klienta | Eigen accountmanager |
+| Dedicated account manager | Opiekun klienta | Eigen accountmanager |
+| Ask for a quote (Enterprise price) | Zapytaj o cenę | Op aanvraag |
 | Privacy Policy / Cookie Policy / Cookie settings | Polityka prywatności / Polityka cookies / Ustawienia cookies | Privacybeleid / Cookiebeleid / Cookie-instellingen |
 | Accept all / Reject all / Customize / Save my choices | Akceptuj wszystkie / Odrzuć wszystkie / Dostosuj / Zapisz mój wybór | Alles accepteren / Alles weigeren / Aanpassen / Mijn keuze opslaan |

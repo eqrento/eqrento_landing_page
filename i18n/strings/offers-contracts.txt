@@ -48,7 +48,7 @@ nl: Je prijslijsten doen het rekenwerk
 
 # p
 en: <span class="nowrap">Day-range</span> rates that fall as the rental gets longer, monthly rates and customer price lists are applied for you. Discounts, a minimum rental period and extra costs go on the same&nbsp;offer.
-pl: System sam stosuje progowe stawki dzienne, które maleją wraz z długością najmu, stawki miesięczne i cenniki klientów. Rabaty, minimalny okres najmu i koszty dodatkowe dodasz do tej samej&nbsp;oferty.
+pl: System sam stosuje cenniki z przedziałami, w których stawka dzienna maleje wraz z długością najmu, stawki miesięczne i cenniki klientów. Rabaty, minimalny okres najmu i koszty dodatkowe dodasz do tej samej&nbsp;oferty.
 nl: Gestaffelde dagtarieven die dalen naarmate de huur langer duurt, maandtarieven en klantprijslijsten worden automatisch toegepast. Kortingen, een minimale huurperiode en extra kosten zet je op dezelfde&nbsp;offerte.
 
 # h3
@@ -83,12 +83,12 @@ nl: Offertes vanuit de materieelkalender of de materieellijst, met de beschikbaa
 
 # li
 en: <span class="nowrap">Day-range</span> price lists (the rate falls as the rental gets longer) or monthly rates, and price lists for individual customers
-pl: Cenniki dzienne z progami (stawka maleje wraz z długością najmu) lub stawki miesięczne oraz cenniki indywidualne klientów
+pl: Cenniki z przedziałami (stawka dzienna maleje wraz z długością najmu) lub stawki miesięczne oraz cenniki indywidualne klientów
 nl: Gestaffelde dagprijslijsten (het tarief daalt naarmate de huur langer duurt) of maandtarieven, en prijslijsten per klant
 
 # li
 en: The <span class="nowrap">day-range</span> rate can follow the actual length of the rental or the declared period
-pl: Stawka progowa liczona według faktycznej długości najmu albo zadeklarowanego okresu
+pl: Przedział cennika dobierany według faktycznej długości najmu albo zadeklarowanego okresu
 nl: Het staffeltarief kan uitgaan van de werkelijke huurduur of van de opgegeven periode
 
 # li
@@ -183,17 +183,17 @@ nl: Een verkoper gekoppeld aan offerte, contract en factuur, met een resultatenr
 
 # h3
 en: Customers
-pl: Klienci
+pl: Kontrahenci
 nl: Klanten
 
 # li
 en: Customer database with contact people, notes and documents
-pl: Baza klientów z osobami kontaktowymi, notatkami i dokumentami
+pl: Baza kontrahentów z osobami kontaktowymi, notatkami i dokumentami
 nl: Klantenbestand met contactpersonen, notities en documenten
 
 # li
 en: Customer statistics: paid and overdue invoices, active contracts and equipment on rent right now
-pl: Statystyki klienta: faktury opłacone i zaległe, aktywne umowy i sprzęt aktualnie na wynajmie
+pl: Statystyki kontrahenta: faktury opłacone i zaległe, aktywne umowy i sprzęt aktualnie na wynajmie
 nl: Klantstatistieken: betaalde en achterstallige facturen, actieve contracten en materieel dat nu verhuurd is
 
 # li

@@ -37,9 +37,9 @@ pl: Checklista po każdym zwrocie
 nl: Een checklist na elke retour
 
 # p
-en: A returned machine is checked before it goes out again and marked as efficient, small repair or major repair&nbsp;– so nothing leaves the yard&nbsp;unchecked.
+en: A returned machine is checked before it goes out again and marked as ready to rent, small repair or major repair&nbsp;– so nothing leaves the yard&nbsp;unchecked.
 pl: Zwrócona maszyna przechodzi kontrolę, zanim znów wyjedzie, i dostaje status: sprawna, drobna naprawa albo duża naprawa – więc nic nie opuszcza placu bez&nbsp;sprawdzenia.
-nl: Een geretourneerde machine wordt eerst gecontroleerd en krijgt de status inzetbaar, kleine reparatie of grote reparatie – zo gaat er niets ongecontroleerd het terrein&nbsp;af.
+nl: Een geretourneerde machine wordt eerst gecontroleerd en krijgt de status verhuurklaar, kleine reparatie of grote reparatie – zo gaat er niets ongecontroleerd het terrein&nbsp;af.
 
 # h3
 en: Recurring service that schedules itself
@@ -48,7 +48,7 @@ nl: Periodiek onderhoud dat zichzelf inplant
 
 # p
 en: Set one rule per product group&nbsp;– every so many engine hours or days&nbsp;– and service tasks are created automatically, with reminders before the due&nbsp;date.
-pl: Ustaw jedną regułę dla grupy produktów – co określoną liczbę motogodzin lub dni – a zadania serwisowe utworzą się automatycznie, z przypomnieniem przed&nbsp;terminem.
+pl: Ustaw jedną regułę dla grupy asortymentowej – co określoną liczbę motogodzin lub dni – a zadania serwisowe utworzą się automatycznie, z przypomnieniem przed&nbsp;terminem.
 nl: Stel één regel in per productgroep – elke zoveel draaiuren of dagen – en servicetaken worden automatisch aangemaakt, met herinneringen vóór de geplande&nbsp;datum.
 
 # h3
@@ -82,13 +82,13 @@ pl: Kontrole i serwisy okresowe
 nl: Controles en periodiek onderhoud
 
 # li
-en: Checklists after a machine’s return, with statuses: to check, efficient, small repair, major repair
+en: Checklists after a machine’s return, with statuses: to check, ready to rent, small repair, major repair
 pl: Checklisty po zwrocie maszyny ze statusami: do sprawdzenia, sprawna, drobna naprawa, duża naprawa
-nl: Checklists na de retour van een machine, met de statussen: te controleren, inzetbaar, kleine reparatie, grote reparatie
+nl: Checklists na de retour van een machine, met de statussen: te controleren, verhuurklaar, kleine reparatie, grote reparatie
 
 # li
 en: Recurring service: one rule per product group (every X engine hours or every X days) creates service tasks automatically
-pl: Serwisy okresowe: jedna reguła dla grupy produktów (co X motogodzin lub co X dni) automatycznie tworzy zadania serwisowe
+pl: Serwisy okresowe: jedna reguła dla grupy asortymentowej (co X motogodzin lub co X dni) automatycznie tworzy zadania serwisowe
 nl: Periodiek onderhoud: één regel per productgroep (elke X draaiuren of elke X dagen) maakt automatisch servicetaken aan
 
 # li
