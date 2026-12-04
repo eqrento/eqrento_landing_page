@@ -289,7 +289,7 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   2 Dec, live since 3 Dec 2026; Podesty Rentals: preview and live since 4 Dec 2026). On 4 Dec 2026 every offer got
   his new price card („zł netto / miesiąc”, „przy płatności za rok z góry (zniżka: 10%)”, the monthly price below),
   „Państwa opiekun wdrożenia systemu EQrento” and the new confidentiality line in the footer, live the same day
-  (publish b334575). A second round the same day (main 2ef0ff8, **preview only** until his „publikuj”): the unit
+  (publish b334575). A second round the same day (main 2ef0ff8, live since 4 Dec 2026, publish f061f40): the unit
   and the annual-payment condition stacked next to the amount, „Oferta dla” + client name before the logo (centred
   column on phones), Wojtek's photo in „Następny krok”, needs tiles with icon and title in one row on phones. The
   wording and layout rules for offers are in `../oferty/README.md`.
