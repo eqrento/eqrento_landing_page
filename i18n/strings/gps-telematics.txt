@@ -52,7 +52,7 @@ pl: Oblicz oszczędności
 nl: Bereken je besparing
 
 # a.btn
-en: Order a pilot
+en: Request a pilot
 pl: Poproś o pilotaż
 nl: Vraag een pilot aan
 

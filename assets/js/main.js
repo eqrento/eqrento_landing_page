@@ -135,6 +135,24 @@ const eqT = (() => {
       if (e.key === 'Escape' && isOpen()) { setFeatures(false); featuresToggle.focus(); }
     });
   }
+  /* ---------- the language list in the header and in the phone menu (Łukasz, 4 Dec 2026: a drop-down with flags
+     instead of three buttons side by side): it opens and closes like “Key features” above ---------- */
+  $$('.lang__toggle').forEach(langToggle => {
+    const langBox = langToggle.parentElement;
+    const isOpen = () => langToggle.getAttribute('aria-expanded') === 'true';
+    const setLang = open => {
+      langToggle.setAttribute('aria-expanded', String(open));
+      langBox.classList.toggle('is-open', open);
+    };
+    langToggle.addEventListener('click', () => setLang(!isOpen()));
+    document.addEventListener('click', e => { if (isOpen() && !langBox.contains(e.target)) setLang(false); });
+    langBox.addEventListener('focusout', e => {
+      if (e.relatedTarget && !langBox.contains(e.relatedTarget)) setLang(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && isOpen()) { setLang(false); langToggle.focus(); }
+    });
+  });
   const groupToggle = $('.mobile-menu__toggle');
   if (groupToggle) groupToggle.addEventListener('click', () => {
     const open = groupToggle.getAttribute('aria-expanded') !== 'true';

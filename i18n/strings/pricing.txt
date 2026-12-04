@@ -177,9 +177,9 @@ pl: Wszystko z Connected, a do tego:
 nl: Alles van Connected, plus:
 
 # li
-en: Warehouse (WMS) for parts and products
-pl: Magazyn (WMS) części i towarów
-nl: Magazijn (WMS) voor onderdelen en producten
+en: Warehouse for parts and products
+pl: Magazyn części i towarów
+nl: Magazijn voor onderdelen en producten
 
 # li
 en: Equipment and parts sales with after-sales service

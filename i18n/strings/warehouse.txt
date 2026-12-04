@@ -2,9 +2,9 @@
 # note: lines (en: is the key; a changed English text becomes a new entry). See i18n/README.md.
 
 # title
-en: Warehouse (WMS) – Spare Parts and Stock for Rental Companies | EQrento
-pl: Magazyn (WMS) – części zamienne i stany magazynowe dla wypożyczalni | EQrento
-nl: Magazijn (WMS) – onderdelen en voorraad voor verhuurbedrijven | EQrento
+en: Warehouse – Spare Parts and Stock for Rental Companies | EQrento
+pl: Magazyn – części zamienne i stany magazynowe dla wypożyczalni | EQrento
+nl: Magazijn – onderdelen en voorraad voor verhuurbedrijven | EQrento
 
 # meta[content=description]
 en: Spare parts and products across all your warehouses: stock levels and value, parts booked to service orders and low-stock alerts. Part of the EQrento Enterprise plan.
@@ -12,9 +12,9 @@ pl: Części zamienne i towary we wszystkich Twoich magazynach: stany i ich wart
 nl: Onderdelen en producten in al je magazijnen: voorraad en voorraadwaarde, onderdelen geboekt op serviceorders en meldingen bij lage voorraad. Inbegrepen in het Enterprise-pakket van EQrento.
 
 # p.kicker
-en: Key features · Warehouse (WMS)
-pl: Funkcje · Magazyn (WMS)
-nl: Functies · Magazijn (WMS)
+en: Key features · Warehouse
+pl: Funkcje · Magazyn
+nl: Functies · Magazijn
 
 # h1.h2
 en: Parts and stock under control. <br>Tied to every service&nbsp;order.
@@ -72,9 +72,9 @@ pl: Inwentaryzacja ma wyszukiwarkę i wersję roboczą, która zapisuje się sam
 nl: De voorraadtelling heeft een zoekveld en een concept dat zichzelf opslaat, plus begin- en eindvoorraad voor je&nbsp;boekhouding.
 
 # p.lead
-en: Everything in Warehouse (WMS), part of the Enterprise&nbsp;plan.
-pl: Wszystkie funkcje modułu Magazyn (WMS) w planie&nbsp;Enterprise.
-nl: Alle functies van Magazijn (WMS), onderdeel van het Enterprise-pakket.
+en: Everything in Warehouse, part of the Enterprise&nbsp;plan.
+pl: Wszystkie funkcje modułu Magazyn w planie&nbsp;Enterprise.
+nl: Alle functies van Magazijn, onderdeel van het Enterprise-pakket.
 
 # h3
 en: Stock
@@ -142,7 +142,7 @@ pl: Sprzedaż z magazynu sama tworzy fakturę i wydanie.
 nl: Een verkoop uit voorraad maakt zelf factuur en uitgifte aan.
 
 # p
-en: Warehouse (WMS) comes with Enterprise, together with equipment and parts sales, custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
-pl: Magazyn (WMS) wchodzi w skład planu Enterprise, razem ze sprzedażą maszyn i części, integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
-nl: Magazijn (WMS) zit in Enterprise, samen met materieel- en onderdelenverkoop, koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
+en: Warehouse comes with Enterprise, together with equipment and parts sales, custom integrations and a dedicated account manager. Enterprise is priced for your&nbsp;fleet.
+pl: Magazyn wchodzi w skład planu Enterprise, razem ze sprzedażą maszyn i części, integracjami na zamówienie i opiekunem klienta. Cenę planu Enterprise dopasowujemy do Twojej&nbsp;floty.
+nl: Magazijn zit in Enterprise, samen met materieel- en onderdelenverkoop, koppelingen op maat en een eigen accountmanager. De prijs van Enterprise stemmen we af op jouw&nbsp;vloot.
 
