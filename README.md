@@ -286,7 +286,10 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Published offers do not change by themselves:** a new look of an offer that is already on eqrento.com goes live
   only with Łukasz's OK, like any page (the BiLift offer in the site's look has been live since 23 Nov 2026). A new
   offer is the same: on main it is only in the github.io preview until he says „publikuj” (Toolmex Truck: preview
-  2 Dec, live since 3 Dec 2026; Podesty Rentals: preview since 4 Dec 2026).
+  2 Dec, live since 3 Dec 2026; Podesty Rentals: preview and live since 4 Dec 2026). On 4 Dec 2026 every offer got
+  his new price card („zł netto / miesiąc”, „przy płatności za rok z góry (zniżka: 10%)”, the monthly price below),
+  „Państwa opiekun wdrożenia systemu EQrento” and the new confidentiality line in the footer, live the same day
+  (publish b334575). The wording rules for offers are in `../oferty/README.md`.
 - **Offers in several languages** (first: Podesty Rentals, PL/EN/LV): `<html lang="pl" data-langs="pl en lv">`, the
   first language is the default. A short script in `<head>` picks the language before the page shows: `?lang=en` in
   the link, else the browser's language, else the default. The password screen and the offer's top bar have a PL/EN/LV
