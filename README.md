@@ -348,8 +348,8 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   (Łukasz, 23 Nov 2026): it loads the site's `assets/css/style.css` (`../../assets/…`, so an offer must sit exactly two
   folders deep) and uses its classes – `.btn`, `.kicker`, `.section-head`, `.h2`, `.lead`, `.icon-box`, `.billing`,
   `.faq__grid` with `.qa__icon`, `.footer` with `.glow--footer`, `.footer__brand`, `.footer__col`, `.footer__bottom`,
-  `.footer__copyright`, `.footer__legal` and `.footer__cookie-btn`, `section[id]` scroll-margin (the offer sets it to its top bar), the
-  `.cookie` card for the consent question – plus `assets/img/logo-eqrento.webp`, `assets/icons/logo-light.webp`,
+  `.footer__copyright`, `.footer__legal`, `section[id]` scroll-margin (the offer sets it to its top bar) – plus
+  `assets/img/logo-eqrento.webp`, `assets/icons/logo-light.webp`,
   `assets/icons/arrow-btn.svg` and the Sora fonts. Renaming or removing any of these changes the offers too: check them.
   It does not use main.js.
 - **Published offers do not change by themselves:** a new look of an offer that is already on eqrento.com goes live
@@ -375,14 +375,19 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Not indexed:** `robots.txt` has `Disallow: /offer/`, every offer has `<meta name="robots" content="noindex,
   nofollow">`, and offers are never added to `sitemap.xml`.
 - **Analytics:** the offer page loads the same Google Tag Manager container as the site (`GTM_ID`, set when the page is
-  built), only on eqrento.com and only after consent to Analytics; it shares the `eq-cookie-consent` choice and expects
-  the same `VERSION` as main.js (3). Its events (`offer_opened`, `offer_return`, `offer_view_pricing`, …) wait until
-  the container loads and go to `dataLayer` as `{event, offer, offer_id, offer_detail}` (`offer_id` = `offer`, added
-  2 Dec 2026; offers built before that send only `offer`); the container needs a GA4 event tag for them. The offer is readable without consent: the notice appears only after the offer opens, and “Ustawienia cookies”
-  in its footer reopens it. In an offer with several languages the notice and that button follow the chosen language,
-  `offer_opened` / `offer_return` carry the language in `offer_detail`, a switch sends `offer_lang_<language>`, and the
-  buttons of the closing card send the same names in every language (`offer_cta_umówmy_spotkanie`, `offer_cta_zapytaj`,
-  `offer_cta_zadzwoń`, from their `data-cta`).
+  built), only on eqrento.com. **Since 7 Dec 2026 (Łukasz's decision; main 73455a5 policies + 581b81c offers, preview
+  only until he approves the changed policy sentences and says „publikuj”) it loads every time**, as soon as the page opens
+  (also on the password screen), with no consent card and regardless of the banner choice; the offer neither reads nor
+  writes `eq-cookie-consent` and sends no consent signals (no Consent Mode, no Clarity `consentv2`). The rest of the site
+  still loads the container only after consent (main.js, `VERSION` 4). The Cookie Policy (section 4) and the Privacy
+  Policy describe this exception (legal basis on offer pages: Art. 6(1)(f) GDPR, right to object); he accepted the
+  risk (Art. 399 of the Electronic Communications Law asks for consent, and so do Google's and Microsoft's rules). The
+  offer shows links to both policies under the password screen's phone line and in its footer (Polish offer → Polish
+  policies; English and Latvian → English). Its events (`offer_opened`, `offer_return`, `offer_view_pricing`, …) go to
+  `dataLayer` as `{event, offer, offer_id, offer_detail}` (`offer_id` = `offer`, added 2 Dec 2026); the container
+  needs a GA4 event tag for them. In an offer with several languages `offer_opened` / `offer_return` carry the
+  language in `offer_detail`, a switch sends `offer_lang_<language>`, and the buttons of the closing card send the same
+  names in every language (`offer_cta_umówmy_spotkanie`, `offer_cta_zapytaj`, `offer_cta_zadzwoń`, from their `data-cta`).
 
 ## Things worth knowing
 
@@ -513,11 +518,13 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
   The dialog takes the focus when it opens. “Reject all” must stay on the first screen, as big as “Accept all”, and
   the switches in Customize must start off (pre-ticked boxes are not valid consent – CJEU Planet49). The choice (necessary / analytics / marketing) is stored in `localStorage` (`eq-cookie-consent`);
   “Cookie settings” in the footer reopens it. Change `VERSION` in `main.js` to ask everybody again after a policy change
-  (3 since the Google Tag Manager policy). Anything else that needs consent:
+  (3 since the Google Tag Manager policy, 4 since the policy of 7 Dec 2026 with the offer-page exception). Anything else
+  that needs consent:
   `window.eqOnConsent('analytics', () => { /* load the script here */ });` (or listen to the `eq:consent` event).
 - **Google Tag Manager** – Wojtek's container `GTM-PHGRDTPF` (GA4 `G-4PX88Q60ME`, Hotjar, Microsoft Clarity, the
   Google Ads conversion linker), loaded by `main.js` only on eqrento.com (not on the preview or locally) and only after
-  consent to Analytics, because Hotjar and Clarity are Custom HTML tags without consent checks. Consent Mode v2
+  consent to Analytics, because Hotjar and Clarity are Custom HTML tags without consent checks (the client offer pages
+  are the one exception: they load it every time, see “Client offers”). Consent Mode v2
   (`ad_*` = the Marketing choice) and Clarity's `consentv2` are sent before the container starts. Withdrawing consent
   deletes the tools' first-party cookies and reloads the page. A sent demo request pushes `eqr_contact_submit` (the
   container turns it into the GA4 event `contact_form_submit`). The container is shared with other SOLTIX sites:
