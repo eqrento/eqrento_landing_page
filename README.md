@@ -375,8 +375,8 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **Not indexed:** `robots.txt` has `Disallow: /offer/`, every offer has `<meta name="robots" content="noindex,
   nofollow">`, and offers are never added to `sitemap.xml`.
 - **Analytics:** the offer page loads the same Google Tag Manager container as the site (`GTM_ID`, set when the page is
-  built), only on eqrento.com. **Since 7 Dec 2026 (Łukasz's decision; main 73455a5 policies + 581b81c offers, preview
-  only until he approves the changed policy sentences and says „publikuj”) it loads every time**, as soon as the page opens
+  built), only on eqrento.com. **Since 7 Dec 2026 (Łukasz's decision; main 73455a5 policies + 581b81c offers, LIVE the
+  same day after his „Akceptuję, publikuj”: publish aa54d95, main merge 5739208) it loads every time**, as soon as the page opens
   (also on the password screen), with no consent card and regardless of the banner choice; the offer neither reads nor
   writes `eq-cookie-consent` and sends no consent signals (no Consent Mode, no Clarity `consentv2`). The rest of the site
   still loads the container only after consent (main.js, `VERSION` 4). The Cookie Policy (section 4) and the Privacy
