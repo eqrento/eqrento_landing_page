@@ -700,9 +700,9 @@ pl: Serwis EQrento
 nl: EQrento-website
 
 # p.legal__date · 2 pages
-en: Last updated: <time datetime="2026-11-23">23&nbsp;November 2026</time>
-pl: Ostatnia aktualizacja: <time datetime="2026-11-23">23&nbsp;listopada 2026</time>
-nl: Laatst bijgewerkt: <time datetime="2026-11-23">23&nbsp;november 2026</time>
+en: Last updated: <time datetime="2026-12-07">7&nbsp;December 2026</time>
+pl: Ostatnia aktualizacja: <time datetime="2026-12-07">7&nbsp;grudnia 2026</time>
+nl: Laatst bijgewerkt: <time datetime="2026-12-07">7&nbsp;december 2026</time>
 
 # nav[aria-label] · 2 pages
 en: On this page
