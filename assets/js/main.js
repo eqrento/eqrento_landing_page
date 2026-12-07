@@ -646,13 +646,14 @@ const eqT = (() => {
    To load a tool only after consent:  window.eqOnConsent('analytics', () => { …load the analytics script… });
    Bump VERSION when the Cookie Policy changes – everybody is asked again (the policy promises it).
    VERSION 1 = the Cookie Policy of 4 November 2026; VERSION 2 = 23 November 2026 (Google Analytics 4);
-   VERSION 3 = the Cookie Policy with Google Tag Manager: GA4, Hotjar, Microsoft Clarity, Google Ads conversion linker.
-   The client offer pages (/offer/<slug>/) read and write the same choice and expect the same VERSION. */
+   VERSION 3 = the Cookie Policy with Google Tag Manager: GA4, Hotjar, Microsoft Clarity, Google Ads conversion linker;
+   VERSION 4 = 7 December 2026: the client offer pages (/offer/<slug>/) load the container every time, without asking
+   (Łukasz's decision). The offer pages neither read nor write this choice and show no banner. */
 (() => {
   const banner = document.getElementById('cookie-banner');
   if (!banner) return;
   banner.tabIndex = -1;
-  const KEY = 'eq-cookie-consent', VERSION = 3;
+  const KEY = 'eq-cookie-consent', VERSION = 4;
   const prefs = banner.querySelector('.cookie__prefs');
   const boxes = [...banner.querySelectorAll('input[data-category]')];
   const btn = name => banner.querySelector(`[data-cookie="${name}"]`);

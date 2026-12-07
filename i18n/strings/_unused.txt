@@ -52,6 +52,46 @@ pl: Wbudowana tolerancja 30 minut dziennie, więc załadunek i transport nigdy n
 nl: Ingebouwde tolerantie van 30 minuten per dag, zodat laden en transport nooit tot een melding&nbsp;leiden
 
 # no longer on any page
+en: <strong>Analytics and marketing items</strong> may be used only after we have informed you and you have given your consent (Article&nbsp;399(1)). Where they involve personal data, we process it on the basis of your consent (Article&nbsp;6(1)(a) GDPR).
+pl: <strong>Elementy analityczne i marketingowe</strong> mogą być używane dopiero po tym, jak Cię poinformujemy, a Ty wyrazisz zgodę (art.&nbsp;399 ust.&nbsp;1). Jeśli wiążą się z danymi osobowymi, przetwarzamy te dane na podstawie Twojej zgody (art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO).
+nl: <strong>Analytische en marketingitems</strong> mogen pas worden gebruikt nadat we je hebben geïnformeerd en je toestemming hebt gegeven (artikel&nbsp;399, lid&nbsp;1). Als daarbij persoonsgegevens betrokken zijn, verwerken we die op basis van je toestemming (artikel&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG).
+
+# no longer on any page
+en: <strong>Analytics</strong> covers Google Analytics&nbsp;4, Hotjar and Microsoft Clarity. <strong>Marketing</strong> covers the Google Ads conversion linker and the advertising-related Microsoft cookies used by Clarity. Google Tag Manager loads these tools only after you agree to Analytics; if you agree to Analytics but not to Marketing, the marketing items are not stored.
+pl: Kategoria <strong>Analityczne</strong> obejmuje Google Analytics&nbsp;4, Hotjar i Microsoft Clarity. Kategoria <strong>Marketingowe</strong> obejmuje tag łączący konwersje Google Ads oraz pliki cookies Microsoft związane z reklamą, używane przez Clarity. Google Tag Manager wczytuje te narzędzia dopiero po Twojej zgodzie na kategorię „Analityczne”; jeśli zgodzisz się na „Analityczne”, ale nie na „Marketingowe”, elementy marketingowe nie są zapisywane.
+nl: De categorie <strong>Analytisch</strong> omvat Google Analytics&nbsp;4, Hotjar en Microsoft Clarity. De categorie <strong>Marketing</strong> omvat de Conversion Linker van Google Ads en de advertentiegerelateerde cookies van Microsoft die Clarity gebruikt. Google Tag Manager laadt deze tools pas nadat je toestemming hebt gegeven voor de categorie Analytisch; als je wel toestemming geeft voor Analytisch maar niet voor Marketing, worden de marketingitems niet opgeslagen.
+
+# no longer on any page
+en: <strong>Google Ads conversion linker (Marketing).</strong> If you agree to Marketing, this Google tool stores information about the Google ad you clicked to reach the Website, so that we can see whether our ads lead to visits and demo requests. Without your consent to Marketing, it stores nothing. It is provided by Google Ireland Limited, and the data may be processed in the United States on the basis of the <span class="nowrap">EU–U.S.</span> Data Privacy Framework.
+pl: <strong>Tag łączący konwersje Google Ads (kategoria „Marketingowe”).</strong> Jeśli zgodzisz się na kategorię „Marketingowe”, to narzędzie Google zapisuje informację o klikniętej reklamie Google, która doprowadziła Cię do Serwisu, abyśmy mogli sprawdzić, czy nasze reklamy prowadzą do wizyt i zgłoszeń na demo. Bez Twojej zgody na kategorię „Marketingowe” niczego nie zapisuje. Dostawcą tego narzędzia jest Google Ireland Limited, a dane mogą być przetwarzane w Stanach Zjednoczonych na podstawie ram ochrony danych <span class="nowrap">UE–USA</span>.
+nl: <strong>Conversion Linker van Google Ads (Marketing).</strong> Als je toestemming geeft voor Marketing, slaat deze tool van Google informatie op over de Google-advertentie waarop je hebt geklikt om op de Website te komen, zodat we kunnen zien of onze advertenties tot bezoeken en demo-aanvragen leiden. Zonder je toestemming voor Marketing slaat hij niets op. De tool wordt geleverd door Google Ireland Limited, en de gegevens kunnen in de Verenigde Staten worden verwerkt op basis van het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming.
+
+# no longer on any page
+en: <strong>Google Tag Manager.</strong> We load the tools below with Google Tag Manager, a service of Google Ireland Limited, and only after you agree to Analytics.
+pl: <strong>Google Tag Manager.</strong> Opisane niżej narzędzia wczytujemy za pomocą Google Tag Manager – usługi Google Ireland Limited – i dopiero po Twojej zgodzie na kategorię „Analityczne”.
+nl: <strong>Google Tag Manager.</strong> We laden de onderstaande tools met Google Tag Manager, een dienst van Google Ireland Limited, en pas nadat je toestemming hebt gegeven voor de categorie Analytisch.
+
+# no longer on any page
+en: <strong>Google</strong>&nbsp;– Google Workspace, our <span class="nowrap">e-mail</span> service, through which we receive requests sent via the demo form; and, only if you agree to the relevant cookies, Google Tag Manager, Google Analytics&nbsp;4 and the Google Ads conversion linker (Google Ireland Limited);
+pl: <strong>Google</strong> – Google Workspace, nasza usługa poczty <span class="nowrap">e-mail</span>, przez którą otrzymujemy zgłoszenia wysłane formularzem demo; a także – tylko jeśli zgodzisz się na odpowiednie pliki cookies – Google Tag Manager, Google Analytics&nbsp;4 i tag łączący konwersje Google Ads (Google Ireland Limited);
+nl: <strong>Google</strong> – Google Workspace, onze <span class="nowrap">e-maildienst</span>, waarmee we aanvragen ontvangen die via het demoformulier zijn verstuurd; en, alleen als je toestemming geeft voor de betreffende cookies, Google Tag Manager, Google Analytics&nbsp;4 en de Conversion Linker van Google Ads (Google Ireland Limited);
+
+# no longer on any page
+en: <strong>Hotjar Limited</strong> (Malta)&nbsp;– Hotjar, which records visits and creates heatmaps if you agree to analytics cookies; according to Hotjar, it may also reuse this data to develop and improve its own tools and services;
+pl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; jak podaje Hotjar, może on też ponownie wykorzystywać te dane do rozwijania i ulepszania własnych narzędzi i usług;
+nl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; volgens Hotjar kan het deze gegevens ook hergebruiken om zijn eigen tools en diensten te ontwikkelen en te verbeteren;
+
+# no longer on any page
+en: <strong>Microsoft Clarity.</strong> Microsoft Clarity, provided by Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland, records visits in the same way&nbsp;– mouse movements, clicks, scrolling and how the page is displayed, including offer pages&nbsp;– and creates heatmaps; content entered in form fields is masked and not sent. Microsoft acts as a controller of this data. It is stored in the Microsoft Azure cloud and may be transferred to Microsoft Corporation in the United States, which is certified under the <span class="nowrap">EU–U.S.</span> Data Privacy Framework; Microsoft Ireland also has standard contractual clauses with it. We can view recordings for up to 30&nbsp;days and heatmaps for up to 9&nbsp;months. We pass your choice on to Clarity: without your consent to Analytics it sets no cookies, and its advertising-related cookies are allowed only if you also agree to Marketing. More in the <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft Privacy Statement</a>.
+pl: <strong>Microsoft Clarity.</strong> Microsoft Clarity, dostarczany przez Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia, nagrywa wizyty w ten sam sposób – ruchy myszy, kliknięcia, przewijanie i to, jak wyświetla się strona, także na stronach ofert – i tworzy mapy cieplne; treść wpisywana w pola formularzy jest maskowana i nie jest wysyłana. Microsoft działa jako administrator tych danych. Są one przechowywane w chmurze Microsoft Azure i mogą być przekazywane do Microsoft Corporation w Stanach Zjednoczonych, która uzyskała certyfikację w ramach ochrony danych <span class="nowrap">UE–USA</span>; Microsoft Ireland ma z nią także zawarte standardowe klauzule umowne. Nagrania możemy oglądać przez maksymalnie 30 dni, a mapy cieplne – przez maksymalnie 9 miesięcy. Przekazujemy Twój wybór do Clarity: bez Twojej zgody na kategorię „Analityczne” Clarity nie zapisuje żadnych plików cookies, a jego pliki cookies związane z reklamą są dopuszczone tylko wtedy, gdy zgodzisz się także na kategorię „Marketingowe”. Więcej w <a href="https://www.microsoft.com/privacy/privacystatement">Oświadczeniu o ochronie prywatności firmy Microsoft</a>.
+nl: <strong>Microsoft Clarity.</strong> Microsoft Clarity, geleverd door Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland, neemt bezoeken op dezelfde manier op – muisbewegingen, klikken, scrollen en hoe de pagina wordt weergegeven, ook op offertepagina’s – en maakt heatmaps; inhoud die in formuliervelden wordt ingevoerd, wordt gemaskeerd en niet verstuurd. Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens. Ze worden opgeslagen in de Microsoft Azure-cloud en kunnen worden doorgegeven aan Microsoft Corporation in de Verenigde Staten, dat gecertificeerd is onder het <span class="nowrap">EU-VS-kader</span> voor gegevensbescherming; Microsoft Ireland heeft daarnaast standaardcontractbepalingen met dat bedrijf gesloten. We kunnen opnames maximaal 30 dagen en heatmaps maximaal 9 maanden bekijken. We geven je keuze door aan Clarity: zonder je toestemming voor de categorie Analytisch plaatst Clarity geen cookies, en de advertentiegerelateerde cookies ervan zijn alleen toegestaan als je ook toestemming geeft voor Marketing. Meer in de <a href="https://www.microsoft.com/privacy/privacystatement">Privacyverklaring van Microsoft</a>.
+
+# no longer on any page
+en: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland&nbsp;– Microsoft Clarity, which records visits and creates heatmaps if you agree to analytics cookies; Microsoft acts as a controller of this data;
+pl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia – Microsoft Clarity, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; Microsoft działa jako administrator tych danych;
+nl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland – Microsoft Clarity, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens;
+
+# no longer on any page
 en: A BAC Polska scissor lift loaded on a trailer for transport
 pl: Podnośnik nożycowy BAC Polska załadowany na przyczepę do transportu
 nl: Schaarhoogwerker van BAC Polska op een aanhanger, klaar voor transport
@@ -92,9 +132,19 @@ pl: Także w użyciu
 nl: Ook in gebruik
 
 # no longer on any page
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent to marketing cookies; you can withdraw it at any time via “Cookie settings”
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda na cookies marketingowe; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming voor marketingcookies; je kunt die altijd intrekken via “Cookie-instellingen”
+
+# no longer on any page
 en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings”
 pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies lub w komunikacie na stronie oferty; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”
 nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner of in de melding op een offertepagina; je kunt die altijd intrekken via “Cookie-instellingen”
+
+# no longer on any page
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings” (on an offer page in Polish: “Ustawienia cookies”, in Latvian: “Sīkdatņu iestatījumi”)
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies lub w komunikacie na stronie oferty; możesz ją w każdej chwili wycofać w „Ustawieniach cookies” (na stronie oferty w wersji angielskiej: „Cookie settings”, w łotewskiej: „Sīkdatņu iestatījumi”)
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner of in de melding op een offertepagina; je kunt die altijd intrekken via “Cookie-instellingen” (op een offertepagina in het Pools: “Ustawienia cookies”, in het Engels: “Cookie settings”, in het Lets: “Sīkdatņu iestatījumi”)
 
 # no longer on any page
 en: Automated workflow
@@ -372,6 +422,11 @@ pl: Zamów bezpłatny audyt
 nl: Vraag gratis urenaudit aan
 
 # no longer on any page
+en: Google Analytics runs only if you agree to the Analytics category: it is loaded, and its cookies are set, only after your consent. We use the results as statistics, to improve the Website and our offers.
+pl: Google Analytics działa tylko wtedy, gdy zgodzisz się na kategorię „Analityczne”: jest wczytywany, a jego pliki cookies zapisywane, dopiero po wyrażeniu przez Ciebie zgody. Wyniki wykorzystujemy jako statystyki, aby ulepszać Serwis i nasze oferty.
+nl: Google Analytics werkt alleen als je toestemming geeft voor de categorie Analytisch: het wordt pas geladen, en de cookies ervan worden pas geplaatst, nadat je toestemming hebt gegeven. We gebruiken de resultaten als statistieken, om de Website en ons aanbod te verbeteren.
+
+# no longer on any page
 en: Handover and return photos scattered across WhatsApp
 pl: Zdjęcia z przekazań i zwrotów porozrzucane po WhatsAppie
 nl: Foto’s van overdrachten en retouren verspreid over WhatsApp
@@ -417,10 +472,20 @@ pl: Faktury wyliczane automatycznie i wysyłane do systemu ERP w ustalone&nbsp;d
 nl: Facturen automatisch berekend en op vaste dagen naar het ERP-systeem gestuurd
 
 # no longer on any page
+en: Last updated: <time datetime="2026-11-23">23&nbsp;November 2026</time>
+pl: Ostatnia aktualizacja: <time datetime="2026-11-23">23&nbsp;listopada 2026</time>
+nl: Laatst bijgewerkt: <time datetime="2026-11-23">23&nbsp;november 2026</time>
+
+# no longer on any page
 en: Machines don’t stop working at 5&nbsp;pm on&nbsp;Friday.
 note: numbers checked (5 pm = 17:00 / 5 uur)
 pl: Maszyny nie kończą pracy w piątek o 17:00.
 nl: Machines stoppen niet op vrijdag om 5&nbsp;uur.
+
+# no longer on any page
+en: Measuring the results of our Google Ads campaigns&nbsp;– only if you agree to marketing cookies
+pl: Mierzenie wyników naszych kampanii Google Ads – tylko jeśli zgodzisz się na cookies marketingowe
+nl: Meten van de resultaten van onze Google Ads-campagnes – alleen als je toestemming geeft voor marketingcookies
 
 # no longer on any page
 en: Mobile work platforms rental · Poland
@@ -446,6 +511,11 @@ nl: Geen papier, geen overtypen, geen “wie heeft de laatste&nbsp;versie?”
 en: Nothing lands on an invoice without a human decision.
 pl: Nic nie trafia na fakturę bez decyzji człowieka.
 nl: Niets komt op de factuur zonder dat een mens erover&nbsp;beslist.
+
+# no longer on any page
+en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page (“Cookie settings” in the English version of an offer, “Sīkdatņu iestatījumi” in the Latvian version). It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
+pl: Strony ofert, które przygotowujemy dla poszczególnych klientów, pytają wyłącznie o zgodę na analitykę (Google Analytics, Hotjar i Microsoft Clarity) – w krótkim komunikacie wyświetlanym po otwarciu oferty; odpowiedź możesz zmienić przez „Ustawienia cookies” na dole strony oferty (w angielskiej wersji oferty: „Cookie settings”, w łotewskiej: „Sīkdatņu iestatījumi”). Chodzi o to samo ustawienie co kategoria „Analityczne” w banerze, więc Twój wybór obowiązuje w całym Serwisie; Twój wybór dotyczący kategorii „Marketingowe” pozostaje taki, jaki ustawiono w banerze.
+nl: Offertepagina’s die we voor individuele klanten opstellen, vragen alleen om toestemming voor analyse (Google Analytics, Hotjar en Microsoft Clarity), in een korte melding die verschijnt nadat je de offerte hebt geopend; je kunt je antwoord wijzigen via “Ustawienia cookies” onderaan de offertepagina (“Cookie settings” in de Engelse versie van een offerte, “Sīkdatņu iestatījumi” in de Letse versie). Het is dezelfde instelling als de categorie Analytisch in de banner, dus je keuze geldt voor de hele Website; je keuze voor Marketing blijft zoals je die in de banner hebt ingesteld.
 
 # no longer on any page
 en: Offer pages that we prepare for individual clients ask only about analytics (Google Analytics, Hotjar and Microsoft Clarity), in a short notice shown after you open the offer; you can change your answer via “Ustawienia cookies” at the bottom of the offer page. It is the same setting as the Analytics category in the banner, so your choice applies to the whole Website; your Marketing choice stays as you set it in the banner.
@@ -608,6 +678,16 @@ pl: =
 nl: =
 
 # no longer on any page
+en: The EQrento website uses analytics tools&nbsp;– Google Analytics&nbsp;4, Hotjar and Microsoft Clarity&nbsp;– and, for marketing, the Google Ads conversion linker, but only if you agree to the relevant category. Hotjar and Microsoft Clarity record how you use the pages. Without your consent, the Website stores only your choice from the cookie banner in your browser’s local storage, which is strictly necessary and needs no consent. You can view every page of the Website, including offers prepared for our clients, without agreeing to analytics or marketing.
+pl: Serwis EQrento korzysta z narzędzi analitycznych – Google Analytics&nbsp;4, Hotjar i Microsoft Clarity – oraz, do celów marketingowych, z tagu łączącego konwersje Google Ads, ale tylko wtedy, gdy zgodzisz się na odpowiednią kategorię. Hotjar i Microsoft Clarity nagrywają, jak korzystasz ze stron. Bez Twojej zgody Serwis zapisuje w pamięci lokalnej Twojej przeglądarki wyłącznie Twój wybór z banera cookies – jest to bezwzględnie niezbędne i nie wymaga zgody. Możesz oglądać każdą stronę Serwisu, w tym oferty przygotowane dla naszych klientów, bez zgody na analitykę czy marketing.
+nl: De EQrento-website gebruikt analysetools – Google Analytics&nbsp;4, Hotjar en Microsoft Clarity – en, voor marketing, de Conversion Linker van Google Ads, maar alleen als je toestemming geeft voor de betreffende categorie. Hotjar en Microsoft Clarity nemen op hoe je de pagina’s gebruikt. Zonder je toestemming slaat de Website alleen je keuze uit de cookiebanner op in de lokale opslag van je browser; dat is strikt noodzakelijk en vereist geen toestemming. Je kunt elke pagina van de Website bekijken, ook offertes die we voor onze klanten hebben opgesteld, zonder in te stemmen met analyse of marketing.
+
+# no longer on any page
+en: The Website uses one necessary item in your browser’s local storage. Only with your consent, it also uses the items of the tools described in <a href="#analytics-marketing">section&nbsp;5</a>, which we load through Google Tag Manager:
+pl: Serwis używa jednego niezbędnego elementu w pamięci lokalnej Twojej przeglądarki. Tylko za Twoją zgodą używa także elementów narzędzi opisanych w <a href="#analytics-marketing">punkcie&nbsp;5</a>, które wczytujemy za pomocą Google Tag Manager:
+nl: De Website gebruikt één noodzakelijk item in de lokale opslag van je browser. Alleen met je toestemming gebruikt de Website ook de items van de tools die in <a href="#analytics-marketing">punt&nbsp;5</a> worden beschreven en die we via Google Tag Manager laden:
+
+# no longer on any page
 en: The challenge
 pl: Wyzwanie
 nl: De uitdaging
@@ -631,6 +711,11 @@ nl: Nee
 en: We run them through EQrento’s contract&nbsp;check
 pl: Porównujemy je w EQrento z warunkami&nbsp;umów
 nl: Wij halen ze door de contractcontrole van&nbsp;EQrento
+
+# no longer on any page
+en: Website statistics and recordings of visits (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity)&nbsp;– only if you agree to analytics cookies
+pl: Statystyki Serwisu i nagrania wizyt (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – tylko jeśli zgodzisz się na cookies analityczne
+nl: Statistieken van de Website en opnames van bezoeken (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – alleen als je toestemming geeft voor analytische cookies
 
 # no longer on any page
 en: Weekends, extra hours. Under 30&nbsp;min/day is&nbsp;ignored.
@@ -666,6 +751,11 @@ nl: Met EQrento
 en: Workflow
 pl: Proces
 nl: Workflow
+
+# no longer on any page
+en: You can refuse or withdraw consent at any time. Refusing does not limit your access to any part of the Website, including offer pages prepared for our clients.
+pl: Możesz w każdej chwili odmówić zgody lub ją wycofać. Odmowa nie ogranicza Twojego dostępu do żadnej części Serwisu, w tym do stron ofert przygotowanych dla naszych klientów.
+nl: Je kunt toestemming op elk moment weigeren of intrekken. Weigeren beperkt je toegang tot geen enkel deel van de Website, ook niet tot offertepagina’s die we voor onze klanten hebben opgesteld.
 
 # no longer on any page
 en: You get a short report: flagged days, hours and their&nbsp;value

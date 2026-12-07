@@ -117,9 +117,9 @@ pl: Do 30 dni; dłużej tylko wtedy, gdy jest to potrzebne do zbadania konkretne
 nl: Maximaal 30 dagen; langer alleen als dat nodig is om een specifiek beveiligingsincident te onderzoeken
 
 # th
-en: Website statistics and recordings of visits (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity)&nbsp;– only if you agree to analytics cookies
-pl: Statystyki Serwisu i nagrania wizyt (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – tylko jeśli zgodzisz się na cookies analityczne
-nl: Statistieken van de Website en opnames van bezoeken (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – alleen als je toestemming geeft voor analytische cookies
+en: Website statistics and recordings of visits (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity)&nbsp;– only if you agree to analytics cookies; on offer pages prepared for individual clients, every time
+pl: Statystyki Serwisu i nagrania wizyt (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – tylko jeśli zgodzisz się na cookies analityczne; na stronach ofert przygotowanych dla poszczególnych klientów – zawsze
+nl: Statistieken van de Website en opnames van bezoeken (Google Analytics&nbsp;4, Hotjar, Microsoft Clarity) – alleen als je toestemming geeft voor analytische cookies; op offertepagina’s voor individuele klanten altijd
 
 # td
 en: Online identifiers stored in cookies; pages viewed and what you do on them&nbsp;– clicks, taps, mouse movements, scrolling and the page content as shown, also on offer pages prepared for individual clients (opening the offer, viewing its parts); date and time; approximate location (country or city) determined from the IP address; type of device, screen size and browser; the referring page and campaign. Text typed into form fields is not recorded
@@ -127,9 +127,9 @@ pl: Identyfikatory internetowe zapisane w plikach cookies; oglądane strony i to
 nl: Online identificatoren die in cookies zijn opgeslagen; bekeken pagina’s en wat je daarop doet – klikken, tikken, muisbewegingen, scrollen en de pagina-inhoud zoals die wordt weergegeven, ook op offertepagina’s die voor individuele klanten zijn opgesteld (het openen van de offerte, het bekijken van onderdelen ervan); datum en tijd; geschatte locatie (land of stad), bepaald op basis van het IP-adres; type apparaat, schermgrootte en browser; de verwijzende pagina en campagne. Tekst die je in formuliervelden typt, wordt niet vastgelegd
 
 # td
-en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner or in the notice on an offer page; you can withdraw it at any time via “Cookie settings” (on an offer page in Polish: “Ustawienia cookies”, in Latvian: “Sīkdatņu iestatījumi”)
-pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies lub w komunikacie na stronie oferty; możesz ją w każdej chwili wycofać w „Ustawieniach cookies” (na stronie oferty w wersji angielskiej: „Cookie settings”, w łotewskiej: „Sīkdatņu iestatījumi”)
-nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner of in de melding op een offertepagina; je kunt die altijd intrekken via “Cookie-instellingen” (op een offertepagina in het Pools: “Ustawienia cookies”, in het Engels: “Cookie settings”, in het Lets: “Sīkdatņu iestatījumi”)
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent, given in the cookie banner; you can withdraw it at any time via “Cookie settings”. On offer pages: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in knowing whether, when and how the offer we sent has been read, so that we can follow it up and improve our offers; you can object at any time (<a href="#your-rights">section&nbsp;7</a>)
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda, wyrażona w banerze cookies; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”. Na stronach ofert: art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na sprawdzaniu, czy, kiedy i jak przesłana przez nas oferta została przeczytana, abyśmy mogli wrócić do rozmowy o niej i ulepszać nasze oferty; możesz w każdej chwili wnieść sprzeciw (<a href="#your-rights">punkt&nbsp;7</a>)
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming, gegeven in de cookiebanner; je kunt die altijd intrekken via “Cookie-instellingen”. Op offertepagina’s: art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om te weten of, wanneer en hoe de offerte die we hebben gestuurd is gelezen, zodat we erop kunnen terugkomen en onze offertes kunnen verbeteren; je kunt altijd bezwaar maken (<a href="#your-rights">punt&nbsp;7</a>)
 
 # td
 en: Google Analytics: up to 14&nbsp;months, then only aggregated statistics; Hotjar: 365&nbsp;days; Microsoft Clarity: recordings up to 30&nbsp;days, heatmaps up to 9&nbsp;months; the cookies as listed in the Cookie Policy
@@ -137,9 +137,9 @@ pl: Google Analytics: do 14 miesięcy, potem wyłącznie zbiorcze statystyki; Ho
 nl: Google Analytics: maximaal 14 maanden, daarna alleen geaggregeerde statistieken; Hotjar: 365 dagen; Microsoft Clarity: opnames maximaal 30 dagen, heatmaps maximaal 9 maanden; de cookies: zoals vermeld in het Cookiebeleid
 
 # th
-en: Measuring the results of our Google Ads campaigns&nbsp;– only if you agree to marketing cookies
-pl: Mierzenie wyników naszych kampanii Google Ads – tylko jeśli zgodzisz się na cookies marketingowe
-nl: Meten van de resultaten van onze Google Ads-campagnes – alleen als je toestemming geeft voor marketingcookies
+en: Measuring the results of our Google Ads campaigns&nbsp;– only if you agree to marketing cookies; on offer pages, every time
+pl: Mierzenie wyników naszych kampanii Google Ads – tylko jeśli zgodzisz się na cookies marketingowe; na stronach ofert – zawsze
+nl: Meten van de resultaten van onze Google Ads-campagnes – alleen als je toestemming geeft voor marketingcookies; op offertepagina’s altijd
 
 # td
 en: Information about the Google ad you clicked to reach the Website (click identifier), date and time, and whether you then sent a demo request
@@ -147,9 +147,9 @@ pl: Informacja o klikniętej reklamie Google, która doprowadziła Cię do Serwi
 nl: Informatie over de Google-advertentie waarop je hebt geklikt om op de Website te komen (klik-ID), datum en tijd, en of je daarna een demo-aanvraag hebt verstuurd
 
 # td
-en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent to marketing cookies; you can withdraw it at any time via “Cookie settings”
-pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda na cookies marketingowe; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”
-nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming voor marketingcookies; je kunt die altijd intrekken via “Cookie-instellingen”
+en: Art.&nbsp;6(1)(a) GDPR&nbsp;– your consent to marketing cookies; you can withdraw it at any time via “Cookie settings”. On offer pages: Art.&nbsp;6(1)(f) GDPR&nbsp;– our legitimate interest in measuring how well our marketing works; you can object at any time (<a href="#your-rights">section&nbsp;7</a>)
+pl: Art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;a RODO – Twoja zgoda na cookies marketingowe; możesz ją w każdej chwili wycofać w „Ustawieniach cookies”. Na stronach ofert: art.&nbsp;6 ust.&nbsp;1 lit.&nbsp;f RODO – nasz prawnie uzasadniony interes, polegający na mierzeniu skuteczności naszego marketingu; możesz w każdej chwili wnieść sprzeciw (<a href="#your-rights">punkt&nbsp;7</a>)
+nl: Art.&nbsp;6, lid&nbsp;1, onder&nbsp;a AVG – je toestemming voor marketingcookies; je kunt die altijd intrekken via “Cookie-instellingen”. Op offertepagina’s: art.&nbsp;6, lid&nbsp;1, onder&nbsp;f AVG – ons gerechtvaardigd belang om te meten hoe goed onze marketing werkt; je kunt altijd bezwaar maken (<a href="#your-rights">punt&nbsp;7</a>)
 
 # td
 en: The cookies up to 90&nbsp;days; the results are kept in our Google Ads account as campaign statistics
@@ -357,19 +357,19 @@ pl: <strong>OVH&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Swobodna&nbsp;1, 50
 nl: <strong>OVH&nbsp;Sp.&nbsp;z&nbsp;o.o.</strong>, ul.&nbsp;Swobodna&nbsp;1, 50-088&nbsp;Wrocław, Polen – hosting van de Website en van de dienst die aanvragen uit het demoformulier doorstuurt naar ons <span class="nowrap">e-mailadres</span> (de server staat in Polen; aanvragen worden er niet op opgeslagen);
 
 # li
-en: <strong>Google</strong>&nbsp;– Google Workspace, our <span class="nowrap">e-mail</span> service, through which we receive requests sent via the demo form; and, only if you agree to the relevant cookies, Google Tag Manager, Google Analytics&nbsp;4 and the Google Ads conversion linker (Google Ireland Limited);
-pl: <strong>Google</strong> – Google Workspace, nasza usługa poczty <span class="nowrap">e-mail</span>, przez którą otrzymujemy zgłoszenia wysłane formularzem demo; a także – tylko jeśli zgodzisz się na odpowiednie pliki cookies – Google Tag Manager, Google Analytics&nbsp;4 i tag łączący konwersje Google Ads (Google Ireland Limited);
-nl: <strong>Google</strong> – Google Workspace, onze <span class="nowrap">e-maildienst</span>, waarmee we aanvragen ontvangen die via het demoformulier zijn verstuurd; en, alleen als je toestemming geeft voor de betreffende cookies, Google Tag Manager, Google Analytics&nbsp;4 en de Conversion Linker van Google Ads (Google Ireland Limited);
+en: <strong>Google</strong>&nbsp;– Google Workspace, our <span class="nowrap">e-mail</span> service, through which we receive requests sent via the demo form; and, if you agree to the relevant cookies (on offer pages, every time), Google Tag Manager, Google Analytics&nbsp;4 and the Google Ads conversion linker (Google Ireland Limited);
+pl: <strong>Google</strong> – Google Workspace, nasza usługa poczty <span class="nowrap">e-mail</span>, przez którą otrzymujemy zgłoszenia wysłane formularzem demo; a także – jeśli zgodzisz się na odpowiednie pliki cookies (na stronach ofert zawsze) – Google Tag Manager, Google Analytics&nbsp;4 i tag łączący konwersje Google Ads (Google Ireland Limited);
+nl: <strong>Google</strong> – Google Workspace, onze <span class="nowrap">e-maildienst</span>, waarmee we aanvragen ontvangen die via het demoformulier zijn verstuurd; en, als je toestemming geeft voor de betreffende cookies (op offertepagina’s altijd), Google Tag Manager, Google Analytics&nbsp;4 en de Conversion Linker van Google Ads (Google Ireland Limited);
 
 # li
-en: <strong>Hotjar Limited</strong> (Malta)&nbsp;– Hotjar, which records visits and creates heatmaps if you agree to analytics cookies; according to Hotjar, it may also reuse this data to develop and improve its own tools and services;
-pl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; jak podaje Hotjar, może on też ponownie wykorzystywać te dane do rozwijania i ulepszania własnych narzędzi i usług;
-nl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; volgens Hotjar kan het deze gegevens ook hergebruiken om zijn eigen tools en diensten te ontwikkelen en te verbeteren;
+en: <strong>Hotjar Limited</strong> (Malta)&nbsp;– Hotjar, which records visits and creates heatmaps if you agree to analytics cookies (on offer pages, every time); according to Hotjar, it may also reuse this data to develop and improve its own tools and services;
+pl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne (na stronach ofert zawsze); jak podaje Hotjar, może on też ponownie wykorzystywać te dane do rozwijania i ulepszania własnych narzędzi i usług;
+nl: <strong>Hotjar Limited</strong> (Malta) – Hotjar, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies (op offertepagina’s altijd); volgens Hotjar kan het deze gegevens ook hergebruiken om zijn eigen tools en diensten te ontwikkelen en te verbeteren;
 
 # li
-en: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland&nbsp;– Microsoft Clarity, which records visits and creates heatmaps if you agree to analytics cookies; Microsoft acts as a controller of this data;
-pl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia – Microsoft Clarity, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne; Microsoft działa jako administrator tych danych;
-nl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland – Microsoft Clarity, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies; Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens;
+en: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ireland&nbsp;– Microsoft Clarity, which records visits and creates heatmaps if you agree to analytics cookies (on offer pages, every time); Microsoft acts as a controller of this data;
+pl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Irlandia – Microsoft Clarity, który nagrywa wizyty i tworzy mapy cieplne, jeśli zgodzisz się na cookies analityczne (na stronach ofert zawsze); Microsoft działa jako administrator tych danych;
+nl: <strong>Microsoft Ireland Operations Limited</strong>, One Microsoft Place, South County Business Park, Leopardstown, Dublin&nbsp;18, Ierland – Microsoft Clarity, dat bezoeken opneemt en heatmaps maakt als je toestemming geeft voor analytische cookies (op offertepagina’s altijd); Microsoft treedt op als verwerkingsverantwoordelijke voor deze gegevens;
 
 # li
 en: providers of other IT tools we use for sales and customer contact, such as CRM, <span class="nowrap">e-mail</span> and meeting-scheduling software and video-conferencing services for online demos;
