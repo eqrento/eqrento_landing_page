@@ -345,7 +345,7 @@ section. With 7 items, one of them with an arrow, the gaps between them are 36px
 - **What:** one page per client offer, `offer/<slug>/index.html` → `https://eqrento.com/offer/<slug>/` (first one:
   `offer/bilift-7k2m9/`; Toolmex Truck `offer/toolmex-eheq6/` since 2 Dec 2026; Podesty Rentals `offer/podesty-oinfj/`,
   in Polish, English and Latvian, since 4 Dec 2026; Kuko Rent `offer/kuko-tg94f/` since 8 Dec 2026, live
-  the same day, publish d795fea; Windex `offer/windex-wddku/` since 11 Dec 2026, preview only). One HTML file with its own script and the screenshots inside it, **in the site's look**
+  the same day, publish d795fea; Windex `offer/windex-wddku/` since 11 Dec 2026, live the same day, publish 1f36752). One HTML file with its own script and the screenshots inside it, **in the site's look**
   (Łukasz, 23 Nov 2026): it loads the site's `assets/css/style.css` (`../../assets/…`, so an offer must sit exactly two
   folders deep) and uses its classes – `.btn`, `.kicker`, `.section-head`, `.h2`, `.lead`, `.icon-box`, `.billing`,
   `.faq__grid` with `.qa__icon`, `.footer` with `.glow--footer`, `.footer__brand`, `.footer__col`, `.footer__bottom`,
